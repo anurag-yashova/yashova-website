@@ -809,3 +809,8 @@ bots. Never log or commit `META_CAPI_TOKEN`.
 - Yashova is NOT only an ads agency. Services, in this order: strategy and ideation, funnels, landing pages, AI integration, WhatsApp automation, performance marketing (Meta, Google, LinkedIn). Do not write copy that makes the site sound ads-only.
 - Single source for the six services: `src/components/ServiceGrid.tsx` (used on Home and About). Client logos: `src/lib/clients.ts`.
 - Home title is now "Funnels, Strategy and Performance Marketing Agency in Delhi NCR". "Trusted by 150+ brands globally" stays (Anurag's instruction).
+
+## Video (Dec 3)
+- Homepage hero shows a 20-second silent animated film (`public/videos/system-hero.mp4`, poster in `public/videos/posters/`), component `src/components/SystemVideo.tsx`. It replaced the case-study ledger card in the hero. Story: ad spend leaks (slow page, no tracking, weak landing page, slow follow-up), then the whole system seals the leaks; ends on the Free Audit.
+- The film uses NO client numbers (Anurag: the site revolves too much around case studies; new cases are not shareable yet). Keep it that way.
+- Videos must be silent-friendly, light (about 600 KB), load only after idle, respect reduced-motion and Data Saver, and have a pause button.

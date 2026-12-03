@@ -3,7 +3,6 @@ import Image from "next/image";
 import Reveal from "@/components/Reveal";
 import CountUp from "@/components/CountUp";
 import VideoTestimonial from "@/components/VideoTestimonial";
-import LedgerHero from "@/components/LedgerHero";
 import ProofBar from "@/components/ProofBar";
 import FunnelDiagram from "@/components/FunnelDiagram";
 import LeakFunnel from "@/components/LeakFunnel";
@@ -28,6 +27,7 @@ import {
 } from "@/components/icons";
 import PrimaryCta from "@/components/PrimaryCta";
 import ServiceGrid from "@/components/ServiceGrid";
+import SystemVideo from "@/components/SystemVideo";
 import { clients } from "@/lib/clients";
 import CcyFootnote from "@/components/CcyFootnote";
 
@@ -167,10 +167,10 @@ export default async function Home() {
                   Get My Free Audit
                 </Link>
                 <Link
-                  href="/case-studies"
+                  href="#what-we-do"
                   className="pill px-6 py-3 text-sm text-ink transition-colors hover:border-gold hover:text-gold focus-ring"
                 >
-                  See Real Results
+                  See What We Build
                 </Link>
               </div>
               <div className="rise-4 mt-10 flex gap-10">
@@ -194,7 +194,7 @@ export default async function Home() {
             </div>
 
             <div className="rise-3 relative">
-              <LedgerHero ccy={ccy} rates={rates} />
+              <SystemVideo />
             </div>
           </div>
         </div>
@@ -226,7 +226,7 @@ export default async function Home() {
       </section>
 
       {/* ===== What we do ===== */}
-      <section className="scan-top border-y border-glass-border bg-surface/40">
+      <section id="what-we-do" className="scan-top scroll-mt-20 border-y border-glass-border bg-surface/40">
         <div className="mx-auto max-w-6xl px-6 py-20">
           <Reveal>
             <h2 className="text-3xl font-semibold tracking-tight text-ink md:text-4xl">
