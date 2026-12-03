@@ -11,6 +11,7 @@ export default function SystemVideo() {
   const ref = useRef<HTMLVideoElement>(null);
   const [load, setLoad] = useState(false);
   const [playing, setPlaying] = useState(true);
+  const [sound, setSound] = useState(false);
 
   useEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -37,12 +38,27 @@ export default function SystemVideo() {
     }
   };
 
+  const toggleSound = () => {
+    const v = ref.current;
+    if (!v) return;
+    if (v.muted) {
+      v.muted = false;
+      v.currentTime = 0;
+      v.play();
+      setSound(true);
+      setPlaying(true);
+    } else {
+      v.muted = true;
+      setSound(false);
+    }
+  };
+
   return (
     <div>
       <div className="relative aspect-square w-full overflow-hidden rounded-lg border border-surface-line bg-[#0b0b0c]">
         <Image
           src="/videos/posters/system-hero.webp"
-          alt="Animation: ad spend flows down a pipe and leaks out through a slow page, missing tracking, a weak landing page and slow follow-up. Yashova seals every leak, so the money reaches revenue."
+          alt="Animated film: most businesses do not have a traffic problem, they have a leak. A slow page, a weak message, no tracking and a late reply cost you money. Yashova fixes the whole system: strategy, funnels, landing pages, AI and ads. No hype, just revenue. Get your free audit."
           fill
           priority
           sizes="(min-width: 1024px) 520px, 90vw"
@@ -70,9 +86,19 @@ export default function SystemVideo() {
         >
           {playing ? "Pause" : "Play"}
         </button>
+        {load && (
+          <button
+            type="button"
+            onClick={toggleSound}
+            aria-label={sound ? "Turn sound off" : "Play with sound"}
+            className="absolute bottom-3 right-3 rounded-md border border-white/25 bg-black/60 px-3 py-1.5 font-mono-num text-[11px] uppercase tracking-[0.14em] text-white transition-colors hover:border-white/60 focus-ring"
+          >
+            {sound ? "Sound off" : "Play with sound"}
+          </button>
+        )}
       </div>
       <div className="mt-3 flex items-center justify-between gap-4">
-        <p className="font-mono-num text-[11px] uppercase tracking-[0.14em] text-ink-muted">20 seconds. No sound needed.</p>
+        <p className="font-mono-num text-[11px] uppercase tracking-[0.14em] text-ink-muted">30 seconds. Sound on for the voiceover.</p>
         <Link href="/ai-audit" className="link-line font-mono-num text-[11px] uppercase tracking-[0.14em] text-ink">
           Get your free audit
         </Link>
