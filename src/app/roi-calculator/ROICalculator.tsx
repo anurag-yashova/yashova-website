@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useId, useMemo, useState } from "react";
 
 export default function ROICalculator() {
   const [adSpend, setAdSpend] = useState(50000);
@@ -63,7 +63,7 @@ export default function ROICalculator() {
       </div>
 
       <div className="rounded-lg border border-surface-line/60 bg-void p-7">
-        <h3 className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Projected Outcome</h3>
+        <p className="text-sm font-semibold text-gold">Projected outcome</p>
         <div className="mt-6 grid grid-cols-2 gap-5">
           <Result label="Estimated Clicks" value={fmt(results.clicks)} />
           <Result label="Estimated Conversions" value={fmt(results.conversions, 1)} />
@@ -77,7 +77,7 @@ export default function ROICalculator() {
           <div className="mt-1 text-sm text-ink-muted">Return on Ad Spend (ROAS)</div>
         </div>
         <p className="mt-4 text-xs leading-relaxed text-ink-muted">
-          Estimates only, based on the inputs above — not a guarantee of
+          Estimates only, based on the inputs above, not a guarantee of
           results. Real performance depends on targeting, creative, offer,
           and market. Book a strategy call for a plan built around your
           actual numbers.
@@ -106,10 +106,11 @@ function Field({
   prefix?: string;
   suffix?: string;
 }) {
+  const id = useId();
   return (
     <div>
       <div className="flex items-center justify-between">
-        <label className="text-sm font-medium text-ink-muted">{label}</label>
+        <label htmlFor={id} className="text-sm font-medium text-ink-muted">{label}</label>
         <span className="font-mono-num text-sm font-semibold text-ink">
           {prefix}
           {value.toLocaleString("en-IN")}
@@ -117,6 +118,7 @@ function Field({
         </span>
       </div>
       <input
+        id={id}
         type="range"
         min={min}
         max={max}

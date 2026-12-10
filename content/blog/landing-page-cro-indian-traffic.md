@@ -1,6 +1,6 @@
 ---
 title: "Landing Page Conversion Optimisation for Indian Traffic"
-excerpt: "Indian paid traffic is mobile-first, price-sensitive and impatient. The conversion rules that follow from that — load time, form length, payment methods and trust signals."
+excerpt: "Indian paid traffic is mobile-first, price-sensitive and impatient. The conversion rules that follow from that, load time, form length, payment methods and trust signals."
 publishedAt: "2026-10-10"
 keywords: ["landing page optimization India", "conversion rate optimization", "improve landing page conversion", "mobile landing page India"]
 ---
@@ -17,9 +17,9 @@ Every second of load time costs conversions, and heavy hero images, autoplay vid
 
 The instinct is to lead with information. The correct order is:
 
-1. **Credibility signal** — why should I believe you at all
-2. **Specific outcome** — what exactly happens if I do this
-3. **Frictionless ask** — the smallest possible next step
+1. **Credibility signal**, why should I believe you at all
+2. **Specific outcome**, what exactly happens if I do this
+3. **Frictionless ask**, the smallest possible next step
 
 An informational page assumes the visitor already trusts you. Paid traffic does not. Trust must be built on the page, before the ask.
 
@@ -29,7 +29,7 @@ Fewer fields means more submissions. More fields means better leads.
 
 The resolution is to ask qualifying questions rather than administrative ones. Name, phone, and two questions about intent beats name, email, phone, city, company, designation and a message box.
 
-On one education funnel, four qualification questions — attendance, language, background, timeline — cut raw volume and produced a list the sales team could actually work: 5,800 qualified from 15,000 total, converting to 780 admissions.
+On one education funnel, four qualification questions, attendance, language, background, timeline, cut raw volume and produced a list the sales team could actually work: 5,800 qualified from 15,000 total, converting to 780 admissions.
 
 ## UPI first, always
 
@@ -42,7 +42,7 @@ If your checkout presents cards first and UPI as an option, you have inverted yo
 - Real photographs of real people, not stock
 - A phone number, visibly answerable
 - A physical address
-- Specific numbers rather than adjectives — "11,246 payments" beats "thousands of happy customers"
+- Specific numbers rather than adjectives, "11,246 payments" beats "thousands of happy customers"
 - Payment gateway logos at checkout
 - WhatsApp as a contact option, because that is where people prefer to talk
 
@@ -65,15 +65,15 @@ Generic claims create mild positive feeling and no action. Specific claims creat
 
 Not bounce rate. Track:
 
-- **Load time on mobile data** — real device, real network
-- **Form start rate** — how many begin filling
-- **Form completion rate** — how many finish
-- **Qualified rate** — how many are worth calling
+- **Load time on mobile data**, real device, real network
+- **Form start rate**, how many begin filling
+- **Form completion rate**, how many finish
+- **Qualified rate**, how many are worth calling
 
 The gap between form start and form completion tells you the form is too long. The gap between visit and form start tells you the offer or headline is not landing.
 
 ## The point that undoes everything else
 
-Sending paid traffic to a page that does not convert is not a traffic problem. It is a funnel problem that advertising makes more expensive — you are paying more money to lose the same visitors faster.
+Sending paid traffic to a page that does not convert is not a traffic problem. It is a funnel problem that advertising makes more expensive, you are paying more money to lose the same visitors faster.
 
 Fix the page before you scale the spend. Our [free audit](/ai-audit) scans your live page and returns the specific issues.

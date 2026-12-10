@@ -25,7 +25,6 @@ export default async function CaseStudiesIndex() {
   return (
     <>
     <PageHero
-      eyebrow="Receipts, not adjectives"
         icon={MarkCase}
       index="03"
       title={<>Real campaigns. <span className="hl">Real numbers.</span></>}

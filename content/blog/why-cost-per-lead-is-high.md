@@ -1,6 +1,6 @@
 ---
 title: "Why Your Cost Per Lead Is High: 7 Fixable Causes"
-excerpt: "A diagnostic checklist for high cost per lead — ordered by how often each cause is the real one, with the specific check to run for each."
+excerpt: "A diagnostic checklist for high cost per lead, ordered by how often each cause is the real one, with the specific check to run for each."
 publishedAt: "2026-09-26"
 keywords: ["high cost per lead", "reduce CPL Facebook ads", "cost per lead too high", "lead generation optimization"]
 ---
@@ -13,7 +13,7 @@ If your campaign objective is traffic or link clicks, Meta will find people who 
 
 **Check:** open the campaign and read the optimisation event. If it is not Lead or Purchase, that is your answer.
 
-**Fix:** optimise for the deepest event with enough weekly volume — roughly 30–50 conversions per week per ad set for reliable learning. If volume is too thin, optimise one level shallower temporarily, not permanently.
+**Fix:** optimise for the deepest event with enough weekly volume, roughly 30–50 conversions per week per ad set for reliable learning. If volume is too thin, optimise one level shallower temporarily, not permanently.
 
 ## 2. Your tracking is incomplete
 
@@ -53,13 +53,13 @@ Layering seniority, interest, behaviour and geography feels precise. It drives C
 
 **Check:** read your ad as a stranger. Is there a specific outcome, a specific cost, and a specific reason to act now?
 
-**Fix:** add specificity and a deadline. On campaigns we have run, specificity moved CTR to roughly double category benchmarks — and CTR is a direct cost lever in both auctions.
+**Fix:** add specificity and a deadline. On campaigns we have run, specificity moved CTR to roughly double category benchmarks, and CTR is a direct cost lever in both auctions.
 
 ## 7. You are comparing against the wrong benchmark
 
 Sometimes cost per lead is fine and expectations are wrong. A ₹400 lead in real estate is normal; a ₹400 lead for a ₹500 product is not.
 
-**Check:** calculate breakeven — margin per customer multiplied by your lead-to-customer conversion rate. That is what a lead is worth to you.
+**Check:** calculate breakeven, margin per customer multiplied by your lead-to-customer conversion rate. That is what a lead is worth to you.
 
 **Fix:** if the campaign is profitable at current cost, stop optimising for cheaper leads and start optimising for more of them.
 

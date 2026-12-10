@@ -32,8 +32,8 @@ html.light {
   --glass-border: rgba(14, 14, 16, 0.14);
   --ink: #0e0e10;
   --ink-muted: #5f5f66;
-  --gold: #a8821f;
-  --gold-bright: #8a6a15;
+  --gold: #876710;
+  --gold-bright: #7a5c0c;
   --on-gold: #fafaf7;
   --signal: #177245;
   --dot-color: rgba(14, 14, 16, 0.06);
@@ -102,29 +102,13 @@ strong, b { font-weight: 600; }
   text-transform: uppercase;
 }
 
-/* mono kicker with a gold square marker */
+/* small plain label (sentence case). The old tracked-caps kicker with a gold rule was removed on purpose. */
 .eyebrow {
-  font-family: var(--font-mono), monospace;
-  font-weight: 500;
-  font-size: 0.72rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0;
   color: var(--ink-muted);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
 }
-/* editorial index rule instead of a decorative dot */
-.eyebrow::before {
-  content: "";
-  height: 1px;
-  width: 26px;
-  background: var(--gold);
-  flex-shrink: 0;
-}
-/* variant carrying a real icon, set via <PageHero icon=... /> */
-.eyebrow-icon { flex-shrink: 0; color: var(--gold); }
-.eyebrow.has-icon::before { display: none; }
 
 /* thin horizontal rule — editorial section divider */
 .rule { border-top: 1px solid var(--surface-line); }
@@ -156,11 +140,11 @@ strong, b { font-weight: 600; }
 .page-enter { animation: pageIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
 
 /* scroll reveals */
-.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1); }
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.5s cubic-bezier(0.16,1,0.3,1), transform 0.5s cubic-bezier(0.16,1,0.3,1); }
 .reveal.is-visible { opacity: 1; transform: translateY(0); }
-.reveal-left { opacity: 0; transform: translateX(-40px); transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1); }
-.reveal-right { opacity: 0; transform: translateX(40px); transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1); }
-.reveal-zoom { opacity: 0; transform: scale(0.93); transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1); }
+.reveal-left { opacity: 0; transform: translateX(-40px); transition: opacity 0.5s cubic-bezier(0.16,1,0.3,1), transform 0.5s cubic-bezier(0.16,1,0.3,1); }
+.reveal-right { opacity: 0; transform: translateX(40px); transition: opacity 0.5s cubic-bezier(0.16,1,0.3,1), transform 0.5s cubic-bezier(0.16,1,0.3,1); }
+.reveal-zoom { opacity: 0; transform: scale(0.93); transition: opacity 0.5s cubic-bezier(0.16,1,0.3,1), transform 0.5s cubic-bezier(0.16,1,0.3,1); }
 .reveal-left.is-visible, .reveal-right.is-visible, .reveal-zoom.is-visible { opacity: 1; transform: none; }
 
 /* entrance stagger */
@@ -311,7 +295,7 @@ html.light .marquee-track { animation-duration: 70s; }
 html.light .card-hover:hover { transform: none; border-color: var(--ink); }
 html.light h1, html.light h2, html.light h3, html.light h4 { font-weight: 600; letter-spacing: -0.02em; }
 html.light .reveal, html.light .reveal-left, html.light .reveal-right, html.light .reveal-zoom {
-  transform: none; transition: opacity 0.9s ease;
+  transform: none; transition: opacity 0.3s ease;
 }
 html.light .clip-line > span { animation-duration: 0.01s; }
 html.light .rise-1, html.light .rise-2, html.light .rise-3, html.light .rise-4 { animation-duration: 0.5s; }
@@ -377,7 +361,6 @@ html.light .kpi-chip { animation: none; }
   .post-body { font-size: 0.97rem; }
   .post-body h2 { font-size: 1.35rem; margin-top: 2.1rem; }
   .post-body table { display: block; overflow-x: auto; white-space: nowrap; }
-  .eyebrow { font-size: 0.66rem; letter-spacing: 0.18em; }
   /* headline tracking is too tight for small widths */
   h1 { letter-spacing: -0.02em; }
 }

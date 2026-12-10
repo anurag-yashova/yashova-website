@@ -2,7 +2,7 @@ import { cookies } from "next/headers";
 import { SUPPORTED_CCY, FALLBACK_RATES, type Currency } from "@/lib/currency";
 
 /** Server-only currency reads. Import this ONLY from Server Components
- *  (page.tsx files) — never from middleware.ts or any "use client" file,
+ *  (page.tsx files), never from middleware.ts or any "use client" file,
  *  both of which must import from "@/lib/currency" instead. */
 
 /** The visitor's currency for this request: their manual choice (cookie) if

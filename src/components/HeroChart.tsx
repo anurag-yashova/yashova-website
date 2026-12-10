@@ -1,7 +1,7 @@
-/** Self-drawing ROAS curve — the hero's signature moment.
+/** Self-drawing ROAS curve, the hero's signature moment.
  *  Pure SVG + CSS animation, no JS runtime cost. */
 export default function HeroChart() {
-  // upward revenue curve with a dip (honest — real campaigns dip before scaling)
+  // upward revenue curve with a dip (honest, real campaigns dip before scaling)
   const line = "M0,175 C40,168 70,160 100,150 C130,140 150,152 180,138 C215,122 235,95 270,80 C305,64 330,52 360,30";
   const fill = `${line} L360,200 L0,200 Z`;
 

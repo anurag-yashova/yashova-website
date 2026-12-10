@@ -31,7 +31,7 @@ A donation campaign running publicly, the page it leads to, and the checkout flo
 
 ## Where it goes wrong
 
-The creative is good. It is specific, it names a real outcome, and it earns the click — which is the hard part, and the part most nonprofits get wrong.
+The creative is good. It is specific, it names a real outcome, and it earns the click, which is the hard part, and the part most nonprofits get wrong.
 
 Then the donor lands somewhere that behaves like a membership portal.
 
@@ -43,7 +43,7 @@ Each step is small. Together they convert a moved person into an abandoned sessi
 
 An e-commerce buyer wants the product. They will tolerate friction because there is something waiting on the other side.
 
-A donor gets nothing tangible. The entire transaction is powered by an emotional state that decays by the second. Friction does not delay a donation the way it delays a purchase — it cancels it.
+A donor gets nothing tangible. The entire transaction is powered by an emotional state that decays by the second. Friction does not delay a donation the way it delays a purchase, it cancels it.
 
 ## The tracking point, which matters more than it looks
 
@@ -65,4 +65,4 @@ There is a second reason it matters for nonprofits specifically: when the team g
 
 This is an outside view. We cannot see their conversion rate or their donor retention, and there may be compliance reasons behind some of these choices that are not visible from the front end.
 
-We have run this exact rebuild before, and the [full case study is here](/case-studies/helping-hands-foundation) — ₹30,11,507 raised in 60 days, verified through the payment gateway.
+We have run this exact rebuild before, and the [full case study is here](/case-studies/helping-hands-foundation), ₹30,11,507 raised in 60 days, verified through the payment gateway.

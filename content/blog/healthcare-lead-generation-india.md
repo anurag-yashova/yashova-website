@@ -22,7 +22,7 @@ Rewrite every ad from the second-person accusation into a first-person descripti
 
 - Before-and-after imagery, particularly for cosmetic and weight-related services
 - Guaranteed outcomes of any kind
-- Superlative claims — "best," "number one" — without substantiation
+- Superlative claims, "best," "number one", without substantiation
 - Fear-based framing about untreated conditions
 - Prescription medication promotion
 
@@ -58,7 +58,7 @@ This is both a platform policy matter and a basic obligation to the patient. Tra
 
 The strongest healthcare campaigns we have seen work like education, not advertising.
 
-On a medical coding certification account, the entire funnel ran on free webinars with a credentialed instructor — 15,000 leads at ₹126, 780 enrolments. The mechanism was credibility transferred through teaching, and it applies equally to clinics: a doctor explaining a procedure clearly earns more trust than any claim about the facility.
+On a medical coding certification account, the entire funnel ran on free webinars with a credentialed instructor, 15,000 leads at ₹126, 780 enrolments. The mechanism was credibility transferred through teaching, and it applies equally to clinics: a doctor explaining a procedure clearly earns more trust than any claim about the facility.
 
 ## What to build
 

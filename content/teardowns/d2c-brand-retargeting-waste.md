@@ -5,14 +5,14 @@ category: "Account structure"
 spend: "₹2,50,000 / month"
 publishedAt: "2026-08-13"
 verdict: "The budget is fine. The frequency is not."
-excerpt: "What you can infer about a D2C account from the ads themselves — overlapping audiences, creative fatigue, and a retargeting pool that never refills."
+excerpt: "What you can infer about a D2C account from the ads themselves, overlapping audiences, creative fatigue, and a retargeting pool that never refills."
 keywords: ["D2C ad account audit", "ad frequency", "retargeting India", "Meta ads account structure"]
 findings:
   - severity: critical
     title: "The same creative served across prospecting and retargeting"
     detail: "The identical video appears in ads targeting cold audiences and in ads clearly aimed at previous visitors. A person who has already seen the pitch needs a different argument, not a louder repeat of the first one."
   - severity: major
-    title: "Visible creative fatigue — four creatives running for eleven weeks"
+    title: "Visible creative fatigue, four creatives running for eleven weeks"
     detail: "The same four assets have been live since early in the quarter. Costs climb quietly as the audience saturates, and the usual response is to raise the budget, which accelerates the problem."
   - severity: major
     title: "Retargeting pool has nothing feeding it"
@@ -30,7 +30,7 @@ None of that is precise. All of it is directional.
 
 ## What we saw
 
-Four creatives, live for about eleven weeks, appearing in both cold and warm contexts. Over two weeks of ordinary browsing we were served the lead creative repeatedly — enough that a colleague who had never visited the brand's site recognised it unprompted.
+Four creatives, live for about eleven weeks, appearing in both cold and warm contexts. Over two weeks of ordinary browsing we were served the lead creative repeatedly, enough that a colleague who had never visited the brand's site recognised it unprompted.
 
 That is a frequency problem, and frequency problems are expensive in a specific way: they do not look like failure. The campaign keeps running, results decline gradually, and the natural response is to spend more.
 
@@ -42,7 +42,7 @@ The zone in between is where trust gets built. Most accounts we audit have never
 
 ## The structural issue underneath
 
-Cutting prospecting to fund retargeting is one of the most common and most damaging decisions in D2C, because the dashboard rewards it. Retargeting always shows better return — it is measuring people who were already going to buy.
+Cutting prospecting to fund retargeting is one of the most common and most damaging decisions in D2C, because the dashboard rewards it. Retargeting always shows better return, it is measuring people who were already going to buy.
 
 Starve prospecting and the retargeting pool drains. Six weeks later, blended cost per acquisition rises and nobody can point to a decision that caused it.
 

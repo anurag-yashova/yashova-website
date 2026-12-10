@@ -1,6 +1,6 @@
 ---
 title: "CRM Automation for Small Agencies and Coaches"
-excerpt: "The minimum viable CRM setup for a small team — what to automate, what to keep human, and how to stop losing leads in a WhatsApp inbox."
+excerpt: "The minimum viable CRM setup for a small team, what to automate, what to keep human, and how to stop losing leads in a WhatsApp inbox."
 publishedAt: "2026-10-21"
 keywords: ["CRM for coaches India", "small business CRM automation", "lead management system", "sales automation India"]
 ---
@@ -30,7 +30,7 @@ The critical discipline is that a lead cannot sit in "New" for more than a few h
 
 **Lead capture.** Form to CRM, no typing. Every manual step is a step someone skips on a busy day.
 
-**Instant acknowledgement.** WhatsApp confirmation within seconds of submission — what they signed up for, who will contact them, when.
+**Instant acknowledgement.** WhatsApp confirmation within seconds of submission, what they signed up for, who will contact them, when.
 
 **Follow-up reminders.** Not the messages themselves for high-value leads, but the reminder that a message is due.
 

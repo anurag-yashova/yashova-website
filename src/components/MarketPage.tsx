@@ -7,7 +7,6 @@ import CountUp from "@/components/CountUp";
 import CaseLedger from "@/components/CaseLedger";
 import ProofGallery from "@/components/ProofGallery";
 import TimeClock from "@/components/TimeClock";
-import { MarkCase } from "@/components/icons";
 import { caseStudies } from "@/lib/case-studies";
 import { breadcrumbLd, SITE_URL } from "@/lib/seo";
 import { buildNote, type Currency } from "@/lib/currency";
@@ -16,7 +15,6 @@ import { getRates } from "@/lib/currency-server";
 export type Market = {
   path: string;
   pageTitle: string;
-  eyebrow: string;
   title: React.ReactNode;
   lead: string;
   /** market currency used for the secondary "≈" notes */
@@ -141,11 +139,7 @@ export default async function MarketPage({ m }: { m: Market }) {
         </span>
         <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 md:py-24 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
           <div>
-            <p className="eyebrow has-icon rise-1">
-              <MarkCase className="eyebrow-icon" />
-              {m.eyebrow}
-            </p>
-            <h1 className="rise-2 mt-6 text-4xl font-bold leading-[1.05] tracking-tighter text-ink sm:text-5xl lg:text-6xl">
+            <h1 className="rise-2 text-4xl font-bold leading-[1.05] tracking-tighter text-ink sm:text-5xl lg:text-6xl">
               {m.title}
             </h1>
             <p className="rise-3 mt-6 max-w-xl text-base leading-relaxed text-ink-muted md:text-lg">{m.lead}</p>
@@ -169,7 +163,6 @@ export default async function MarketPage({ m }: { m: Market }) {
                 <Image src={m.clientLogo} alt={`${cs.name} logo`} width={52} height={52} className="h-full w-full object-contain" />
               </span>
               <div className="min-w-0">
-                <p className="eyebrow !tracking-[0.16em]">{m.short}-based client</p>
                 <p className="mt-1.5 truncate text-lg font-semibold text-ink">{cs.name}</p>
                 <p className="text-xs text-ink-muted">{m.clientKind}</p>
               </div>
@@ -214,7 +207,6 @@ export default async function MarketPage({ m }: { m: Market }) {
       <section className="mx-auto max-w-6xl px-6 py-20 md:py-28">
         <div className="grid gap-10 md:grid-cols-[1fr_1.1fr] md:gap-16">
           <Reveal>
-            <p className="eyebrow text-gold">The problem in this category</p>
             <h2 className="mt-5 text-4xl font-bold leading-[1.05] tracking-tighter text-ink md:text-5xl">
               Coaching is a <span className="hl">trust</span> purchase.
             </h2>
@@ -232,7 +224,6 @@ export default async function MarketPage({ m }: { m: Market }) {
       {/* ===== What we build ===== */}
       <section className="border-y border-surface-line bg-surface/40">
         <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
-          <p className="eyebrow text-gold">What we build</p>
           <h2 className="mt-5 max-w-2xl text-3xl font-bold leading-[1.08] tracking-tighter text-ink md:text-5xl">
             Five parts. One system. <span className="hl">Measured in enrolments.</span>
           </h2>
@@ -289,7 +280,6 @@ export default async function MarketPage({ m }: { m: Market }) {
       {/* ===== Proof ===== */}
       <section id="proof" className="mx-auto max-w-5xl scroll-mt-20 px-6 py-20 md:py-28">
         <Reveal>
-          <p className="eyebrow text-gold">The proof: a {m.short}-based client</p>
           <h2 className="mt-5 max-w-2xl text-3xl font-bold leading-[1.08] tracking-tighter text-ink md:text-5xl">
             {m.proofTitle}
           </h2>
@@ -303,7 +293,6 @@ export default async function MarketPage({ m }: { m: Market }) {
         </div>
         {cs.proofImages.length > 0 && (
           <div className="mt-14">
-            <p className="eyebrow">Straight from the dashboards</p>
             <ProofGallery images={cs.proofImages} name={cs.name} />
             <p className="mt-3 text-xs text-ink-muted">Screenshots from the actual campaign dashboards. Click any image to view it full size.</p>
           </div>
@@ -325,7 +314,6 @@ export default async function MarketPage({ m }: { m: Market }) {
       <section className="border-y border-surface-line bg-surface/40">
         <div className="mx-auto grid max-w-6xl gap-8 px-6 py-20 md:grid-cols-[1fr_1.2fr] md:gap-16">
           <div>
-            <p className="eyebrow text-gold">{m.timeZone.heading}</p>
             <h2 className="mt-5 text-3xl font-bold leading-[1.08] tracking-tighter text-ink md:text-4xl">
               Your morning is our <span className="hl">working day.</span>
             </h2>
@@ -336,7 +324,6 @@ export default async function MarketPage({ m }: { m: Market }) {
 
       {/* ===== FAQ ===== */}
       <section className="mx-auto max-w-4xl px-6 py-20">
-        <p className="eyebrow text-gold">Questions, answered plainly</p>
         <div className="mt-8 divide-y divide-surface-line border-y border-surface-line">
           {faqs.map((f) => (
             <details key={f.q} className="group py-5">

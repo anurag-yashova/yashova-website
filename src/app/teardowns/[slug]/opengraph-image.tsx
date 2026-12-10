@@ -62,7 +62,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
           {title}
         </div>
 
-        {/* severity chips — the thing that makes a teardown card unmistakable */}
+        {/* severity chips, the thing that makes a teardown card unmistakable */}
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ display: "flex", gap: 14 }}>
             {counts

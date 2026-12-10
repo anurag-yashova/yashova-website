@@ -7,21 +7,19 @@ export type LegalSection = { heading: string; body: React.ReactNode };
 export default function LegalDoc({
   title,
   index,
-  eyebrow,
   updated,
   intro,
   sections,
 }: {
   title: string;
   index: string;
-  eyebrow: string;
   updated: string;
   intro: string;
   sections: LegalSection[];
 }) {
   return (
     <>
-      <PageHero eyebrow={eyebrow} icon={MarkPolicy} title={title} index={index} />
+      <PageHero icon={MarkPolicy} title={title} index={index} />
       <section className="mx-auto max-w-3xl px-6 py-16">
         <div className="space-y-8 text-sm leading-relaxed text-ink-muted">
           <p className="font-mono-num text-xs uppercase tracking-[0.14em]">Last updated: {updated}</p>

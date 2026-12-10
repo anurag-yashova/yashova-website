@@ -2,15 +2,15 @@
 
 import { useEffect, useRef, useState } from "react";
 
-/** Where the money leaks — an animated funnel built from the drop-off
+/** Where the money leaks, an animated funnel built from the drop-off
  *  pattern we see on almost every unaudited account. */
 const stages = [
   { label: "Ad impressions", pct: 100, leak: null },
   { label: "Clicks", pct: 62, leak: "Weak creative, wrong audience" },
-  { label: "Page loaded", pct: 38, leak: "Slow mobile load — visitor gone before content" },
+  { label: "Page loaded", pct: 38, leak: "Slow mobile load, visitor gone before content" },
   { label: "Form started", pct: 19, leak: "Too many fields, unclear offer" },
   { label: "Lead captured", pct: 11, leak: "No qualification, no reason to act now" },
-  { label: "Contacted in time", pct: 6, leak: "Follow-up too slow — interest decayed" },
+  { label: "Contacted in time", pct: 6, leak: "Follow-up too slow, interest decayed" },
   { label: "Customer", pct: 3, leak: null },
 ];
 
@@ -80,7 +80,7 @@ export default function LeakFunnel() {
       <div className="lg:pt-6">
         <p className="text-lg leading-relaxed text-ink">
           Out of every 100 people your ad reaches, roughly three become
-          customers. The other 97 are not lost in the auction — they leak out
+          customers. The other 97 are not lost in the auction, they leak out
           at six specific points after the click.
         </p>
         <p className="mt-4 text-sm leading-relaxed text-ink-muted">

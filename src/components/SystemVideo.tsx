@@ -17,13 +17,28 @@ export default function SystemVideo() {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
     if (reduce || conn?.saveData) {
-      setPlaying(false);
-      return;
+      const id = setTimeout(() => setPlaying(false), 0);
+      return () => clearTimeout(id);
     }
-    const go = () => setLoad(true);
-    const w = window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number };
-    if (w.requestIdleCallback) w.requestIdleCallback(go, { timeout: 2500 });
-    else setTimeout(go, 1200);
+    // The poster is the page's largest paint. Starting the film right away
+    // would replace it as the LCP element, so wait for the visitor to move,
+    // scroll or touch, or for 5 seconds, whichever comes first.
+    let done = false;
+    const events = ["pointermove", "pointerdown", "scroll", "keydown", "touchstart"] as const;
+    const go = () => {
+      if (done) return;
+      done = true;
+      events.forEach((e) => window.removeEventListener(e, go));
+      clearTimeout(timer);
+      setLoad(true);
+    };
+    const timer = setTimeout(go, 5000);
+    events.forEach((e) => window.addEventListener(e, go, { passive: true, once: true }));
+    return () => {
+      done = true;
+      clearTimeout(timer);
+      events.forEach((e) => window.removeEventListener(e, go));
+    };
   }, []);
 
   const toggle = () => {
@@ -98,8 +113,8 @@ export default function SystemVideo() {
         )}
       </div>
       <div className="mt-3 flex items-center justify-between gap-4">
-        <p className="font-mono-num text-[11px] uppercase tracking-[0.14em] text-ink-muted">30 seconds. Turn the sound on for the music.</p>
-        <Link href="/ai-audit" className="link-line font-mono-num text-[11px] uppercase tracking-[0.14em] text-ink">
+        <p className="text-sm text-ink-muted">30 seconds. Turn the sound on for the music.</p>
+        <Link href="/ai-audit" className="link-line text-sm font-medium text-ink">
           Get your free audit
         </Link>
       </div>

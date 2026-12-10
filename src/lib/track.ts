@@ -2,8 +2,7 @@ type Fbq = (...args: unknown[]) => void;
 
 /** Fire a Meta Pixel standard event. Safe no-op if the pixel hasn't loaded.
  *
- *  `eventId` must be passed as fbq's fourth argument, NOT inside params —
- *  that is what lets Meta deduplicate this browser event against the
+ *  `eventId` must be passed as fbq's fourth argument, NOT inside params, *  that is what lets Meta deduplicate this browser event against the
  *  matching server-side Conversions API event carrying the same id. */
 export function track(
   event: string,

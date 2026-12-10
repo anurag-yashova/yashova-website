@@ -71,4 +71,4 @@ Nothing on that list requires more budget. Three of the five are free.
 
 We tested from one device on one connection at one moment. Speed varies. But a 3.4MB image is 3.4MB for everybody, and a number inside a graphic is untappable for everybody.
 
-Run the same check on your own site with our [free growth audit](/ai-audit) — it measures load and flags the mechanical failures automatically.
+Run the same check on your own site with our [free growth audit](/ai-audit), it measures load and flags the mechanical failures automatically.

@@ -8,7 +8,6 @@ import PrimaryCta from "@/components/PrimaryCta";
 import CcyFootnote from "@/components/CcyFootnote";
 import JsonLd from "@/components/JsonLd";
 import Reveal from "@/components/Reveal";
-import { MarkAbout } from "@/components/icons";
 import { pageMeta, breadcrumbLd, SITE_URL } from "@/lib/seo";
 import { buildNote } from "@/lib/currency";
 import { getCurrency, getRates } from "@/lib/currency-server";
@@ -16,7 +15,7 @@ import { getCurrency, getRates } from "@/lib/currency-server";
 export const metadata: Metadata = pageMeta({
   title: "About Anurag Sharma and Yashova",
   description:
-    "Yashova is a growth and performance marketing agency in Faridabad, Delhi NCR, run by founder Anurag Sharma, in performance marketing since 2018. Strategy, funnels, landing pages, AI integration and ads, measured by revenue, not reach.",
+    "Yashova is a growth and performance marketing agency in Faridabad, Delhi NCR, run by founder Anurag Sharma, in performance marketing since 2018.",
   path: "/about",
 });
 
@@ -174,11 +173,7 @@ export default async function About() {
         <div className="dot-grid pointer-events-none absolute inset-0" />
         <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 md:py-24 lg:grid-cols-[1.2fr_0.8fr] lg:gap-16">
           <div>
-            <p className="eyebrow has-icon rise-1">
-              <MarkAbout className="eyebrow-icon" />
-              About Anurag Sharma and Yashova
-            </p>
-            <h1 className="rise-2 mt-6 text-4xl font-bold leading-[1.05] tracking-tighter text-ink sm:text-5xl lg:text-6xl">
+            <h1 className="rise-2 text-4xl font-bold leading-[1.05] tracking-tighter text-ink sm:text-5xl lg:text-6xl">
               I build marketing systems that <span className="hl">earn.</span>
             </h1>
             <p className="rise-3 mt-6 max-w-xl text-base leading-relaxed text-ink-muted md:text-lg">
@@ -282,7 +277,6 @@ export default async function About() {
       <section className="mx-auto max-w-6xl px-6 py-20 md:py-28">
         <div className="grid gap-12 md:grid-cols-[1fr_1fr] md:gap-16">
           <Reveal>
-            <p className="eyebrow text-gold">How it started</p>
             <blockquote className="mt-6 border-l-4 border-gold pl-6 text-2xl font-semibold leading-snug tracking-tight text-ink md:text-3xl">
               Most wasted ad spend does not come from bad ads. It comes from broken tracking, slow follow-up and leads
               nobody qualified.
@@ -314,7 +308,6 @@ export default async function About() {
       {/* ===== What we do ===== */}
       <section className="mx-auto max-w-6xl px-6 py-20 md:py-28">
         <Reveal>
-          <p className="eyebrow text-gold">What we do</p>
           <h2 className="mt-5 max-w-3xl text-3xl font-bold leading-[1.08] tracking-tighter text-ink md:text-5xl">
             Ads are one part. We build <span className="hl">the whole system.</span>
           </h2>
@@ -329,7 +322,6 @@ export default async function About() {
       {/* ===== Timeline ===== */}
       <section className="border-y border-surface-line bg-surface/40">
         <div className="mx-auto max-w-6xl px-6 py-20 md:py-24">
-          <p className="eyebrow text-gold">The short version</p>
           <ol className="mt-10 grid gap-px border border-surface-line bg-surface-line md:grid-cols-4">
             {timeline.map((t, i) => (
               <li key={t.when} className="bg-void">
@@ -349,7 +341,6 @@ export default async function About() {
       {/* ===== Where the work happens ===== */}
       <section className="mx-auto max-w-6xl px-6 py-20 md:py-28">
         <Reveal>
-          <p className="eyebrow text-gold">Where the work happens</p>
           <h2 className="mt-5 max-w-2xl text-3xl font-bold leading-[1.08] tracking-tighter text-ink md:text-5xl">
             Three markets. One <span className="hl">method.</span>
           </h2>
@@ -394,7 +385,6 @@ export default async function About() {
       {/* ===== Principles ===== */}
       <section className="border-y border-surface-line bg-surface/40">
         <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
-          <p className="eyebrow text-gold">What we believe</p>
           <h2 className="mt-5 max-w-2xl text-3xl font-bold leading-[1.08] tracking-tighter text-ink md:text-5xl">
             Six rules we do not <span className="hl">bend.</span>
           </h2>
@@ -420,7 +410,6 @@ export default async function About() {
 
       {/* ===== Process ===== */}
       <section className="mx-auto max-w-6xl px-6 py-20 md:py-28">
-        <p className="eyebrow text-gold">How we work</p>
         <ol className="mt-10 grid gap-px border border-surface-line bg-surface-line sm:grid-cols-2 lg:grid-cols-3">
           {process.map((p) => (
             <li key={p.n} className="bg-void p-6">
@@ -435,7 +424,6 @@ export default async function About() {
       {/* ===== Clients ===== */}
       <section className="border-t border-surface-line bg-surface/40">
         <div className="mx-auto max-w-6xl px-6 py-20">
-          <p className="eyebrow text-gold">People who trust us with their budgets</p>
           <ul className="mt-10 flex flex-wrap justify-center gap-3">
             {clients.map((c) => (
               <li key={c.name} className="flex h-24 w-[calc(50%-0.375rem)] items-center justify-center gap-3 border border-surface-line bg-void px-4 sm:w-[calc(33.333%-0.5rem)] lg:w-[calc(20%-0.6rem)]">

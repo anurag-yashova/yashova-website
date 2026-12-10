@@ -1,4 +1,4 @@
-/** Pure region helpers — safe in middleware, server and client code. */
+/** Pure region helpers, safe in middleware, server and client code. */
 
 /** Cookie holding the visitor's detected country (2-letter code). Written by
  *  middleware.ts from Vercel's x-vercel-ip-country header. Separate from the

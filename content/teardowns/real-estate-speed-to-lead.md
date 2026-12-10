@@ -35,7 +35,7 @@ Cost per lead on this campaign is almost certainly excellent. Property enquiries
 
 Cost per **site visit** is a different number entirely, and it is the only one that pays salaries.
 
-A funnel producing 400 leads a month at ₹30 looks like a triumph on the dashboard. If eleven of them visit the property, the real cost per visit is around ₹1,090 — and that is before anyone considers how many visits convert.
+A funnel producing 400 leads a month at ₹30 looks like a triumph on the dashboard. If eleven of them visit the property, the real cost per visit is around ₹1,090, and that is before anyone considers how many visits convert.
 
 ## Where the eleven hours go
 
@@ -51,7 +51,7 @@ A message containing the project name, location, starting price and a floor plan
 
 Withholding price is a habit inherited from print advertising, where space was expensive and the phone call was the point.
 
-Online it works against you twice. It attracts everyone regardless of budget, so you pay for clicks from people who could never buy. And it signals hesitancy — buyers read it as "expensive, and they know it."
+Online it works against you twice. It attracts everyone regardless of budget, so you pay for clicks from people who could never buy. And it signals hesitancy, buyers read it as "expensive, and they know it."
 
 Stating a starting price, or even an EMI, does the filtering before you pay for it.
 
@@ -68,6 +68,6 @@ That last one is the difference between a lead generation campaign and a sales c
 
 ## Caveat
 
-We saw one enquiry, not their CRM. It is possible we caught them on a bad evening, and it is possible their close rate is fine. But the absence of any automated acknowledgement is structural, not circumstantial — that gap exists for every lead, every night.
+We saw one enquiry, not their CRM. It is possible we caught them on a bad evening, and it is possible their close rate is fine. But the absence of any automated acknowledgement is structural, not circumstantial, that gap exists for every lead, every night.
 
 If you want the same test run against your own funnel, the [free growth audit](/ai-audit) scans the page automatically, and a [teardown call](/strategy-call) covers the follow-up layer we cannot see from outside.

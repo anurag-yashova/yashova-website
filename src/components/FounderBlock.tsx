@@ -20,7 +20,6 @@ export default function FounderBlock({ showLink = true }: { showLink?: boolean }
               />
             </div>
             <div>
-              <p className="eyebrow text-gold">The person behind Yashova</p>
               <h2 className="mt-4 text-3xl font-semibold tracking-tight text-ink md:text-4xl">
                 Anurag Sharma
               </h2>

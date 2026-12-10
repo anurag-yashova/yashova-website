@@ -1,6 +1,6 @@
 ---
 title: "D2C Brand Scaling in India: From First Sale to ₹10L Monthly Revenue"
-excerpt: "The sequence that takes an Indian D2C brand from inconsistent sales to predictable monthly revenue — contribution margin, creative volume, retention economics, and the scaling mistakes that kill profitable brands."
+excerpt: "The sequence that takes an Indian D2C brand from inconsistent sales to predictable monthly revenue, contribution margin, creative volume, retention economics, and the scaling mistakes that kill profitable brands."
 publishedAt: "2026-11-07"
 keywords: ["D2C brand scaling India", "ecommerce performance marketing India", "Meta ads for D2C", "Shopify ads India"]
 ---
@@ -21,7 +21,7 @@ Your **breakeven ROAS** is what matters. If contribution margin is 40%, you need
 
 Do not launch a catalogue campaign for eleven SKUs on day one.
 
-Pick the product with the best margin and the clearest story. Run it to two or three distinct audience hypotheses with three creatives each. You are not looking for scale yet — you are looking for the combination where cost per purchase sits below breakeven consistently for two weeks.
+Pick the product with the best margin and the clearest story. Run it to two or three distinct audience hypotheses with three creatives each. You are not looking for scale yet, you are looking for the combination where cost per purchase sits below breakeven consistently for two weeks.
 
 Most brands skip this and scale a product that was never profitable, then blame the platform.
 
@@ -31,7 +31,7 @@ Once product-audience fit is proven, the bottleneck moves. It stops being target
 
 Meta's algorithm finds the audience. Your job is giving it enough distinct angles to find them with: the problem angle, the transformation angle, the ingredient or craft angle, the social proof angle, the objection-handling angle.
 
-Brands that scale past ₹10L monthly almost universally have a creative production system — not an agency that makes four ads a month.
+Brands that scale past ₹10L monthly almost universally have a creative production system, not an agency that makes four ads a month.
 
 ## Phase three: fix the tracking before increasing budget
 
@@ -41,7 +41,7 @@ Server-side Conversion API with purchase value passed correctly is not optional 
 
 ## Phase four: retention, or the maths stops working
 
-Acquisition costs rise as you scale. That is not a failure — it is the auction. The brands that survive it are the ones where a customer is worth more than one order.
+Acquisition costs rise as you scale. That is not a failure, it is the auction. The brands that survive it are the ones where a customer is worth more than one order.
 
 Two levers matter most in Indian D2C:
 

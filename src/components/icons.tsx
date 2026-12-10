@@ -1,4 +1,4 @@
-/** Custom icon set — hand-drawn for Yashova, 24x24, 1.8px stroke, gold-tintable. */
+/** Custom icon set, hand-drawn for Yashova, 24x24, 1.8px stroke, gold-tintable. */
 
 type IconProps = { className?: string };
 

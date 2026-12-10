@@ -1,6 +1,6 @@
 ---
 title: "NGO Fundraising Through Meta Ads: A Complete Framework"
-excerpt: "A practical framework for Indian nonprofits running donation campaigns — infrastructure, creative principles, payment friction, attribution, and the board-level reporting that keeps digital funded."
+excerpt: "A practical framework for Indian nonprofits running donation campaigns, infrastructure, creative principles, payment friction, attribution, and the board-level reporting that keeps digital funded."
 publishedAt: "2026-11-11"
 keywords: ["NGO fundraising India", "nonprofit Meta ads", "donation campaign strategy", "digital fundraising nonprofit India"]
 ---
@@ -13,7 +13,7 @@ This is the framework we use, in the order it should be built.
 
 The most common state we find: a website that describes the organisation beautifully and converts almost nobody.
 
-An informational site assumes the visitor already trusts you. A donation page has to build that trust on the page itself, in sequence — credibility signals, then emotional resonance, then a frictionless ask.
+An informational site assumes the visitor already trusts you. A donation page has to build that trust on the page itself, in sequence, credibility signals, then emotional resonance, then a frictionless ask.
 
 Practical checklist before any budget is spent:
 
@@ -32,7 +32,7 @@ Two reasons this matters more for nonprofits than for e-commerce.
 
 First, optimisation: browser-only Pixel tracking misses a substantial share of conversions, so the algorithm learns from a partial picture of who actually gives.
 
-Second, governance: when you go to your board and argue that digital fundraising deserves next year's budget, you need numbers that hold up. Attribution gaps do not just cost efficiency — they cost institutional confidence in the channel.
+Second, governance: when you go to your board and argue that digital fundraising deserves next year's budget, you need numbers that hold up. Attribution gaps do not just cost efficiency, they cost institutional confidence in the channel.
 
 Implement Meta Pixel and Conversion API together, with events on page visit, donation initiated, and donation completed, with value passed.
 
@@ -46,7 +46,7 @@ Test across formats, because donor psychology is not uniform. The creative that 
 
 ## 4. Expect a mobile-first, fast-deciding donor
 
-On one campaign, 96.99% of donations came through UPI. That is not a payment statistic — it is a description of the donor: on a phone, deciding in a single session, unwilling to tolerate friction.
+On one campaign, 96.99% of donations came through UPI. That is not a payment statistic, it is a description of the donor: on a phone, deciding in a single session, unwilling to tolerate friction.
 
 Design for that person. Fast page, few fields, UPI first, no account creation.
 
@@ -56,13 +56,13 @@ Run distinct audience and creative hypotheses in sequence rather than simultaneo
 
 The expensive tests were not waste. They identified the donor cohort the final campaign found efficiently.
 
-When scaling, campaign budget optimisation generally outperforms manual allocation — donor intent clusters in specific time windows that rigid budgets miss.
+When scaling, campaign budget optimisation generally outperforms manual allocation, donor intent clusters in specific time windows that rigid budgets miss.
 
 ## 6. Watch disputes and refunds as a trust signal
 
 Across 11,246 transactions on the campaign above, disputes were ₹0.00 and refunds totalled ₹40 on a single transaction.
 
-That is not just a clean ledger. It means the journey was clear enough that nobody felt deceived — which is the entire currency a nonprofit runs on.
+That is not just a clean ledger. It means the journey was clear enough that nobody felt deceived, which is the entire currency a nonprofit runs on.
 
 If your refund or dispute rate is climbing, the creative is probably promising something the donation page does not deliver.
 

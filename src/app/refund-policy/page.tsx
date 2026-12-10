@@ -13,7 +13,6 @@ export default function RefundPolicy() {
   return (
     <>
     <PageHero
-      eyebrow="Plain terms, plainly stated"
         icon={MarkPolicy}
       title="Refund Policy"
       index="07"

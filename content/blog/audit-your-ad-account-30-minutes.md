@@ -1,6 +1,6 @@
 ---
 title: "How to Audit Your Own Ad Account in 30 Minutes"
-excerpt: "A structured self-audit any business owner can run without an agency — eight checks, in order of impact, with what a healthy answer looks like for each."
+excerpt: "A structured self-audit any business owner can run without an agency, eight checks, in order of impact, with what a healthy answer looks like for each."
 publishedAt: "2026-10-03"
 keywords: ["Facebook ads audit", "ad account audit checklist", "Meta ads not performing", "digital marketing audit"]
 ---
@@ -93,12 +93,12 @@ Count how many checks failed.
 
 **0–1:** Your account is in good shape. Focus on scaling and creative.
 
-**2–3:** Normal. Fix in the order listed — tracking first, always.
+**2–3:** Normal. Fix in the order listed, tracking first, always.
 
 **4+:** You are likely wasting a substantial share of spend. Stop scaling until the first three are fixed; scaling amplifies the leaks.
 
 ## The bias to watch for
 
-The instinct when results are poor is to change creative, because creative is visible and changeable. Most of the time the problem is upstream in tracking or downstream in follow-up — places where nothing looks broken because nothing looks like anything.
+The instinct when results are poor is to change creative, because creative is visible and changeable. Most of the time the problem is upstream in tracking or downstream in follow-up, places where nothing looks broken because nothing looks like anything.
 
 For an automated version of the site-side checks, our [growth audit tool](/ai-audit) runs a live scan of your page in about a minute.

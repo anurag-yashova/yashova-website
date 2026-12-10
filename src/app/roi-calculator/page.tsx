@@ -15,7 +15,6 @@ export default function ROICalculatorPage() {
   return (
     <>
     <PageHero
-      eyebrow="Run your own numbers"
         icon={MarkTool}
       index="04"
       title={<>ROI <span className="hl">Calculator</span></>}

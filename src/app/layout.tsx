@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   icons: { icon: "/icon-512.png", apple: "/apple-touch-icon.png" },
   alternates: { canonical: "/" },
   title: {
-    default: "Yashova — Funnels, Strategy and Performance Marketing Agency in Delhi NCR",
+    default: "Yashova | Funnels, Strategy & Performance Marketing, Delhi NCR",
     template: "%s | Yashova",
   },
   description:
@@ -61,14 +61,14 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: "https://yashova.com",
     siteName: "Yashova",
-    title: "Yashova — Funnels, Strategy and Performance Marketing Agency in Delhi NCR",
+    title: "Yashova | Funnels, Strategy & Performance Marketing, Delhi NCR",
     description:
       "No hype. Just revenue. Marketing systems that track spend, qualify leads, and maximize ROI.",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Yashova — Not Loud. Unignorable." }],
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Yashova. Not Loud. Unignorable." }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yashova — Funnels, Strategy and Performance Marketing Agency in Delhi NCR",
+    title: "Yashova | Funnels, Strategy & Performance Marketing, Delhi NCR",
     description: "No hype. Just revenue.",
     images: ["/og-image.png"],
   },

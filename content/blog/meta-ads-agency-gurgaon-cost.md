@@ -15,7 +15,7 @@ Three pricing models dominate the Delhi NCR market.
 
 **Percentage of ad spend.** Usually 10–20%. Common above ₹5,00,000 monthly spend. The structural problem is obvious: the agency earns more when you spend more, whether or not spending more is right.
 
-**Retainer plus performance.** A lower base with a bonus tied to revenue or qualified leads. Best alignment, hardest to administer — it only works if attribution is clean, which brings us back to tracking.
+**Retainer plus performance.** A lower base with a bonus tied to revenue or qualified leads. Best alignment, hardest to administer, it only works if attribution is clean, which brings us back to tracking.
 
 The useful test is the ratio. If management fees exceed roughly 20–25% of your ad spend, the economics are strained. Below ₹1,00,000 monthly spend, most agency relationships struggle to pay for themselves, and you may be better served by a one-time setup plus training.
 
@@ -25,7 +25,7 @@ At the lower end, expect campaign setup and management, basic creative direction
 
 At the middle, expect Pixel and Conversion API implementation, structured audience and creative testing, landing page recommendations, and fortnightly reviews.
 
-At the upper end, expect full funnel ownership — tracking architecture, landing page builds, WhatsApp or CRM automation, creative production, and a named strategist you can call.
+At the upper end, expect full funnel ownership, tracking architecture, landing page builds, WhatsApp or CRM automation, creative production, and a named strategist you can call.
 
 If a proposal at the top of the range reads like the bottom of the range, that is your answer.
 
@@ -47,7 +47,7 @@ The single most important benchmark is not on this list, because only you know i
 
 ## Frequency is the number nobody watches
 
-Below 1.5, you are relying on a single impression to do the work — rarely enough for anything considered.
+Below 1.5, you are relying on a single impression to do the work, rarely enough for anything considered.
 
 Above 3.5, fatigue sets in: the same people keep seeing the same ad, costs climb, and results fall. The reflex is to raise the budget, which accelerates the problem.
 
@@ -61,7 +61,7 @@ It should be readable in five minutes. Reports that require a walkthrough call t
 
 ## When the problem is not the ads
 
-If your cost per lead is acceptable but nothing converts to revenue, the issue sits after the click — landing page, offer, qualification, or follow-up speed.
+If your cost per lead is acceptable but nothing converts to revenue, the issue sits after the click, landing page, offer, qualification, or follow-up speed.
 
 Changing creative will not fix it. Neither will changing agency, if the new one also only touches the ad account.
 

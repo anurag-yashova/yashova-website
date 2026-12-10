@@ -21,9 +21,6 @@ import {
   MapIcon,
   TeamIcon,
   ScaleUpIcon,
-  MarkSignal,
-  MarkCase,
-  MarkTool,
 } from "@/components/icons";
 import PrimaryCta from "@/components/PrimaryCta";
 import ServiceGrid from "@/components/ServiceGrid";
@@ -87,7 +84,7 @@ const testimonials = [
     video: "/videos/buyernest.mp4",
     label: "Buyernest",
     role: "B2B lead generation · automation & nurture",
-    quote: "We started with zero expectations. In four weeks our leads went from 120 to 340+ — and the quality changed more than the number. People were actually ready to buy.",
+    quote: "We started with zero expectations. In four weeks our leads went from 120 to 340+, and the quality changed more than the number. People were actually ready to buy.",
   },
   {
     video: "/videos/theaudiolearning.mp4",
@@ -105,7 +102,7 @@ const testimonials = [
     video: "/videos/fundraising.mp4",
     label: "Knowledge Prism",
     role: "End-to-end marketing",
-    quote: "In under 30 days our leads went from 200 to 600+. What actually changed was intent — we started hearing from people who genuinely wanted this, not just clickers.",
+    quote: "In under 30 days our leads went from 200 to 600+. What actually changed was intent, we started hearing from people who genuinely wanted this, not just clickers.",
   },
   {
     video: "/videos/life_coach.mp4",
@@ -121,11 +118,11 @@ const testimonials = [
   },
 ];
 
-const homeTitle = "Yashova | Funnels, Strategy and Performance Marketing Agency in Delhi NCR";
+const homeTitle = "Yashova | Funnels, Strategy & Performance Marketing, Delhi NCR";
 const homeMeta = pageMeta({
   title: homeTitle,
   description:
-    "No hype. Just revenue. Yashova builds strategy, funnels, landing pages, AI integration, WhatsApp automation and ad campaigns that track spend, qualify leads and maximise ROI. Based in Faridabad, Delhi NCR.",
+    "No hype. Just revenue. Strategy, funnels, landing pages, AI and ad campaigns built as one system by Yashova in Faridabad, Delhi NCR.",
   path: "/",
 });
 export const metadata: Metadata = {
@@ -292,12 +289,11 @@ export default async function Home() {
       <section className="border-y border-surface-line">
         <div className="mx-auto max-w-6xl px-6 py-20 md:py-24">
           <Reveal>
-            <p className="eyebrow has-icon"><MarkSignal className="eyebrow-icon" />Before we touched it / after</p>
             <h2 className="mt-5 max-w-2xl text-3xl font-bold leading-[1.08] tracking-tighter text-ink md:text-5xl">
               Same budget. <span className="hl">Different arithmetic.</span>
             </h2>
             <p className="mt-4 max-w-lg text-sm leading-relaxed text-ink-muted">
-              Cost per result on accounts we took over &mdash; before and after
+              Cost per result on accounts we took over, before and after
               the tracking, funnel and follow-up were rebuilt.
             </p>
           </Reveal>
@@ -352,7 +348,6 @@ export default async function Home() {
       <section className="scan-top border-y border-surface-line">
         <div className="mx-auto max-w-6xl px-6 py-20 md:py-24">
           <Reveal>
-            <p className="eyebrow has-icon"><MarkCase className="eyebrow-icon" />The diagnosis</p>
             <h2 className="mt-5 max-w-2xl text-3xl font-bold leading-[1.08] tracking-tighter text-ink md:text-5xl">
               Your ads aren&apos;t the problem. <span className="hl">The leak is after the click.</span>
             </h2>
@@ -363,7 +358,7 @@ export default async function Home() {
           <Reveal delay={100}>
             <p className="mt-12 max-w-2xl text-lg font-medium leading-snug text-ink md:text-xl">
               More ads never fixed a leaking funnel. Hacks expire, systems
-              compound &mdash; and the system is the part nobody sells you.
+              compound, and the system is the part nobody sells you.
             </p>
           </Reveal>
         </div>
@@ -375,13 +370,11 @@ export default async function Home() {
           <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
             <Reveal from="left">
               <div className="lg:sticky lg:top-28">
-                <p className="eyebrow has-icon"><MarkTool className="eyebrow-icon" />One campaign, taken to scale</p>
                 <h2 className="mt-5 text-3xl font-bold leading-[1.08] tracking-tighter text-ink md:text-5xl">
                   Where the money <span className="hl">actually goes</span>
                 </h2>
                 <p className="mt-5 max-w-sm text-sm leading-relaxed text-ink-muted">
-                  Every stage below is drawn to scale from one real account &mdash;
-                  120 days, ₹18.6L spent, ₹1.02Cr returned. Most agencies show you
+                  Every stage below is drawn to scale from one real account: 120 days, ₹18.6L spent, ₹1.02Cr returned. Most agencies show you
                   the first line. The business is decided by the last one.
                 </p>
                 <Link

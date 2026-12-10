@@ -1,7 +1,7 @@
 import CountUp from "@/components/CountUp";
 import Reveal from "@/components/Reveal";
 
-/** Swiss grid stat band — replaces decorative marquee with substance.
+/** Swiss grid stat band, replaces decorative marquee with substance.
  *  Four numbers that a prospect actually weighs, on hairline rules. */
 const stats = [
   { value: "₹4Cr+", label: "Ad spend managed profitably", note: "Across 150+ brands" },

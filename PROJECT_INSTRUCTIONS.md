@@ -818,3 +818,12 @@ bots. Never log or commit `META_CAPI_TOKEN`.
 - The films use NO client numbers (the site should not revolve only around case studies). Keep it that way.
 - Videos must be readable without sound, light, load only after idle (hero) or on press (audit), respect reduced-motion and Data Saver (hero), and have a pause or controls.
 - Removed arrows inside the audit tool (strategy call button, impact axis) to follow the no-arrows rule.
+
+## Look-and-feel rules added Dec 10 (Anurag: "it must look custom and professional, not AI made")
+- NO kicker labels: the small gold-line plus tracked-caps mono lines above headings (the old `.eyebrow` pattern, e.g. "Website Growth Audit · By Yashova", "How it works", "Start your audit") were removed everywhere, including inside both films. Do not add new ones. `.eyebrow` now only styles small plain sentence-case labels (country names, "What happens next", 404 and "Received" notes). `PageHero` no longer renders an eyebrow.
+- NO long dashes (em dashes) in visible copy, blog posts, case studies, metadata or the audit tool. Use commas, colons or full stops. Short "—" placeholders for empty values inside code are fine.
+- Avoid filler phrases that read as generated ("No fluff", "analyst-grade", "next-level").
+- Light-mode gold is now `#876710` (text contrast 5:1). Do not lighten it.
+- SEO helper: `pageMeta` trims descriptions to about 158 characters at a sentence or word and drops the "| Yashova" suffix when the title would pass 62 characters. Home title: "Yashova | Funnels, Strategy & Performance Marketing, Delhi NCR".
+- Hero film starts after the first interaction or 5 seconds so the poster stays the LCP element.
+- Sandbox note: Google Fonts are blocked in the build sandbox, so test builds strip the fonts in layout.tsx and restore it. Always check `grep -c Space_Grotesk src/app/layout.tsx` is 2 before committing. Stop old `next start` processes by PID (`ps aux | grep next`), not by name.

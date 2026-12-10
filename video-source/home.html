@@ -17,7 +17,7 @@ function bg() {
   for (let x = -gs; x < W + gs; x += gs) for (let y = -gs; y < H + gs; y += gs) ctx.fillRect(x + ox, y + ((T * 3) % gs), 2, 2);
   bokeh(26, 7, 0.55);
 }
-function hud(k) {
+function hud(k) { return;
   const [a, b] = SC[k]; const al = win(a + 0.05, b, 0.4, 0.3);
   ctx.save(); ctx.globalAlpha = al;
   mono(TAGS[k], M, 100, 24, C.gold, { ls: 5 });
@@ -110,7 +110,6 @@ function sceneB() {
     ctx.shadowColor = "rgba(0,0,0,.55)"; ctx.shadowBlur = 40; ctx.shadowOffsetY = 18;
     rr(x, y, cw, ch, 8); ctx.fillStyle = C.s1; ctx.fill(); ctx.shadowColor = "transparent";
     ctx.strokeStyle = C.line; ctx.lineWidth = 2; ctx.stroke();
-    mono("LEAK " + c.k, x + 28, y + 52, 22, C.red, { ls: 4 });
     rr(x + cw - 50, y + 32, 14, 14, 7); ctx.fillStyle = C.red; ctx.globalAlpha *= 0.5 + 0.5 * Math.sin(T * 5 + i); ctx.fill(); ctx.globalAlpha = clamp(p * 2) * dim;
     label(c.t, x + 28, y + 128, 46, C.ink, { weight: 700, ls: -1.4 });
     cardViz(i, x + 28, y + 160, cw - 56, ch - 180, c.s + 0.3);
@@ -171,7 +170,7 @@ function sceneC() {
       const right = Math.cos(ang) > 0.2, left = Math.cos(ang) < -0.2;
       ctx.globalAlpha = al * clamp(p * 2);
       label(n, lx + (right ? 4 : left ? -4 : 0), ly + (Math.sin(ang) < -0.5 ? -6 : 14), 46, C.ink, { weight: 700, ls: -1.2, align: right ? "left" : left ? "right" : "center" });
-      if (Math.sin(ang) > -0.5) mono(String(i + 1).padStart(2, "0"), lx + (right ? 4 : left ? -4 : 0), ly + (Math.sin(ang) < -0.5 ? -52 : 50), 20, C.gold, { ls: 4, align: right ? "left" : left ? "right" : "center" });
+      if (false) mono(String(i + 1).padStart(2, "0"), lx + (right ? 4 : left ? -4 : 0), ly + (Math.sin(ang) < -0.5 ? -52 : 50), 20, C.gold, { ls: 4, align: right ? "left" : left ? "right" : "center" });
       ctx.globalAlpha = al;
     });
     ctx.restore();
@@ -225,8 +224,8 @@ function sceneE() {
     label("Get your free audit", W / 2, by + bh / 2 + 17, 52, "#15130a", { align: "center", weight: 700, ls: -1.2 });
     ctx.restore();
   }
-  const up = prog(T, 28.1, 28.8); mono("yashova.com/ai-audit", W / 2, 790, 32, C.ink, { align: "center", ls: 2, alpha: up });
-  mono("Free. About a minute. No spam.", W / 2, 840, 22, C.muted, { align: "center", ls: 3, alpha: prog(T, 28.4, 29) });
+  const up = prog(T, 28.1, 28.8); label("yashova.com/ai-audit", W / 2, 792, 36, C.ink, { align: "center", weight: 700, ls: -0.5, alpha: up });
+  label("Free. About a minute. No spam.", W / 2, 842, 26, C.muted, { align: "center", alpha: prog(T, 28.4, 29) });
   if (wm.complete) { ctx.globalAlpha = al * prog(T, 28.6, 29.4); const ww = 230, hh = ww * wm.naturalHeight / wm.naturalWidth; ctx.drawImage(wm, (W - ww) / 2, 912, ww, hh); }
   ctx.restore();
 }

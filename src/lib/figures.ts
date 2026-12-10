@@ -1,5 +1,5 @@
 /** Named data visuals available to articles via [[figure:key]].
- *  Every number here traces to a verified source — see case-studies.ts. */
+ *  Every number here traces to a verified source, see case-studies.ts. */
 
 type Spec =
   | { kind: "delta"; props: { label: string; before: string; after: string; ratio: number; note?: string } }
@@ -33,13 +33,13 @@ export const figures: Record<string, Spec> = {
     props: {
       title: "13 structured tests · cost per result in sequence",
       rows: [
-        { label: "Campaign A — early baseline", value: "₹175.61", pct: 72 },
-        { label: "Campaign B — audience test", value: "₹193.07", pct: 80 },
-        { label: "Campaign C — creative test", value: "₹242.34", pct: 100 },
-        { label: "Campaign E — broad, no audience", value: "₹158.50", pct: 65 },
-        { label: "Campaign D — scaled Advantage+", value: "₹85.48", pct: 35, highlight: true },
+        { label: "Campaign A, early baseline", value: "₹175.61", pct: 72 },
+        { label: "Campaign B, audience test", value: "₹193.07", pct: 80 },
+        { label: "Campaign C, creative test", value: "₹242.34", pct: 100 },
+        { label: "Campaign E, broad, no audience", value: "₹158.50", pct: 65 },
+        { label: "Campaign D, scaled Advantage+", value: "₹85.48", pct: 35, highlight: true },
       ],
-      note: "The expensive middle tests were not failures. They mapped the donor cohort that the final campaign then found efficiently. Longer bars are worse — this is cost, not performance.",
+      note: "The expensive middle tests were not failures. They mapped the donor cohort that the final campaign then found efficiently. Longer bars are worse, this is cost, not performance.",
     },
   },
   "tal-funnel": {
@@ -53,7 +53,7 @@ export const figures: Record<string, Spec> = {
         { label: "Qualified", value: "5,800", pct: 22 },
         { label: "Admissions", value: "780", pct: 9 },
       ],
-      note: "Bars are drawn to relative scale, not to raw proportion — at true scale the last stage would be invisible, which is itself the point.",
+      note: "Bars are drawn to relative scale, not to raw proportion, at true scale the last stage would be invisible, which is itself the point.",
     },
   },
   "upi-share": {

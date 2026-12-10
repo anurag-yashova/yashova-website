@@ -13,7 +13,7 @@ Revenue is a chain of multiplications:
 
 **Traffic × page conversion × lead quality × contact rate × close rate × order value**
 
-Double the traffic and you double revenue only if every other term holds. In practice, the other terms are where the losses sit — and buying more traffic multiplies a broken chain.
+Double the traffic and you double revenue only if every other term holds. In practice, the other terms are where the losses sit, and buying more traffic multiplies a broken chain.
 
 If your page converts at 1% and your leads are contacted a day later, ten times the traffic gives you ten times the waste.
 
@@ -23,7 +23,7 @@ Work down the chain and find the first term that is unusually low.
 
 **Traffic quality.** Are visitors arriving from campaigns optimised for clicks rather than conversions? If the objective says Traffic or Link Clicks, you bought browsers.
 
-**Page conversion.** Below about 2% for lead generation is a page problem — usually load time, form length, or an offer that gives no reason to act.
+**Page conversion.** Below about 2% for lead generation is a page problem, usually load time, form length, or an offer that gives no reason to act.
 
 **Lead quality.** If leads arrive but never fit, qualification is missing from the form.
 
@@ -56,7 +56,7 @@ Each of these costs nothing and each of them changes the return on every rupee y
 
 It genuinely sometimes is: when your page converts well, leads are contacted fast, close rates are healthy, and you are profitable at current volume.
 
-Then scale — in steps, not doublings, because sharp increases reset learning and push delivery into weaker inventory.
+Then scale, in steps, not doublings, because sharp increases reset learning and push delivery into weaker inventory.
 
 The test is simple: **are you currently making money on the traffic you already have?** If yes, buy more. If no, more of it will not help.
 

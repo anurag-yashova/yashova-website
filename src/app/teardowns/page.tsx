@@ -27,11 +27,10 @@ export default function Teardowns() {
   return (
     <>
       <PageHero
-        eyebrow="Nothing here is a client"
         icon={MarkSearch}
         index="02"
         title={<>We audit ads <span className="hl">in public.</span></>}
-        lead="Live campaigns, real landing pages, honest diagnoses. We do not publish our clients' creative — we publish the thinking. Brands are anonymised; the failures are not."
+        lead="Live campaigns, real landing pages, honest diagnoses. We do not publish our clients' creative, we publish the thinking. Brands are anonymised; the failures are not."
       />
 
       <section className="mx-auto max-w-6xl px-6 py-16">
@@ -82,7 +81,6 @@ export default function Teardowns() {
 
         <Reveal>
           <div className="mt-16 border border-surface-line p-8">
-            <p className="eyebrow">Want yours done</p>
             <h2 className="mt-4 max-w-xl text-2xl font-bold tracking-tight text-ink md:text-3xl">
               We will run the same teardown on your account.
             </h2>

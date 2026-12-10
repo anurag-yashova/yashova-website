@@ -11,7 +11,7 @@ Here is what to know before hiring anyone in Delhi to run it.
 
 ## Where Google fits versus Meta
 
-Google captures existing demand. Someone typing "CPC medical coding course fees" already wants the thing. Meta creates demand — it puts an offer in front of people who were not looking.
+Google captures existing demand. Someone typing "CPC medical coding course fees" already wants the thing. Meta creates demand, it puts an offer in front of people who were not looking.
 
 Most businesses need both, but the order matters. If people are already searching for what you sell, start with Google: it is the shorter path to revenue. If nobody knows your category exists, start with Meta, because there is no search volume to capture.
 
@@ -39,13 +39,13 @@ Ask any prospective agency about these three. The answers are diagnostic.
 
 ## Benchmarks worth watching
 
-Quality Score matters because it directly affects what you pay per click — improving relevance lowers cost without touching bids.
+Quality Score matters because it directly affects what you pay per click, improving relevance lowers cost without touching bids.
 
 Search impression share tells you how much of the available demand you are capturing. Low share with good ROAS usually means you should raise budget.
 
 Conversion rate by keyword matters more than overall conversion rate, because it shows which searches actually buy. A keyword with high volume and no conversions is a subsidy you are paying.
 
-Search terms report — not keywords, *terms* — shows what people actually typed. Review it weekly. It is the single highest-return half hour in Google Ads management.
+Search terms report, not keywords, *terms*, shows what people actually typed. Review it weekly. It is the single highest-return half hour in Google Ads management.
 
 ## What management costs
 
@@ -65,7 +65,7 @@ Below about ₹75,000 monthly ad spend, ongoing agency management often does not
 
 Google Ads optimises on the conversions you report. Report the wrong thing and it will get very good at producing the wrong thing.
 
-Define conversions as the action that has business value — a qualified form submission, a booked call, a purchase — and where possible send offline conversion data back so the platform learns which leads actually became customers. Without that loop, you are optimising for form fills, and form fills are not revenue.
+Define conversions as the action that has business value, a qualified form submission, a booked call, a purchase, and where possible send offline conversion data back so the platform learns which leads actually became customers. Without that loop, you are optimising for form fills, and form fills are not revenue.
 
 ## Before you sign
 

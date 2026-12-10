@@ -1,19 +1,19 @@
 ---
 title: "Cutting Cost Per Result by 51%: What Actually Moved the Number"
-excerpt: "Cost per result fell from ₹175.61 to ₹85.48 on a live campaign. Here is the honest breakdown of what caused it — and why most of the credit goes to something nobody finds interesting."
+excerpt: "Cost per result fell from ₹175.61 to ₹85.48 on a live campaign. Here is the honest breakdown of what caused it, and why most of the credit goes to something nobody finds interesting."
 publishedAt: "2026-09-02"
 keywords: ["reduce cost per result Meta ads", "lower cost per lead", "Meta ads optimization India", "conversion API benefits"]
 exhibits:
   - src: "/images/case-studies/hhf-2.jpg"
-    caption: "The cost-per-result column in sequence — ₹175.61 baseline through to ₹85.48 on the scaled campaign."
+    caption: "The cost-per-result column in sequence, ₹175.61 baseline through to ₹85.48 on the scaled campaign."
   - src: "/images/case-studies/hhf-4.jpg"
-    caption: "Ad-level spend distribution — CBO concentrating budget on the winning ad automatically."
+    caption: "Ad-level spend distribution, CBO concentrating budget on the winning ad automatically."
 
 ---
 
 Halving cost per result sounds like a creative breakthrough. It usually is not.
 
-On the campaign below, cost per result fell 51% — ₹175.61 to ₹85.48. Here is what each factor actually contributed.
+On the campaign below, cost per result fell 51%, ₹175.61 to ₹85.48. Here is what each factor actually contributed.
 
 [[figure:cpr-drop]]
 
@@ -29,7 +29,7 @@ The account had Meta Pixel installed and no Conversion API.
 
 Browser-side tracking alone loses a substantial share of conversions to iOS privacy restrictions and ad blockers. The platform then optimises toward the people it *can* see converting, which is a biased sample of the people who actually convert.
 
-Once server-side tracking ran alongside the Pixel — with events on donation initiated, completed, and thank-you view — the algorithm had a materially more complete picture. It stopped optimising toward a distorted version of the buyer.
+Once server-side tracking ran alongside the Pixel, with events on donation initiated, completed, and thank-you view, the algorithm had a materially more complete picture. It stopped optimising toward a distorted version of the buyer.
 
 This is unglamorous, invisible in any report, and produced more improvement than anything else we did.
 
@@ -43,7 +43,7 @@ Structured testing produces compounding efficiency. Random testing produces rand
 
 ## Landing page: removing steps, not adding persuasion
 
-The original page was informational — built to explain, not to convert. Every additional step between intent and completion costs conversion rate, and paid traffic makes that cost recurring.
+The original page was informational, built to explain, not to convert. Every additional step between intent and completion costs conversion rate, and paid traffic makes that cost recurring.
 
 We shortened the form, moved credibility signals above the ask, and made the call to action unmissable. No new copywriting genius. Just fewer places to lose people.
 
@@ -63,7 +63,7 @@ Manual budget shifting would have reached the same conclusion slower, and by the
 
 In order of expected impact:
 
-1. **Check whether Conversion API is live.** Not "the Pixel is installed" — server-side, with mapped events. This is the highest-leverage fix in most Indian ad accounts right now.
+1. **Check whether Conversion API is live.** Not "the Pixel is installed", server-side, with mapped events. This is the highest-leverage fix in most Indian ad accounts right now.
 2. **Look at what event you are optimising for.** If it is link clicks or landing page views, you are asking the platform to find clickers, and it will.
 3. **Time your landing page on mobile data.** Not on your office wifi on a laptop.
 4. **Design your next three tests as a sequence,** where each one narrows the next decision.

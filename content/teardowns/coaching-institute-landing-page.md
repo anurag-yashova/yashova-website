@@ -19,7 +19,7 @@ findings:
     detail: "The creative leads with a limited-period offer. The landing page leads with the institute's history. Message mismatch between ad and page is one of the most expensive and most common failures in paid acquisition."
   - severity: major
     title: "No qualification, so the sales team sorts manually"
-    detail: "Nothing in the form separates someone enrolling this week from someone browsing for next year. That sorting still happens — it just happens on the phone, at the cost of counsellor hours instead of a dropdown."
+    detail: "Nothing in the form separates someone enrolling this week from someone browsing for next year. That sorting still happens, it just happens on the phone, at the cost of counsellor hours instead of a dropdown."
   - severity: minor
     title: "Call-to-action below the fold on mobile"
     detail: "On a 6.1 inch screen the primary button sits after two scrolls. It should be visible at rest."
@@ -27,13 +27,13 @@ findings:
 
 ## What we looked at
 
-Ads running publicly on Meta for a Delhi NCR coaching institute, the landing page they point to, and the page's behaviour on a mid-range Android phone over 4G. No account access, no insider data — everything here is observable by anyone who clicks the ad.
+Ads running publicly on Meta for a Delhi NCR coaching institute, the landing page they point to, and the page's behaviour on a mid-range Android phone over 4G. No account access, no insider data, everything here is observable by anyone who clicks the ad.
 
 We estimate spend from ad library activity and delivery breadth. Treat the number as an order of magnitude, not a precise figure.
 
 ## The core problem
 
-This is not a traffic problem. The creative is doing its job — the ads are specific, the offer is clear, and the click-through looks healthy for the category.
+This is not a traffic problem. The creative is doing its job, the ads are specific, the offer is clear, and the click-through looks healthy for the category.
 
 The money is lost between the click and the form.
 
@@ -45,7 +45,7 @@ Then the form asks for eleven fields.
 
 Every field after the fourth reduces completion. The exact figure varies by category, but the direction never does. For a course enquiry, four fields are enough: name, phone, one qualification question, one timeline question.
 
-The timeline question is the valuable one. "How soon do you want to enrol — right away, this month, or exploring" tells the counsellor more than qualification, city, and year of passing combined, because it sorts the list by intent at the moment of maximum honesty.
+The timeline question is the valuable one. "How soon do you want to enrol, right away, this month, or exploring" tells the counsellor more than qualification, city, and year of passing combined, because it sorts the list by intent at the moment of maximum honesty.
 
 The other seven fields are not gathering information. They are filtering out buyers.
 
@@ -61,6 +61,6 @@ None of that requires more budget. It requires the page to respect that the visi
 
 ## The honest caveat
 
-We cannot see their conversion rate, their close rate, or their unit economics. It is possible this page converts acceptably and the business is fine. But the failures above are mechanical — a six second load and eleven fields cost conversion regardless of how good the offer behind them is.
+We cannot see their conversion rate, their close rate, or their unit economics. It is possible this page converts acceptably and the business is fine. But the failures above are mechanical, a six second load and eleven fields cost conversion regardless of how good the offer behind them is.
 
 If you are running a similar funnel and want to know where yours leaks, the [free growth audit](/ai-audit) runs the same checks against your live page automatically.

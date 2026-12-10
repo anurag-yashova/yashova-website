@@ -10,7 +10,7 @@ keywords: ["webinar funnel India", "edtech marketing", "WhatsApp follow-up autom
 findings:
   - severity: critical
     title: "One email after the session, then silence"
-    detail: "We registered, attended, and received a single thank-you email with a payment link. Nothing after that. In a considered purchase, most conversions happen on the second, third or fourth touch — this funnel stops at the first."
+    detail: "We registered, attended, and received a single thank-you email with a payment link. Nothing after that. In a considered purchase, most conversions happen on the second, third or fourth touch, this funnel stops at the first."
   - severity: critical
     title: "No WhatsApp at any stage"
     detail: "Confirmation, reminder and follow-up all arrived by email in a market that runs on WhatsApp. Attendance and conversion both suffer from channel mismatch before the content is even considered."
@@ -59,7 +59,7 @@ None of that requires a person to remember anything.
 
 1. WhatsApp confirmation on registration, immediately.
 2. Reminders at 24 hours, morning-of, and one hour before.
-3. Two qualification questions at registration — background, and how soon they want to enrol.
+3. Two qualification questions at registration, background, and how soon they want to enrol.
 4. A five-touch follow-up sequence over ten days after the session, differentiated between attendees and no-shows.
 5. Replay link to no-shows within two hours, with the offer attached.
 

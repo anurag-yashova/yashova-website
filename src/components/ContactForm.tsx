@@ -8,7 +8,7 @@ type Status = "idle" | "sending" | "sent" | "error";
 const LEAD_EMAILS = ["anurag@yashova.com", "akhil.sharma323@gmail.com"];
 
 /** Sends straight from the browser to both inboxes. No account, no API key,
- *  nothing to configure — the only one-time step is that each address must
+ *  nothing to configure, the only one-time step is that each address must
  *  click the confirmation link FormSubmit sends the very first time. */
 export default function ContactForm() {
   const [name, setName] = useState("");
@@ -40,7 +40,7 @@ export default function ContactForm() {
             message,
             website,
             monthly_ad_budget: budget,
-            _subject: `STRATEGY CALL — ${name || email || phone}`,
+            _subject: `STRATEGY CALL, ${name || email || phone}`,
             _template: "table",
             _captcha: "false",
           }),
@@ -60,7 +60,7 @@ export default function ContactForm() {
       <div className="glass rounded-lg p-8">
         <p className="eyebrow">Received</p>
         <h3 className="mt-4 text-2xl font-bold tracking-tight text-ink">
-          Thanks {name ? name.split(" ")[0] : ""} — that reached us.
+          Thanks {name ? name.split(" ")[0] : ""}, that reached us.
         </h3>
         <p className="mt-3 text-sm leading-relaxed text-ink-muted">
           We reply within a few working hours. If you would rather not wait, message us

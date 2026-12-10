@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Yashova — Performance Marketing",
+    name: "Yashova, Performance Marketing",
     short_name: "Yashova",
     description: "Performance marketing systems that track spend, qualify leads, and maximize ROI.",
     start_url: "/",

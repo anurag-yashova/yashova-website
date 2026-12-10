@@ -1,6 +1,6 @@
 ---
 title: "Webinar Funnels for Education Businesses: The ₹126 Cost-Per-Lead System"
-excerpt: "The complete webinar funnel structure that produced 15,000 leads at ₹126 and 780 paid admissions — registration, WhatsApp automation, qualification, and the retargeting layer."
+excerpt: "The complete webinar funnel structure that produced 15,000 leads at ₹126 and 780 paid admissions, registration, WhatsApp automation, qualification, and the retargeting layer."
 publishedAt: "2026-09-12"
 keywords: ["webinar funnel India", "education marketing India", "course enrollment funnel", "lead generation for institutes"]
 ---
@@ -17,9 +17,9 @@ That is the entire mechanism. Everything else is logistics.
 
 ## Stage 1: The registration ad
 
-The offer is the free session, never the course. The creative should target the emotional state the prospect is actually in — which for career-change education is usually anxiety about being too late, too old, or from the wrong background.
+The offer is the free session, never the course. The creative should target the emotional state the prospect is actually in, which for career-change education is usually anxiety about being too late, too old, or from the wrong background.
 
-Creative that worked: *Career restart? It's never too late.* Supporting points addressed the specific fears — no age barrier, joining certificate, placement guarantee — and the instructor's credentials carried the credibility.
+Creative that worked: *Career restart? It's never too late.* Supporting points addressed the specific fears, no age barrier, joining certificate, placement guarantee, and the instructor's credentials carried the credibility.
 
 Use native lead forms rather than landing pages for registration. Fewer steps, better mobile completion, and the audience is on mobile.
 
@@ -29,7 +29,7 @@ This is the step most institutes skip, and it is the one that decides attendance
 
 Within seconds of registering, an automated message confirms: seat secured, date and time, who is teaching and why they are credible, joining link to follow, please reply to confirm.
 
-Registration-to-attendance is where webinar funnels leak most. Automated confirmation catches attention at the exact moment interest peaks — hours later, that moment is gone.
+Registration-to-attendance is where webinar funnels leak most. Automated confirmation catches attention at the exact moment interest peaks, hours later, that moment is gone.
 
 ## Stage 3: Qualification inside the form
 
@@ -38,11 +38,11 @@ Four questions did the sorting:
 1. Did you attend the webinar?
 2. Preferred language of communication?
 3. Are you from a science background?
-4. How soon do you want to enrol — right away, this week, this month, or just exploring?
+4. How soon do you want to enrol, right away, this week, this month, or just exploring?
 
 The fourth question is the sales team's prioritisation system. "Right away (need best discount)" and "just exploring" are two different businesses, and treating them identically wastes the sales hours you have.
 
-Yes, questions reduce raw lead volume. Volume is not the goal — 15,000 leads became 5,800 qualified, and the sales team worked the 5,800.
+Yes, questions reduce raw lead volume. Volume is not the goal, 15,000 leads became 5,800 qualified, and the sales team worked the 5,800.
 
 ## Stage 4: The session itself
 
@@ -52,7 +52,7 @@ Make the offer at the end, with a real deadline tied to the batch start.
 
 ## Stage 5: Retarget the non-buyers
 
-Attendees who did not enrol are the warmest audience you will ever have. Direct conversion campaigns to that audience — never to cold traffic — carry the batch deadline and the discount.
+Attendees who did not enrol are the warmest audience you will ever have. Direct conversion campaigns to that audience, never to cold traffic, carry the batch deadline and the discount.
 
 Cold-traffic direct-sale campaigns for education burn money. Warm retargeting to webinar attendees is where the direct offer belongs.
 
@@ -67,7 +67,7 @@ Cold-traffic direct-sale campaigns for education burn money. Warm retargeting to
 | Admissions | 780+ |
 | Revenue | ₹1.02Cr+ at 5.5X ROAS |
 
-Individual batches ranged from ₹11.40 to ₹41.16 cost per lead. The variation came from creative freshness and audience saturation, not from targeting changes — which is the argument for rotating creative on the same cadence as your batches.
+Individual batches ranged from ₹11.40 to ₹41.16 cost per lead. The variation came from creative freshness and audience saturation, not from targeting changes, which is the argument for rotating creative on the same cadence as your batches.
 
 ## The three failure modes
 

@@ -20,7 +20,6 @@ export default function PrivacyPolicy() {
     <LegalDoc
       title="Privacy Policy"
       index="08"
-      eyebrow="What we collect, and why"
       updated="8 October 2026"
       intro="This page explains, in plain words, what information yashova.com collects, what we use it for, and the choices you have. We collect only what is needed to reply to you and to understand how the site is used."
       sections={[

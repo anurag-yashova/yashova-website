@@ -26,13 +26,13 @@ findings:
 
 Because a page full of other people's failures is easy to write and easy to distrust.
 
-If we are going to tell a coaching institute that an eleven-field form is costing them money, the least we can do is apply the same lens to our own site and publish what it finds — including the parts we have chosen not to fix.
+If we are going to tell a coaching institute that an eleven-field form is costing them money, the least we can do is apply the same lens to our own site and publish what it finds, including the parts we have chosen not to fix.
 
 ## What we got right, and why
 
 **Tracking first.** Meta Pixel and server-side Conversion API were live before a rupee of traffic. We would not accept a client account without it, so we did not build ours without it.
 
-**Real numbers or nothing.** Every figure on this site traces to a verified source — Razorpay for the donation totals, Meta Ads Manager for campaign data, the client's own admissions records. We removed a set of placeholder statistics from one case study card the day we noticed they contradicted the underlying PDF. They had been wrong on the old site for months.
+**Real numbers or nothing.** Every figure on this site traces to a verified source, Razorpay for the donation totals, Meta Ads Manager for campaign data, the client's own admissions records. We removed a set of placeholder statistics from one case study card the day we noticed they contradicted the underlying PDF. They had been wrong on the old site for months.
 
 **Speed where it counts.** Fonts, images and scripts are optimised, videos load only when they approach the viewport, and the pages that carry search intent are static.
 
@@ -56,4 +56,4 @@ What makes an audit useful is not certainty. It is being specific enough to chec
 
 So: the findings above are ours, they are real, and if you find something we missed on this site, tell us. We will publish that too.
 
-[Run the same scan on your site](/ai-audit) — it is the tool we use on ours.
+[Run the same scan on your site](/ai-audit), it is the tool we use on ours.

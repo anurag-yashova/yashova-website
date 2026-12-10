@@ -5,7 +5,7 @@ publishedAt: "2026-09-09"
 keywords: ["LinkedIn ads India", "LinkedIn ads cost", "B2B lead generation India", "LinkedIn sponsored content"]
 exhibits:
   - src: "/images/case-studies/cvolvepro-2.jpg"
-    caption: "LinkedIn campaign spend table — ₹41,010 spent, 386,438 impressions, 8,752 clicks at 2.26% CTR."
+    caption: "LinkedIn campaign spend table, ₹41,010 spent, 386,438 impressions, 8,752 clicks at 2.26% CTR."
   - src: "/images/case-studies/cvolvepro-4.jpg"
     caption: "Reach and clicks across the testing period."
   - src: "/images/case-studies/cvolvepro-1.jpg"
@@ -36,7 +36,7 @@ Best-performing ad sets ran at ₹4.28 CPC with CTR up to 3.88%.
 
 LinkedIn's auction rewards relevance heavily. High CTR lowers effective cost, and CTR on LinkedIn is driven almost entirely by whether the post reads like content or like an advertisement.
 
-CvolvePro is a career-tech platform — resumes, ATS compatibility, interview prep. The campaign did not advertise the product. It published the uncomfortable truths its buyers already suspected:
+CvolvePro is a career-tech platform, resumes, ATS compatibility, interview prep. The campaign did not advertise the product. It published the uncomfortable truths its buyers already suspected:
 
 - *Most job seekers don't lose opportunities because they're unskilled. They lose them before a human ever sees their application.*
 - *Here's a hiring truth nobody explains clearly: you can be qualified and still get zero callbacks.*
@@ -44,7 +44,7 @@ CvolvePro is a career-tech platform — resumes, ATS compatibility, interview pr
 
 Each one names a specific, humiliating experience the reader has had. That is why people stop scrolling, and stopping is what makes the click cheap.
 
-## Video outperformed static — but only some video
+## Video outperformed static, but only some video
 
 Five video ads ran alongside static images. The winners were not production-heavy. They were direct statements of the same insights: *Resume Writing ≠ Resume Optimization*. *Still Applying but Not Hearing Back?* *Your Resume Is Not ATS-Ready.*
 
@@ -58,7 +58,7 @@ Narrow targeting on LinkedIn drives CPM up sharply, and in a testing phase you a
 
 ## What this phase was actually for
 
-Read the objective honestly: this was an initial growth phase. The goal was awareness, audience mapping, and identifying which content themes resonate — not immediate revenue.
+Read the objective honestly: this was an initial growth phase. The goal was awareness, audience mapping, and identifying which content themes resonate, not immediate revenue.
 
 That is a legitimate objective, provided you say so in advance. The output was 220K+ professionals reached, 8,700+ clicks from career-focused audiences, and a validated set of content themes to scale.
 

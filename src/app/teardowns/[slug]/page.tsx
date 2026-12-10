@@ -98,7 +98,6 @@ export default async function TeardownPage({
 
       {/* findings sheet */}
       <div className="mt-12">
-        <p className="eyebrow">Findings</p>
         <ol className="mt-6 border-t border-surface-line">
           {t.findings.map((f, i) => (
             <li key={f.title} className="grid gap-3 border-b border-surface-line py-6 md:grid-cols-[auto_1fr] md:gap-8">
@@ -124,7 +123,6 @@ export default async function TeardownPage({
 
       <div className="rule mt-14" />
       <div className="mt-10">
-        <p className="eyebrow">Your turn</p>
         <h2 className="mt-4 text-2xl font-bold tracking-tight text-ink">
           Same teardown, your account, in private.
         </h2>

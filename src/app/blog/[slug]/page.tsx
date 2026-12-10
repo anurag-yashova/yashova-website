@@ -89,7 +89,6 @@ export default async function BlogPost({
 
         {post.exhibits.length > 0 && (
           <div className="mt-14">
-            <p className="eyebrow">Exhibits</p>
             <ProofGallery
               images={post.exhibits.map((e) => e.src)}
               name={post.title}
@@ -99,8 +98,7 @@ export default async function BlogPost({
                 <li key={e.src} className="text-xs leading-relaxed text-ink-muted">
                   <span className="font-mono-num text-ink">
                     Fig. {i + 1}
-                  </span>{" "}
-                  &mdash; {e.caption}
+                  </span>: {e.caption}
                 </li>
               ))}
             </ul>
@@ -108,7 +106,6 @@ export default async function BlogPost({
         )}
         <div className="rule mt-14" />
         <div className="mt-10">
-          <p className="eyebrow">Work with us</p>
           <h2 className="mt-4 text-2xl font-bold tracking-tight text-ink">
             Want this run on your account?
           </h2>

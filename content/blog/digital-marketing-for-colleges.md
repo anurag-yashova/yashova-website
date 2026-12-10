@@ -1,6 +1,6 @@
 ---
 title: "Digital Marketing for Colleges: Filling Seats With Paid Acquisition"
-excerpt: "Admissions cycles, placement marketing and certification programmes — how education institutions can build acquisition systems that do not depend on agents and hoardings."
+excerpt: "Admissions cycles, placement marketing and certification programmes, how education institutions can build acquisition systems that do not depend on agents and hoardings."
 publishedAt: "2026-11-04"
 keywords: ["college admission marketing India", "education institution digital marketing", "student enrollment marketing", "college lead generation"]
 ---
@@ -11,7 +11,7 @@ Paid acquisition adds a channel you can turn up in a weak year.
 
 ## The three revenue opportunities
 
-**1. Core admissions.** The obvious one, and the hardest — highly seasonal, high competition, long consideration.
+**1. Core admissions.** The obvious one, and the hardest, highly seasonal, high competition, long consideration.
 
 **2. Certification and skilling programmes.** Add-on courses sold to your existing students and to the open market. Better margins, year-round, far less competitive.
 
@@ -25,10 +25,10 @@ The mistake is starting campaigns when applications open. By then the considerat
 
 A workable shape:
 
-- **Awareness phase**, well before applications — content, campus, faculty, outcomes
-- **Consideration phase** — open days, webinars, counselling sessions
-- **Application phase** — direct campaigns to the audience already engaged
-- **Deadline phase** — retargeting only, with real deadlines
+- **Awareness phase**, well before applications, content, campus, faculty, outcomes
+- **Consideration phase**, open days, webinars, counselling sessions
+- **Application phase**, direct campaigns to the audience already engaged
+- **Deadline phase**, retargeting only, with real deadlines
 
 Cold direct-application campaigns in the final weeks are expensive and convert poorly.
 
@@ -46,13 +46,13 @@ They sell year-round, carry better margins, and face far less competition than d
 
 The funnel that works is the education-webinar structure: a free live session with the instructor, automated WhatsApp confirmation, qualification questions, and retargeting for non-buyers.
 
-Run properly, this produced ₹1.02Cr in revenue on ₹18.6L of spend for a certification programme — 15,000 leads at ₹126, 780 admissions, 5.5X ROAS.
+Run properly, this produced ₹1.02Cr in revenue on ₹18.6L of spend for a certification programme, 15,000 leads at ₹126, 780 admissions, 5.5X ROAS.
 
 ## Placement marketing to recruiters
 
 Small budgets, precise targeting, disproportionate returns.
 
-LinkedIn campaigns aimed at hiring managers in relevant industries, showing your students' skills and your training standards, generate recruiter interest that improves placement rates — which is the statistic that sells next year's admissions.
+LinkedIn campaigns aimed at hiring managers in relevant industries, showing your students' skills and your training standards, generate recruiter interest that improves placement rates, which is the statistic that sells next year's admissions.
 
 Educational content performs particularly well here. On a career-tech account, LinkedIn sponsored content led with hiring truths rather than product claims and held CPC at ₹4.69 across 386,438 impressions.
 

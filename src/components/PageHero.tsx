@@ -1,12 +1,10 @@
 export default function PageHero({
-  eyebrow,
   title,
   lead,
   index,
-  icon: Icon,
   children,
 }: {
-  eyebrow: string;
+  eyebrow?: string;
   title: React.ReactNode;
   lead?: string;
   index?: string;
@@ -22,11 +20,7 @@ export default function PageHero({
         </span>
       )}
       <div className="relative mx-auto max-w-6xl px-6 py-20 md:py-28">
-        <p className={`eyebrow rise-1 ${Icon ? "has-icon" : ""}`}>
-          {Icon && <Icon className="eyebrow-icon" />}
-          {eyebrow}
-        </p>
-        <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.06] tracking-tighter text-ink md:text-7xl lg:text-8xl">
+        <h1 className="max-w-4xl text-5xl font-bold leading-[1.06] tracking-tighter text-ink md:text-7xl lg:text-8xl">
           <span className="clip-line"><span>{title}</span></span>
         </h1>
         {lead && (

@@ -15,7 +15,6 @@ export default function Terms() {
     <LegalDoc
       title="Terms of Use"
       index="09"
-      eyebrow="The ground rules"
       updated="8 October 2026"
       intro="By using yashova.com you agree to these terms. They cover the website and its free tools. Paid work is covered by the written agreement we make with each client."
       sections={[

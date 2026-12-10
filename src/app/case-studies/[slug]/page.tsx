@@ -84,7 +84,6 @@ export default async function CaseStudyPage({
               <Image src={cs.logo} alt={`${cs.name} logo`} fill sizes="48px" className="object-contain p-1.5" />
             </div>
             <div>
-              <span className="eyebrow">Case file {fileNo}</span>
               <span className="mt-1 block font-mono-num text-xs uppercase tracking-[0.16em] text-ink">
                 {cs.name}
               </span>
@@ -149,7 +148,6 @@ export default async function CaseStudyPage({
       {/* ===== The statement ===== */}
       <section className="mx-auto max-w-4xl px-6 py-16">
         <Reveal>
-          <p className="eyebrow">Every figure, itemised</p>
           <h2 className="mt-5 max-w-xl text-3xl font-bold leading-[1.08] tracking-tighter text-ink md:text-4xl">
             The account, <span className="hl">line by line.</span>
           </h2>
@@ -166,7 +164,6 @@ export default async function CaseStudyPage({
 
         {cs.proofImages.length > 0 && (
           <Reveal className="mt-16">
-            <p className="eyebrow">Exhibits</p>
             <h2 className="mt-5 max-w-xl text-3xl font-bold leading-[1.08] tracking-tighter text-ink md:text-4xl">
               Straight from the <span className="hl">dashboards.</span>
             </h2>
@@ -180,10 +177,7 @@ export default async function CaseStudyPage({
 
         {/* ===== The narrative ===== */}
         <div className="mt-20">
-          <Reveal>
-            <p className="eyebrow">How it was built</p>
-          </Reveal>
-          <div className="mt-8 border-t border-surface-line">
+          <div className="border-t border-surface-line">
             {cs.details.map((d, i) => (
               <Reveal key={d.title} delay={i * 90}>
                 <div className="grid gap-4 border-b border-surface-line py-9 md:grid-cols-[auto_1fr] md:gap-10">
@@ -211,7 +205,6 @@ export default async function CaseStudyPage({
       {/* ===== Next file / CTA ===== */}
       <section className="border-t border-surface-line">
         <div className="mx-auto max-w-4xl px-6 py-16">
-          <p className="eyebrow">Your turn</p>
           <h2 className="mt-5 max-w-xl text-3xl font-bold leading-[1.08] tracking-tighter text-ink md:text-4xl">
             We would open a file <span className="hl">like this on your account.</span>
           </h2>

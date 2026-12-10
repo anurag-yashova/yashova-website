@@ -10,13 +10,13 @@ function readCookie(): string {
 }
 
 /** Shows the visitor's detected currency and lets them override it. The
- *  detection itself needs no setup (see middleware.ts) — this is purely the
+ *  detection itself needs no setup (see middleware.ts), this is purely the
  *  manual escape hatch for when geo-IP guesses wrong (VPNs, offices, travel). */
 export default function CurrencySwitcher() {
   const ccy = useSyncExternalStore(
     () => () => {},
     readCookie,
-    () => "INR" // server snapshot — avoids a hydration mismatch
+    () => "INR" // server snapshot, avoids a hydration mismatch
   );
 
   function onChange(e: React.ChangeEvent<HTMLSelectElement>) {

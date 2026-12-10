@@ -74,7 +74,7 @@ export const caseStudies: CaseStudy[] = [
       "CVolvePro is a career-tech platform helping professionals improve resumes, cover letters, ATS compatibility and interview preparation. The objective was to launch LinkedIn growth marketing during the initial phase and build awareness among job seekers and early-career professionals.",
     client: "CVolvePro",
     industry: "Career Tech / AI Resume Tools",
-    program: "LinkedIn Growth Marketing — Initial Phase",
+    program: "LinkedIn Growth Marketing, Initial Phase",
     strategy: "LinkedIn Sponsored Content + Video Campaigns",
     logo: "/images/case-studies/cvolvepro-logo.png",
     stats: [
@@ -113,19 +113,19 @@ export const caseStudies: CaseStudy[] = [
     name: "Helping Hands Foundation",
     headline: "₹30 Lakhs in 60 Days. 4.5X ROAS.",
     summary:
-      "How Yashova built the fundraising infrastructure that turned ad spend into verified donation revenue. Helping Hands Foundation had a cause genuinely worth funding — but near-zero infrastructure to convert goodwill into actual donations. Over 60 days, we built that infrastructure from scratch.",
+      "How Yashova built the fundraising infrastructure that turned ad spend into verified donation revenue. Helping Hands Foundation had a cause genuinely worth funding, but near-zero infrastructure to convert goodwill into actual donations. Over 60 days, we built that infrastructure from scratch.",
     client: "Helping Hands Foundation",
     industry: "Non-Profit / NGO",
     program: "Donation Funnel + Meta Ads (May – June 2026)",
     strategy: "Meta Ads + Website Optimization + Meta Pixel + CAPI + Funnel Optimization",
     logo: "/images/case-studies/hhf-logo.png",
     stats: [
-      { value: "₹30.1L", label: "Donations — Razorpay verified" },
+      { value: "₹30.1L", label: "Donations, Razorpay verified" },
       { value: "4.5X", label: "Return on Ad Spend" },
       { value: "11,246", label: "Captured Payments" },
     ],
     metrics: [
-      { metric: "Donations Collected (Razorpay)", value: "₹30,11,507 — verified" },
+      { metric: "Donations Collected (Razorpay)", value: "₹30,11,507, verified" },
       { metric: "Total Donor Transactions", value: "11,246 captured payments" },
       { metric: "Return on Ad Spend (ROAS)", value: "4.5X" },
       { metric: "Total Unique Reach", value: "2,65,400 people" },
@@ -133,23 +133,23 @@ export const caseStudies: CaseStudy[] = [
       { metric: "Cost Per Click (CPC)", value: "₹12.54" },
       { metric: "Best Cost Per Purchase", value: "₹85.48 (started at ₹175.61)" },
       { metric: "CPR Improvement", value: "51% reduction over campaign period" },
-      { metric: "Payment Disputes", value: "₹0.00 — zero chargebacks" },
-      { metric: "Dominant Payment Method", value: "UPI — 96.99% of transactions" },
+      { metric: "Payment Disputes", value: "₹0.00, zero chargebacks" },
+      { metric: "Dominant Payment Method", value: "UPI, 96.99% of transactions" },
       { metric: "Total Campaigns Tested", value: "13" },
       { metric: "Tracking Stack", value: "Meta Pixel + CAPI (dual attribution)" },
     ],
     details: [
       {
         title: "Most Donation Campaigns Fail Before the First Ad Runs",
-        body: "Most people think donation campaigns fail because of budget. That assumption is wrong, and it is expensive. When we audited the setup, the website existed but was built like an about-us page — informational, not transactional. Meta Pixel was installed, but the Conversion API was absent, meaning campaigns were optimizing on roughly 40–70% of actual conversion data.",
+        body: "Most people think donation campaigns fail because of budget. That assumption is wrong, and it is expensive. When we audited the setup, the website existed but was built like an about-us page, informational, not transactional. Meta Pixel was installed, but the Conversion API was absent, meaning campaigns were optimizing on roughly 40–70% of actual conversion data.",
       },
       {
         title: "What We Built",
-        body: "We restructured the donor journey around a single question: what does a first-time visitor need to see, read, and feel before they are willing to enter their card details? Credibility signals first, then emotional resonance, then a frictionless ask. We implemented the full dual-tracking stack — server-side Conversion API alongside the browser-side Pixel — with custom events tied to every meaningful donor action.",
+        body: "We restructured the donor journey around a single question: what does a first-time visitor need to see, read, and feel before they are willing to enter their card details? Credibility signals first, then emotional resonance, then a frictionless ask. We implemented the full dual-tracking stack, server-side Conversion API alongside the browser-side Pixel, with custom events tied to every meaningful donor action.",
       },
       {
         title: "What the Data Showed",
-        body: "The scaled Advantage+ campaign achieved ₹85.48 cost per purchase — less than half the first campaign's ₹175.61. That improvement is largely a data quality story: the algorithm trained on clean CAPI data. 96.99% of donors paid via UPI, telling us exactly who the audience is — mobile-first, deciding quickly. Zero disputes across 11,246 transactions means the donor journey was clear enough that nobody felt deceived.",
+        body: "The scaled Advantage+ campaign achieved ₹85.48 cost per purchase, less than half the first campaign's ₹175.61. That improvement is largely a data quality story: the algorithm trained on clean CAPI data. 96.99% of donors paid via UPI, telling us exactly who the audience is, mobile-first, deciding quickly. Zero disputes across 11,246 transactions means the donor journey was clear enough that nobody felt deceived.",
       },
     ],
     proofImages: [

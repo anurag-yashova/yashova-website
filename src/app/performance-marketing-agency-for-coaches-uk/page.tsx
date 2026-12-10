@@ -5,7 +5,6 @@ import { pageMeta } from "@/lib/seo";
 const market: Market = {
   path: "/performance-marketing-agency-for-coaches-uk",
   pageTitle: "Performance Marketing Agency for Coaches and Course Creators in the UK",
-  eyebrow: "For coaches and course creators in the UK",
   title: (
     <>
       Performance marketing for coaches and course creators in the <span className="hl">UK</span>

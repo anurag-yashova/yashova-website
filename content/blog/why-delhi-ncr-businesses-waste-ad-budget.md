@@ -1,11 +1,11 @@
 ---
 title: "Why Most Delhi NCR Businesses Waste 60% of Their Ad Budget"
-excerpt: "Six specific, measurable ways ad spend disappears in Delhi NCR — from incomplete tracking to slow follow-up — and what each one costs you in real numbers."
+excerpt: "Six specific, measurable ways ad spend disappears in Delhi NCR, from incomplete tracking to slow follow-up, and what each one costs you in real numbers."
 publishedAt: "2026-08-22"
 keywords: ["wasted ad spend India", "why Facebook ads not working", "reduce cost per lead India", "performance marketing Delhi NCR"]
 ---
 
-"Waste" here does not mean fraud. It means spend that produced no possibility of revenue — clicks that could never convert, leads that were never contacted, conversions the platform never learned about.
+"Waste" here does not mean fraud. It means spend that produced no possibility of revenue, clicks that could never convert, leads that were never contacted, conversions the platform never learned about.
 
 These are the six leaks we find most often, roughly in order of how much they cost.
 
@@ -13,7 +13,7 @@ These are the six leaks we find most often, roughly in order of how much they co
 
 This is the largest and least visible leak.
 
-If you run only the browser-side Meta Pixel, a substantial share of conversions never gets reported — iOS privacy restrictions and ad blockers see to that. The algorithm then optimises on a partial picture, learning to find people who look like your *measured* converters rather than your actual ones.
+If you run only the browser-side Meta Pixel, a substantial share of conversions never gets reported, iOS privacy restrictions and ad blockers see to that. The algorithm then optimises on a partial picture, learning to find people who look like your *measured* converters rather than your actual ones.
 
 Every downstream decision inherits the error. Budget goes to the wrong campaign, creative is judged on wrong data, and audiences are built from an incomplete seed.
 
@@ -49,7 +49,7 @@ Sharp budget increases reset the learning phase, push delivery into less qualifi
 
 If you tell Meta to optimise for link clicks, it will find people who click and never buy. It is doing exactly what you asked.
 
-Optimise for the deepest event you have enough volume to support — purchase or qualified lead where possible, an intermediate event only when volume is too thin for the platform to learn.
+Optimise for the deepest event you have enough volume to support, purchase or qualified lead where possible, an intermediate event only when volume is too thin for the platform to learn.
 
 **Fix:** audit what your campaigns are actually optimising for. It is frequently not what you assumed.
 

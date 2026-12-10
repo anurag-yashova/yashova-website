@@ -43,7 +43,7 @@ At healthcare click prices, a modest share of irrelevant traffic represents a me
 
 There is a distinction inside Google Ads that costs Indian advertisers a lot of money: **keywords** are what you bid on, **search terms** are what people actually typed.
 
-The keywords list looks tidy. The search terms report is where reality lives — and where you will find "free", "jobs", "near me government", competitor names, and searches in languages you do not serve.
+The keywords list looks tidy. The search terms report is where reality lives, and where you will find "free", "jobs", "near me government", competitor names, and searches in languages you do not serve.
 
 Reviewing it weekly and adding negatives is unglamorous, takes thirty minutes, and is the single highest-return activity in most search accounts.
 
@@ -51,7 +51,7 @@ Reviewing it weekly and adding negatives is unglamorous, takes thirty minutes, a
 
 Even with clean traffic, one page for a dozen services underperforms. A searcher who typed a specific procedure and lands on a general clinic homepage has to re-find what they came for. Many will not.
 
-Google notices too. Relevance between keyword, ad and landing page feeds Quality Score, and Quality Score directly affects what you pay per click. Improving relevance lowers cost without touching bids — one of the few genuinely free wins in paid search.
+Google notices too. Relevance between keyword, ad and landing page feeds Quality Score, and Quality Score directly affects what you pay per click. Improving relevance lowers cost without touching bids, one of the few genuinely free wins in paid search.
 
 ## What we would change first
 

@@ -22,11 +22,10 @@ export default async function StrategyCall() {
   return (
     <>
       <PageHero
-        eyebrow="A real conversation, not a pitch"
         icon={MarkTalk}
         index="06"
         title={<>Let&apos;s discuss your <span className="hl">growth</span></>}
-        lead="Tell us where you're losing money on ads — we'll come back with a clear read on what to fix first."
+        lead="Tell us where you're losing money on ads, we'll come back with a clear read on what to fix first."
       />
 
       <section className="mx-auto max-w-5xl px-6 py-16">
@@ -34,7 +33,7 @@ export default async function StrategyCall() {
           <Reveal>
             <div className="space-y-8">
               <div className="glass rounded-lg p-6">
-                <h3 className="eyebrow">What happens next</h3>
+                <p className="eyebrow">What happens next</p>
                 <ol className="mt-4 space-y-3 text-sm leading-relaxed text-ink-muted">
                   <li><span className="font-mono-num text-gold">01</span> You pick a 30-minute slot, or message us.</li>
                   <li><span className="font-mono-num text-gold">02</span> We look at your ads, page and follow-up before we talk, if you share your site.</li>
@@ -42,19 +41,19 @@ export default async function StrategyCall() {
                 </ol>
               </div>
               <div className="glass card-hover rounded-lg p-6">
-                <h3 className="eyebrow">Call Anytime</h3>
+                <p className="eyebrow">Call Anytime</p>
                 <a href="tel:+919818086846" className="mt-1 block text-xl font-medium text-ink hover:text-gold">
                   +91 981 808 6846
                 </a>
               </div>
               <div className="glass card-hover rounded-lg p-6">
-                <h3 className="eyebrow">E-Mail Us</h3>
+                <p className="eyebrow">E-Mail Us</p>
                 <a href="mailto:anurag@yashova.com" className="mt-1 block text-xl font-medium text-ink hover:text-gold">
                   anurag@yashova.com
                 </a>
               </div>
               <div className="glass card-hover rounded-lg p-6">
-                <h3 className="eyebrow">Visit Us. We&apos;re Here</h3>
+                <p className="eyebrow">Visit Us. We&apos;re Here</p>
                 <p className="mt-1 text-xl font-medium text-ink">741, Sector-23, Faridabad</p>
               </div>
             </div>

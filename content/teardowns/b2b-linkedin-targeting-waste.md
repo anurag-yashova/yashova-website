@@ -29,7 +29,7 @@ findings:
 
 In B2C, a wasted click is cheap and obvious. In B2B on LinkedIn, clicks are expensive and the feedback loop is months long, so waste hides inside a sales cycle that was always going to be slow.
 
-The account looks like it is working. Impressions are healthy, the cost per lead looks acceptable against a spreadsheet benchmark, and the pipeline is thin — which everybody attributes to the market.
+The account looks like it is working. Impressions are healthy, the cost per lead looks acceptable against a spreadsheet benchmark, and the pipeline is thin, which everybody attributes to the market.
 
 ## The minimum audience trap
 
@@ -43,7 +43,7 @@ An ungated PDF will produce leads at a flattering cost. Most of those people are
 
 The number that decides whether the channel works is cost per **qualified meeting**, and it is often ten to twenty times the cost per lead. Businesses that track only the first number scale campaigns that lose money with great efficiency.
 
-Two questions in the download form — company size and role in the decision — cut list volume and raise everything that matters afterwards.
+Two questions in the download form, company size and role in the decision, cut list volume and raise everything that matters afterwards.
 
 ## What we would change first
 

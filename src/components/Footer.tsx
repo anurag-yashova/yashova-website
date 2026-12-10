@@ -18,7 +18,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold text-ink">Company</h3>
+            <h2 className="text-sm font-semibold text-ink">Company</h2>
             <ul className="mt-4 space-y-3 text-sm text-ink-muted">
               <li><Link href="/about" className="hover:text-ink">About</Link></li>
               <li><a href="https://drive.google.com/drive/folders/12tEDEJW1dGStX7CbmluwMPrPDaLii_WX" target="_blank" rel="noopener noreferrer" className="hover:text-ink">Portfolio</a></li>
@@ -29,7 +29,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold text-ink">Tools</h3>
+            <h2 className="text-sm font-semibold text-ink">Tools</h2>
             <ul className="mt-4 space-y-3 text-sm text-ink-muted">
               <li><Link href="/roi-calculator" className="hover:text-ink">ROI Calculator</Link></li>
               <li><Link href="/ai-audit" className="hover:text-ink">Free Growth Audit</Link></li>
@@ -40,7 +40,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold text-ink">Get in touch</h3>
+            <h2 className="text-sm font-semibold text-ink">Get in touch</h2>
             <ul className="mt-4 space-y-3 text-sm text-ink-muted">
               <li>
                 <a href="tel:+919818086846" className="hover:text-ink">+91 981 808 6846</a>

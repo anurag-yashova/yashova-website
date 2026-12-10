@@ -11,11 +11,11 @@ CBO hands budget allocation to the algorithm. Whether that is smart depends enti
 
 Instead of setting budget per ad set, you set it at campaign level and Meta distributes in real time toward whatever is performing.
 
-On one donation campaign, a single ad absorbed roughly 90% of budget — ₹23,611.74 — while the other three received ₹1,459.30, ₹639.17 and ₹541.87. That was correct: the winner outperformed on every metric, and the algorithm found it faster than a human reviewing dashboards weekly would have.
+On one donation campaign, a single ad absorbed roughly 90% of budget, ₹23,611.74, while the other three received ₹1,459.30, ₹639.17 and ₹541.87. That was correct: the winner outperformed on every metric, and the algorithm found it faster than a human reviewing dashboards weekly would have.
 
 ## Use CBO when
 
-**Your conversion tracking is complete.** This is the precondition, not a nice-to-have. CBO allocates toward reported conversions — if reporting is broken, it allocates toward the wrong thing efficiently.
+**Your conversion tracking is complete.** This is the precondition, not a nice-to-have. CBO allocates toward reported conversions, if reporting is broken, it allocates toward the wrong thing efficiently.
 
 **You have enough conversion volume.** Roughly 30–50 events weekly per campaign. Below that, the algorithm is making decisions on noise.
 
@@ -37,7 +37,7 @@ On one donation campaign, a single ad absorbed roughly 90% of budget — ₹23,6
 
 ## Advantage+ specifically
 
-Advantage+ campaigns automate targeting, placements, and often creative combinations. They perform well with clean conversion data and a decent creative pool, and they are opaque — you see less about why something worked.
+Advantage+ campaigns automate targeting, placements, and often creative combinations. They perform well with clean conversion data and a decent creative pool, and they are opaque, you see less about why something worked.
 
 The practical position: excellent for scaling proven offers with good tracking, poor as a substitute for understanding your audience.
 
@@ -45,16 +45,16 @@ Be wary of any agency running everything through Advantage+ and reporting only t
 
 ## The sequence that works
 
-**Phase 1 — Test with ad set budgets.** Equal spend, deliberate variants, one hypothesis at a time. Accept that some tests will cost more per result; you are buying information. On the campaign referenced above, tests ran at ₹193.07 and ₹242.34 before the winner scaled at ₹85.48.
+**Phase 1, Test with ad set budgets.** Equal spend, deliberate variants, one hypothesis at a time. Accept that some tests will cost more per result; you are buying information. On the campaign referenced above, tests ran at ₹193.07 and ₹242.34 before the winner scaled at ₹85.48.
 
-**Phase 2 — Identify the winner** on cost per result and on lead quality, not on volume alone.
+**Phase 2, Identify the winner** on cost per result and on lead quality, not on volume alone.
 
-**Phase 3 — Move to CBO** with the winning structure and let allocation automate.
+**Phase 3, Move to CBO** with the winning structure and let allocation automate.
 
-**Phase 4 — Scale in steps.** Sharp budget increases reset learning. On that campaign, daily budget ran at ₹15,000 with maximum daily spend around ₹26,250.
+**Phase 4, Scale in steps.** Sharp budget increases reset learning. On that campaign, daily budget ran at ₹15,000 with maximum daily spend around ₹26,250.
 
 ## The mistake this prevents
 
 Manually shifting budget to yesterday's winner is slower than the auction changes. By the time you have reviewed the dashboard and adjusted, conditions have moved.
 
-The point of CBO is not laziness. It is that structural decisions belong to you and allocation decisions belong to the machine — provided you have given the machine accurate data to decide with.
+The point of CBO is not laziness. It is that structural decisions belong to you and allocation decisions belong to the machine, provided you have given the machine accurate data to decide with.

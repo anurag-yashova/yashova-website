@@ -1,6 +1,6 @@
 ---
 title: "Building a Lead Qualification System That Filters Out Time-Wasters"
-excerpt: "How to sort leads by intent before your sales team spends an hour on someone who was never going to buy — with the four questions that do most of the work."
+excerpt: "How to sort leads by intent before your sales team spends an hour on someone who was never going to buy, with the four questions that do most of the work."
 publishedAt: "2026-10-14"
 keywords: ["lead qualification", "lead scoring India", "sales qualification questions", "improve lead quality"]
 ---
@@ -9,7 +9,7 @@ Every unqualified lead costs the same to acquire and far more to service. The fi
 
 ## Qualify in the form, not on the call
 
-The instinct is to keep forms short and qualify during the sales call. That protects lead volume and destroys sales capacity — your team spends its best hours discovering that someone was browsing.
+The instinct is to keep forms short and qualify during the sales call. That protects lead volume and destroys sales capacity, your team spends its best hours discovering that someone was browsing.
 
 Move the sorting upstream. Yes, fewer people complete the form. That is the mechanism working.
 
@@ -17,7 +17,7 @@ Move the sorting upstream. Yes, fewer people complete the form. That is the mech
 
 **1. Timeline.** "How soon do you want to start?" with options like *right away*, *this week*, *this month*, *just exploring*. This single question is the most useful sorting signal you will get, and it is self-reported honestly because it feels harmless.
 
-**2. Fit.** Something binary that determines whether you can actually serve them — background, category, location, business type. On an education funnel this was "are you from a science background?"
+**2. Fit.** Something binary that determines whether you can actually serve them, background, category, location, business type. On an education funnel this was "are you from a science background?"
 
 **3. Budget or scale.** A range, never an exact figure. People answer ranges and abandon forms over exact numbers.
 
@@ -50,7 +50,7 @@ An "exploring" lead who attends the full session and asks about fees has re-scor
 
 On a medical coding funnel, 15,000 raw leads passed through four form questions and became 5,800 qualified. The sales team worked those 5,800 and closed 780.
 
-Had they worked all 15,000, each lead would have received a fraction of the attention, response times would have slipped, and the close rate would have fallen across the board — including on the good leads.
+Had they worked all 15,000, each lead would have received a fraction of the attention, response times would have slipped, and the close rate would have fallen across the board, including on the good leads.
 
 Qualification is not about rejecting people. It is about giving the right people enough attention to convert.
 

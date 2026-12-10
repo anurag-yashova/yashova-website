@@ -32,8 +32,7 @@ function parse(file: string): Post {
   };
 }
 
-/** Posts dated in the future stay hidden until their date arrives —
- *  scheduled publishing without a CMS. */
+/** Posts dated in the future stay hidden until their date arrives, *  scheduled publishing without a CMS. */
 function isLive(p: Post) {
   return new Date(p.publishedAt).getTime() <= Date.now();
 }

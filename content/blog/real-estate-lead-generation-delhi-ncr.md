@@ -1,6 +1,6 @@
 ---
 title: "Real Estate Lead Generation in Delhi NCR That Actually Converts"
-excerpt: "Why real estate campaigns in Delhi NCR generate volume but not site visits — and the qualification, speed and follow-up structure that turns paid leads into walk-ins."
+excerpt: "Why real estate campaigns in Delhi NCR generate volume but not site visits, and the qualification, speed and follow-up structure that turns paid leads into walk-ins."
 publishedAt: "2026-11-14"
 keywords: ["real estate lead generation Delhi NCR", "real estate Meta ads India", "property leads Gurgaon", "real estate digital marketing Faridabad"]
 ---
@@ -22,8 +22,8 @@ The campaign was never the problem. The absence of qualification was.
 For property, three questions do most of the filtering:
 
 - **Budget range**, as brackets rather than an open field
-- **Timeline** — this month, three months, six months, exploring
-- **Purpose** — end use or investment
+- **Timeline**, this month, three months, six months, exploring
+- **Purpose**, end use or investment
 
 Adding these will cut your lead volume substantially. It will also mean the leads that remain have self-identified as buyers rather than browsers, and your cost per *qualified* lead usually improves even as cost per raw lead rises.
 
@@ -41,7 +41,7 @@ If the developer forbids stating price, state the range or the EMI. Something nu
 
 A property enquiry has a short half-life. The buyer is enquiring on four projects in one evening.
 
-Automated WhatsApp confirmation within seconds — project name, location, starting price, a link to the floor plan — puts you in the conversation before the competitor calls tomorrow.
+Automated WhatsApp confirmation within seconds, project name, location, starting price, a link to the floor plan, puts you in the conversation before the competitor calls tomorrow.
 
 Then structure human follow-up in waves: same day, next day, day four, day seven, day fourteen. Most site visits in this market are booked on the second or third contact, and most teams stop after the first.
 
@@ -51,7 +51,7 @@ Meta's default location setting includes people merely *interested* in an area, 
 
 Set targeting to people living in the area. Then layer proximity: buyers for a Faridabad project frequently come from within Faridabad and adjacent Delhi zones, not from across the country.
 
-For NRI-focused inventory, run that as a separate campaign with separate creative and separate expectations — never blended into the domestic campaign.
+For NRI-focused inventory, run that as a separate campaign with separate creative and separate expectations, never blended into the domestic campaign.
 
 ## Creative that produces site visits
 
@@ -68,7 +68,7 @@ The recurring theme is evidence. Buyers in Delhi NCR have been burned by delayed
 
 The single change that transforms a real estate account: define your conversion event as a booked site visit, not a form submission.
 
-If you feed the platform form fills, it optimises for people who fill forms. If you feed it booked visits — via offline conversion upload or a CRM integration — it starts finding people who show up.
+If you feed the platform form fills, it optimises for people who fill forms. If you feed it booked visits, via offline conversion upload or a CRM integration, it starts finding people who show up.
 
 That requires your sales team to log outcomes consistently. It is an operational discipline problem more than a marketing one, and it is worth solving.
 

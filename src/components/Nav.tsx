@@ -20,7 +20,7 @@ function Wordmark({ className = "h-10 w-auto" }: { className?: string }) {
     <>
       <Image
         src="/images/yashova-wordmark.png"
-        alt="Yashova — Not Loud. Unignorable."
+        alt="Yashova. Not Loud. Unignorable."
         width={660}
         height={220}
         className={`logo-light ${className}`}
@@ -28,7 +28,7 @@ function Wordmark({ className = "h-10 w-auto" }: { className?: string }) {
       />
       <Image
         src="/images/yashova-wordmark-dark.png"
-        alt="Yashova — Not Loud. Unignorable."
+        alt="Yashova. Not Loud. Unignorable."
         width={660}
         height={220}
         className={`logo-dark ${className}`}

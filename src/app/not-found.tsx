@@ -18,7 +18,7 @@ export default function NotFound() {
         </h1>
         <p className="rise-3 mt-8 max-w-lg text-base leading-relaxed text-ink-muted">
           Somewhere between the link and this screen, something leaked. That is
-          usually true of ad spend as well &mdash; which is roughly what we do
+          usually true of ad spend as well, which is roughly what we do
           about it for a living.
         </p>
 
