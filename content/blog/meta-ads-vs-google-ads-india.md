@@ -1,5 +1,6 @@
 ---
 title: "Meta Ads vs Google Ads: Which Works Better for Indian Businesses?"
+metaTitle: "Meta Ads vs Google Ads for Indian Businesses"
 excerpt: "A practical framework for choosing between Meta and Google based on how people actually buy your product, plus the budget threshold below which running both is a mistake."
 publishedAt: "2026-09-16"
 keywords: ["Meta ads vs Google ads", "Facebook ads or Google ads India", "which is better for business", "performance marketing India"]

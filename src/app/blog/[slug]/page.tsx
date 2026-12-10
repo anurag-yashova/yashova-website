@@ -29,7 +29,7 @@ export async function generateMetadata({
   const post = getPost(slug);
   if (!post) return { title: "Not found" };
   return pageMeta({
-    title: post.title,
+    title: post.metaTitle,
     description: post.excerpt,
     path: `/blog/${post.slug}`,
     keywords: post.keywords,

@@ -1,5 +1,6 @@
 ---
 title: "Performance Marketing Agency in Faridabad: How to Choose One That Actually Delivers ROI"
+metaTitle: "Performance Marketing Agency in Faridabad: How to Choose"
 excerpt: "Most Faridabad businesses hire an agency on price and fire them on results. Here is the exact checklist we would use to evaluate a performance marketing agency, including the questions that make bad agencies uncomfortable."
 publishedAt: "2026-08-06"
 keywords: ["performance marketing agency Faridabad", "digital marketing agency Faridabad", "Meta ads agency Faridabad", "lead generation Faridabad"]

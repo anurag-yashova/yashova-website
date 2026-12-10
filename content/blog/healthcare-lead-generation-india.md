@@ -1,5 +1,6 @@
 ---
 title: "Healthcare Lead Generation in India: Compliance, Creative and Cost"
+metaTitle: "Healthcare Lead Generation in India: Rules and Costs"
 excerpt: "What Meta and Google actually allow in healthcare advertising, the creative approaches that survive review, and realistic cost expectations for patient acquisition."
 publishedAt: "2026-10-31"
 keywords: ["healthcare lead generation India", "hospital digital marketing", "clinic marketing India", "medical advertising rules India"]

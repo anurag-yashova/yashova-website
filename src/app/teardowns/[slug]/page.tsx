@@ -28,7 +28,7 @@ export async function generateMetadata({
   const t = getTeardown(slug);
   if (!t) return { title: "Not found" };
   return pageMeta({
-    title: t.title,
+    title: t.metaTitle,
     description: t.excerpt,
     path: `/teardowns/${t.slug}`,
     keywords: t.keywords,

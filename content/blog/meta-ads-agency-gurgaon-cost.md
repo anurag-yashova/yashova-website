@@ -1,5 +1,6 @@
 ---
 title: "Meta Ads Agency in Gurgaon: What You Should Pay and What You Should Expect"
+metaTitle: "Meta Ads Agency in Gurgaon: What to Pay and Expect"
 excerpt: "Real pricing bands for Meta Ads management in Gurgaon and Delhi NCR, what each tier should include, and the benchmarks your campaigns should hit before you accept that the market is just expensive."
 publishedAt: "2026-08-12"
 keywords: ["Meta ads agency Gurgaon", "Facebook ads agency Gurgaon", "Meta ads management cost India", "Instagram ads agency Delhi NCR"]

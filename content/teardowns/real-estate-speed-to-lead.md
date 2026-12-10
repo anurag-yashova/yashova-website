@@ -1,5 +1,6 @@
 ---
 title: "A Gurgaon developer generating 400 leads a month and booking 11 site visits"
+metaTitle: "Teardown: 400 Property Leads, 11 Site Visits"
 subject: "Gurgaon residential project · lead generation"
 category: "Speed to lead"
 spend: "₹6,00,000 / month"

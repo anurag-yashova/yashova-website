@@ -10,6 +10,8 @@ export type Finding = { severity: "critical" | "major" | "minor"; title: string;
 export type Teardown = {
   slug: string;
   title: string;
+  /** Shorter title for Google results and link previews. */
+  metaTitle: string;
   subject: string;
   category: string;
   spend: string;
@@ -28,6 +30,7 @@ function parse(file: string): Teardown {
   return {
     slug: file.replace(/\.md$/, ""),
     title: data.title ?? "",
+    metaTitle: data.metaTitle ?? data.title ?? "",
     subject: data.subject ?? "",
     category: data.category ?? "",
     spend: data.spend ?? "",

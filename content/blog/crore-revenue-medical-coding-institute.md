@@ -1,5 +1,6 @@
 ---
 title: "How We Generated ₹1 Crore in Revenue for a Medical Coding Institute"
+metaTitle: "How We Made ₹1 Crore for a Medical Coding Institute"
 excerpt: "The full breakdown of a 120-day campaign: ₹18.6L spent, 15,000 leads at ₹126, 780 admissions, ₹1.02Cr revenue and 5.5X ROAS, including what the webinar funnel actually looked like."
 publishedAt: "2026-08-26"
 keywords: ["performance marketing case study India", "education lead generation", "webinar funnel India", "Meta ads for education"]

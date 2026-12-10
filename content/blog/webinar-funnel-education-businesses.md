@@ -1,5 +1,6 @@
 ---
 title: "Webinar Funnels for Education Businesses: The ₹126 Cost-Per-Lead System"
+metaTitle: "Webinar Funnels for Education: The ₹126 Lead System"
 excerpt: "The complete webinar funnel structure that produced 15,000 leads at ₹126 and 780 paid admissions, registration, WhatsApp automation, qualification, and the retargeting layer."
 publishedAt: "2026-09-12"
 keywords: ["webinar funnel India", "education marketing India", "course enrollment funnel", "lead generation for institutes"]

@@ -1,5 +1,6 @@
 ---
 title: "A D2C brand paying to reach the same 40,000 people eleven times"
+metaTitle: "Teardown: D2C Retargeting Hitting 40,000 People 11 Times"
 subject: "Indian D2C skincare brand · prospecting and retargeting"
 category: "Account structure"
 spend: "₹2,50,000 / month"

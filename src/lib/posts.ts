@@ -8,6 +8,8 @@ const BLOG_DIR = path.join(process.cwd(), "content/blog");
 export type Post = {
   slug: string;
   title: string;
+  /** Shorter title for Google results and link previews. */
+  metaTitle: string;
   excerpt: string;
   publishedAt: string;
   keywords: string[];
@@ -23,6 +25,7 @@ function parse(file: string): Post {
   return {
     slug: file.replace(/\.md$/, ""),
     title: data.title ?? "",
+    metaTitle: data.metaTitle ?? data.title ?? "",
     excerpt: data.excerpt ?? "",
     publishedAt: data.publishedAt ?? "1970-01-01",
     keywords: data.keywords ?? [],

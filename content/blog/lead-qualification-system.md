@@ -1,5 +1,6 @@
 ---
 title: "Building a Lead Qualification System That Filters Out Time-Wasters"
+metaTitle: "Build a Lead Qualification System That Filters Time-Wasters"
 excerpt: "How to sort leads by intent before your sales team spends an hour on someone who was never going to buy, with the four questions that do most of the work."
 publishedAt: "2026-10-14"
 keywords: ["lead qualification", "lead scoring India", "sales qualification questions", "improve lead quality"]

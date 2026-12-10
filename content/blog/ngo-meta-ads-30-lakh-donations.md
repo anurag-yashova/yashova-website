@@ -1,5 +1,6 @@
 ---
 title: "₹30 Lakhs in Donations in 60 Days: An NGO Meta Ads Case Study"
+metaTitle: "₹30 Lakhs in Donations in 60 Days: NGO Meta Ads Case"
 excerpt: "How a fundraising campaign produced ₹30,11,507 in Razorpay-verified donations across 11,246 payments at 4.5X ROAS, and why the tracking stack mattered more than the creative."
 publishedAt: "2026-08-29"
 keywords: ["NGO fundraising Meta ads", "donation campaign India", "nonprofit digital marketing India", "Meta CAPI setup"]

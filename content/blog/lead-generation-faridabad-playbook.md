@@ -1,5 +1,6 @@
 ---
 title: "Lead Generation for Faridabad Businesses: A Practical Playbook"
+metaTitle: "Lead Generation for Faridabad Businesses: Playbook"
 excerpt: "A step-by-step lead generation system for Faridabad and Delhi NCR businesses, offer, targeting, qualification and WhatsApp follow-up, built from campaigns that produced thousands of qualified leads."
 publishedAt: "2026-08-15"
 keywords: ["lead generation Faridabad", "lead generation services Delhi NCR", "how to get leads for business in India", "WhatsApp lead generation"]

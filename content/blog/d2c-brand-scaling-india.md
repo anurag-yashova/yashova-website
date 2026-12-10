@@ -1,5 +1,6 @@
 ---
 title: "D2C Brand Scaling in India: From First Sale to ₹10L Monthly Revenue"
+metaTitle: "D2C Brand Scaling in India: First Sale to ₹10L a Month"
 excerpt: "The sequence that takes an Indian D2C brand from inconsistent sales to predictable monthly revenue, contribution margin, creative volume, retention economics, and the scaling mistakes that kill profitable brands."
 publishedAt: "2026-11-07"
 keywords: ["D2C brand scaling India", "ecommerce performance marketing India", "Meta ads for D2C", "Shopify ads India"]

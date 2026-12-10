@@ -1,5 +1,6 @@
 ---
 title: "Google Ads Management in Delhi: Costs, Benchmarks and Red Flags"
+metaTitle: "Google Ads Management in Delhi: Costs and Red Flags"
 excerpt: "What Google Ads management costs in Delhi NCR, which campaign types suit which businesses, the benchmarks worth tracking, and the account structures that quietly waste budget."
 publishedAt: "2026-08-19"
 keywords: ["Google Ads management Delhi", "Google Ads agency Delhi NCR", "PPC agency India", "Google Ads cost India"]

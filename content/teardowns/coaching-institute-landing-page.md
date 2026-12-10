@@ -1,5 +1,6 @@
 ---
 title: "A coaching institute spending ₹4L a month on a page that asks for eleven fields"
+metaTitle: "Teardown: A Coaching Page With Eleven Form Fields"
 subject: "Delhi NCR coaching institute · admissions funnel"
 category: "Landing page"
 spend: "₹4,00,000 / month"

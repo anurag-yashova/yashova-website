@@ -1,5 +1,6 @@
 ---
 title: "Performance Marketing for Coaches and Course Creators in India"
+metaTitle: "Performance Marketing for Coaches and Course Creators"
 excerpt: "Why direct-sale ads fail for coaching, what entry offer works instead, and the funnel structure that turns cold audiences into paid enrolments."
 publishedAt: "2026-10-28"
 keywords: ["marketing for coaches India", "course creator marketing", "sell online courses India", "coaching business leads"]

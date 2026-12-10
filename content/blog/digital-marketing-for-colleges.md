@@ -1,5 +1,6 @@
 ---
 title: "Digital Marketing for Colleges: Filling Seats With Paid Acquisition"
+metaTitle: "Digital Marketing for Colleges: Fill Seats With Paid Ads"
 excerpt: "Admissions cycles, placement marketing and certification programmes, how education institutions can build acquisition systems that do not depend on agents and hoardings."
 publishedAt: "2026-11-04"
 keywords: ["college admission marketing India", "education institution digital marketing", "student enrollment marketing", "college lead generation"]

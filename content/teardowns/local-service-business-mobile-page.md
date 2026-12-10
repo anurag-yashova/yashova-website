@@ -1,5 +1,6 @@
 ---
 title: "A local service business winning the click and losing the phone"
+metaTitle: "Teardown: A Local Business Winning Clicks, Losing Calls"
 subject: "Delhi NCR local service brand · Meta + Google"
 category: "Mobile experience"
 spend: "₹75,000 / month"

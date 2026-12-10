@@ -1,5 +1,6 @@
 ---
 title: "Cutting Cost Per Result by 51%: What Actually Moved the Number"
+metaTitle: "Cutting Cost Per Result by 51%: What Moved It"
 excerpt: "Cost per result fell from ₹175.61 to ₹85.48 on a live campaign. Here is the honest breakdown of what caused it, and why most of the credit goes to something nobody finds interesting."
 publishedAt: "2026-09-02"
 keywords: ["reduce cost per result Meta ads", "lower cost per lead", "Meta ads optimization India", "conversion API benefits"]

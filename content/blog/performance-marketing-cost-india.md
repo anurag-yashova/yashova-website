@@ -1,5 +1,6 @@
 ---
 title: "What Does Performance Marketing Cost in India? Real 2026 Numbers"
+metaTitle: "What Performance Marketing Costs in India (2026)"
 excerpt: "Agency retainers, ad spend minimums, cost per lead by industry, and the fee-to-spend ratio that determines whether an agency relationship can mathematically work."
 publishedAt: "2026-09-19"
 keywords: ["performance marketing cost India", "digital marketing agency price India", "Meta ads budget India", "cost per lead India"]

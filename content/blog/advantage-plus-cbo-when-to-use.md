@@ -1,5 +1,6 @@
 ---
 title: "Advantage+ and CBO: When to Use Campaign Budget Optimisation, and When Not To"
+metaTitle: "Advantage+ vs CBO: When to Use Each in Meta Ads"
 excerpt: "Campaign budget optimisation works brilliantly under specific conditions and wastes money outside them. Here is how to tell which situation you are in."
 publishedAt: "2026-09-30"
 keywords: ["Advantage+ campaigns", "CBO Facebook ads", "campaign budget optimization", "Meta ads scaling"]
