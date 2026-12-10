@@ -827,3 +827,8 @@ bots. Never log or commit `META_CAPI_TOKEN`.
 - SEO helper: `pageMeta` trims descriptions to about 158 characters at a sentence or word and drops the "| Yashova" suffix when the title would pass 62 characters. Home title: "Yashova | Funnels, Strategy & Performance Marketing, Delhi NCR".
 - Hero film starts after the first interaction or 5 seconds so the poster stays the LCP element.
 - Sandbox note: Google Fonts are blocked in the build sandbox, so test builds strip the fonts in layout.tsx and restore it. Always check `grep -c Space_Grotesk src/app/layout.tsx` is 2 before committing. Stop old `next start` processes by PID (`ps aux | grep next`), not by name.
+
+## Speed and engagement notes (Dec 10, round 3)
+- Scroll reveals now use a CSS scroll-driven animation where the browser supports it (slide only, no fade, so text keeps full contrast and the first screen paints without waiting for JavaScript). Other browsers keep the JS fade in `Reveal.tsx` (delay capped at 120 ms). Do not add opacity to the CSS version: Lighthouse catches half-faded text as a contrast failure.
+- Strategy call page has a "How we work together" card (retainer covers ads, funnels and brand direction; build work quoted separately; price agreed after the call). No numbers are published on purpose.
+- Still needed from Anurag before more sections: real reply time, ideal-client details, reporting rhythm and onboarding steps.

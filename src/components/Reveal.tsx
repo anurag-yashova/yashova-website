@@ -43,7 +43,7 @@ export default function Reveal({
     <div
       ref={ref}
       className={`${fromClass[from]} ${visible ? "is-visible" : ""} ${className}`}
-      style={delay ? { transitionDelay: `${delay}ms` } : undefined}
+      style={delay ? { transitionDelay: `${Math.min(delay, 120)}ms` } : undefined}
     >
       {children}
     </div>

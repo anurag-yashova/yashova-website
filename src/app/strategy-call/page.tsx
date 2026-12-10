@@ -40,6 +40,14 @@ export default async function StrategyCall() {
                   <li><span className="font-mono-num text-gold">03</span> You get a clear read on what is leaking and what to fix first.</li>
                 </ol>
               </div>
+              <div className="glass rounded-lg p-6">
+                <p className="eyebrow">How we work together</p>
+                <ul className="mt-4 space-y-3 text-sm leading-relaxed text-ink-muted">
+                  <li>Most clients start with a monthly retainer that covers ads, funnels and brand direction.</li>
+                  <li>Website design, automations and other build work are scoped and quoted separately, so you only pay for what you need.</li>
+                  <li>The price depends on your goals and ad budget, so we agree it with you after the call.</li>
+                </ul>
+              </div>
               <div className="glass card-hover rounded-lg p-6">
                 <p className="eyebrow">Call Anytime</p>
                 <a href="tel:+919818086846" className="mt-1 block text-xl font-medium text-ink hover:text-gold">
