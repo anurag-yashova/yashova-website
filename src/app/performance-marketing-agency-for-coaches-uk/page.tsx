@@ -51,7 +51,7 @@ const market: Market = {
 };
 
 export const metadata: Metadata = pageMeta({
-  title: "Performance Marketing Agency for Coaches and Course Creators in the UK",
+  title: "Performance Marketing for Coaches in the UK",
   description:
     "Ads, free-session funnels and WhatsApp follow-up for coaches and course creators in the UK. Proof from a UK-based client: ₹18.6L became ₹1.02Cr in 120 days, 780+ admissions, 5.5X ROAS.",
   path: market.path,

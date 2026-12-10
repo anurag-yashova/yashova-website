@@ -51,7 +51,7 @@ const market: Market = {
 };
 
 export const metadata: Metadata = pageMeta({
-  title: "Performance Marketing Agency for Coaches and Course Creators in the UAE",
+  title: "Performance Marketing for Coaches in the UAE",
   description:
     "Ads, free-session funnels and WhatsApp follow-up for coaches and course creators in the UAE. Proof from a UAE-based client: 222,630+ professionals reached on LinkedIn at ₹4.69 a click.",
   path: market.path,
