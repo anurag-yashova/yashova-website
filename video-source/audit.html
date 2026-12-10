@@ -1,0 +1,198 @@
+<!doctype html><meta charset="utf-8">
+<style>html,body{margin:0;background:#0b0b0c}canvas{display:block}</style>
+<canvas id="c" width="1280" height="720"></canvas>
+<script src="lib.js"></script>
+<script>
+const TOTAL = 40;
+const ST = [[3.5, 9], [9, 15], [15, 21], [21, 27], [27, 34]];
+const COPY = [
+  ["Paste your", "website URL.", "The live page you want analysed. Your homepage or a landing page."],
+  ["Pick your", "main goal.", "Leads, sales, SEO, conversions, speed or brand. We point the analysis at what matters to you."],
+  ["Add your", "details.", "So we know where to send the report. About a minute. No spam, one inbox."],
+  ["We scan the", "live page.", "Real Google Lighthouse data on speed, mobile and SEO. Measured now, not guessed."],
+  ["Read your", "report.", "Speed, SEO, conversion gaps, competitors and revenue upside. Speed and SEO are measured. Revenue figures are modelled estimates."],
+];
+const RAIL = ["URL", "GOAL", "DETAILS", "SCAN", "REPORT"];
+const WX = 520, WY = 84, WW = 688, WH = 556;
+const stepA = (i) => prog(T, ST[i][0], ST[i][0] + 0.45) * (1 - prog(T, ST[i][1] - 0.35, ST[i][1]));
+const wrap = (s, sz, maxW, w = 500) => { const words = s.split(" "), lines = []; let cur = ""; for (const wd of words) { const t = cur ? cur + " " + wd : wd; if (measure(t, sz, w, 0) > maxW && cur) { lines.push(cur); cur = wd; } else cur = t; } lines.push(cur); return lines; };
+
+const CUR = [[0, 900, 560], [4.0, 900, 560], [4.9, 760, 242], [8.2, 760, 242], [9.6, 940, 300], [10.2, 812, 262], [10.8, 700, 266], [11.3, 650, 262], [13.8, 700, 330], [15.6, 740, 300], [20.0, 700, 520], [20.5, 690, 528], [21.5, 1000, 600], [40, 1000, 600]];
+const CLICKS = [4.9, 11.3, 20.5];
+function cursor() {
+  let i = 0; while (i < CUR.length - 2 && T > CUR[i + 1][0]) i++;
+  const [t0, x0, y0] = CUR[i], [t1, x1, y1] = CUR[i + 1]; const p = eIO(prog(T, t0, t1));
+  const x = lerp(x0, x1, p), y = lerp(y0, y1, p);
+  const vis = prog(T, 4.0, 4.4) * (1 - prog(T, 21.6, 22));
+  if (vis > 0) { ctx.save(); ctx.globalAlpha = vis; for (const c of CLICKS) { const a = prog(T, c, c + 0.6); if (a > 0 && a < 1) { ctx.strokeStyle = rgba(C.goldB, 1 - a); ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(x, y, 8 + 34 * eOut(a), 0, 7); ctx.stroke(); } } mouse(x, y); ctx.restore(); }
+}
+function field(x, y, w, lab, text, st, o = {}) {
+  const a = prog(T, st - 0.2, st + 0.2);
+  ctx.save(); ctx.globalAlpha *= clamp(a + 0.0); 
+  label(lab, x, y, 17, C.muted, { weight: 500, ls: 0.3 });
+  rr(x, y + 12, w, o.h || 52, 6); ctx.fillStyle = "#0e0e10"; ctx.fill();
+  const act = o.active; ctx.strokeStyle = act ? C.goldB : C.line; ctx.lineWidth = act ? 2.5 : 1.5; if (act) { ctx.shadowColor = rgba(C.gold, 0.5); ctx.shadowBlur = 18; } ctx.stroke(); ctx.shadowColor = "transparent";
+  const n = Math.floor(clamp((T - st) / (o.dur || 1.0)) * text.length);
+  ctx.save(); ctx.font = `500 ${o.fs || 24}px PM`; ctx.fillStyle = C.ink; ctx.textBaseline = "middle"; ctx.fillText(text.slice(0, n), x + 16, y + 12 + (o.h || 52) / 2 + 1);
+  if (act && Math.floor(T * 2.2) % 2 === 0) { const cw = ctx.measureText(text.slice(0, n)).width; ctx.fillRect(x + 18 + cw, y + 12 + (o.h || 52) / 2 - 12, 2.5, 24); }
+  ctx.restore(); ctx.restore();
+}
+function windowFrame(al) {
+  ctx.save(); ctx.globalAlpha = al;
+  ctx.shadowColor = "rgba(0,0,0,.6)"; ctx.shadowBlur = 60; ctx.shadowOffsetY = 24;
+  rr(WX, WY, WW, WH, 8); ctx.fillStyle = C.s1; ctx.fill(); ctx.shadowColor = "transparent";
+  ctx.strokeStyle = C.line; ctx.lineWidth = 2; ctx.stroke();
+  ctx.fillStyle = "#0e0e10"; ctx.save(); rr(WX, WY, WW, 44, 8); ctx.clip(); ctx.fillRect(WX, WY, WW, 44); ctx.restore();
+  ["#ff6a55", "#e9c960", "#41d98d"].forEach((c, i) => { ctx.fillStyle = c; ctx.globalAlpha = al * 0.7; ctx.beginPath(); ctx.arc(WX + 22 + i * 20, WY + 22, 6, 0, 7); ctx.fill(); });
+  ctx.globalAlpha = al; rr(WX + 110, WY + 9, WW - 220, 26, 6); ctx.fillStyle = "rgba(250,250,248,.06)"; ctx.fill();
+  mono("yashova.com/ai-audit", WX + WW / 2, WY + 28, 15, C.muted, { align: "center", ls: 1 });
+  ctx.restore();
+}
+function inWindow(i, fn) {
+  const a = stepA(i); if (a <= 0) return;
+  ctx.save(); rr(WX + 1, WY + 45, WW - 2, WH - 46, 6); ctx.clip();
+  ctx.globalAlpha = a; ctx.translate(0, (1 - a) * 14); fn(); ctx.restore();
+}
+const X0 = WX + 32;
+
+function s1() {
+  const [a] = ST[0];
+  mono("AUDIT INTAKE", X0, WY + 96, 15, C.gold, { ls: 4 }); mono("1 OF 1 · ~60 SEC", WX + WW - 32, WY + 96, 15, C.muted, { align: "right", ls: 3 });
+  label("Website URL *", X0, WY + 168, 19, C.ink, { weight: 700 });
+  field(X0, WY + 168, 624, "", "https://yourbusiness.com", 5.0, { active: T > 4.8, dur: 2.0, h: 64, fs: 26 });
+  // ghost fields below to hint form
+  ctx.save(); ctx.globalAlpha *= 0.35; for (let k = 0; k < 2; k++) { rr(X0, WY + 336 + k * 70, 624, 52, 6); ctx.strokeStyle = C.line; ctx.lineWidth = 1.5; ctx.stroke(); rr(X0 + 16, WY + 356 + k * 70, 120 + k * 60, 10, 3); ctx.fillStyle = "rgba(250,250,248,.12)"; ctx.fill(); } ctx.restore();
+}
+function s2() {
+  label("Primary goal: what should this site do better? *", X0, WY + 100, 19, C.ink, { weight: 700 });
+  const goals = [["More leads", "Enquiries & form fills"], ["More sales", "Checkout & revenue"], ["Better SEO", "Organic visibility"], ["Higher conversions", "Turn traffic into action"], ["Faster website", "Speed & Core Web Vitals"], ["Brand awareness", "Trust & first impression"]];
+  goals.forEach(([t, d], i) => {
+    const x = X0 + (i % 3) * 212, y = WY + 126 + ((i / 3) | 0) * 120, w = 200, h = 104;
+    const ip = eBack(prog(T, 9.4 + i * 0.1, 10.0 + i * 0.1)); if (ip <= 0) return;
+    const sel = i === 0 ? eOut(prog(T, 11.3, 11.7)) : 0;
+    ctx.save(); ctx.globalAlpha *= clamp(ip); ctx.translate(x + w / 2, y + h / 2); ctx.scale(0.9 + 0.1 * ip + sel * 0.03, 0.9 + 0.1 * ip + sel * 0.03); ctx.translate(-w / 2, -h / 2);
+    rr(0, 0, w, h, 8); ctx.fillStyle = sel ? rgba(C.gold, 0.12 * sel + 0.0) : "#0e0e10"; ctx.fill();
+    ctx.strokeStyle = sel > 0 ? C.goldB : C.line; ctx.lineWidth = sel > 0 ? 3 : 1.5; if (sel > 0) { ctx.shadowColor = rgba(C.gold, 0.6); ctx.shadowBlur = 24 * sel; } ctx.stroke(); ctx.shadowColor = "transparent";
+    label(t, 16, 38, 20, C.ink, { weight: 700, ls: -0.6 }); label(d, 16, 66, 15, C.muted);
+    if (sel > 0) { ctx.strokeStyle = C.goldB; ctx.lineWidth = 3.5; ctx.lineCap = "round"; ctx.beginPath(); ctx.moveTo(w - 40, 24); ctx.lineTo(w - 32, 32); ctx.lineTo(w - 18, 14); ctx.stroke(); }
+    ctx.restore();
+  });
+  const ca = prog(T, 12.2, 12.8); ctx.save(); ctx.globalAlpha *= ca; mono("SELECTED: MORE LEADS", X0, WY + 395, 16, C.goldB, { ls: 4 }); ctx.restore();
+}
+function s3() {
+  mono("WHERE TO SEND THE REPORT", X0, WY + 96, 15, C.gold, { ls: 4 });
+  const f = [["Full name *", "Your name", 15.6], ["Business name *", "Your business", 16.3], ["Email address *", "you@business.com", 17.0], ["Phone (optional)", "WhatsApp preferred", 17.8], ["Industry *", "Your industry", 18.4], ["Monthly marketing budget *", "Your budget range", 19.0]];
+  f.forEach(([l, t, st], i) => { const x = X0 + (i % 2) * 324, y = WY + 150 + ((i / 2) | 0) * 92; field(x, y, 300, l, t, st, { dur: 0.7, h: 48, fs: 20, active: T > st && T < st + 0.9 }); });
+  const bp = prog(T, 19.4, 19.9), press = prog(T, 20.4, 20.55) * (1 - prog(T, 20.6, 20.8));
+  ctx.save(); ctx.globalAlpha *= bp; const bx = X0, by = WY + 440, bw = 300, bh = 56;
+  ctx.translate(bx + bw / 2, by + bh / 2); ctx.scale(1 - 0.03 * press, 1 - 0.03 * press); ctx.translate(-bw / 2, -bh / 2);
+  ctx.shadowColor = rgba(C.gold, 0.5); ctx.shadowBlur = 26; rr(0, 0, bw, bh, 6); ctx.fillStyle = C.gold; ctx.fill(); ctx.shadowColor = "transparent";
+  label("Run my growth audit", bw / 2, 36, 22, "#15130a", { align: "center", weight: 700, ls: -0.4 }); ctx.restore();
+}
+function s4() {
+  mono("SCANNING THE LIVE PAGE", X0, WY + 96, 15, C.gold, { ls: 4 });
+  // wireframe
+  const fx = X0, fy = WY + 130, fw = 250, fh = 330;
+  rr(fx, fy, fw, fh, 6); ctx.fillStyle = "#0e0e10"; ctx.fill(); ctx.strokeStyle = C.line; ctx.lineWidth = 1.5; ctx.stroke();
+  ctx.save(); rr(fx, fy, fw, fh, 6); ctx.clip();
+  ctx.fillStyle = "rgba(250,250,248,.10)";
+  [[16, 16, 90, 12], [150, 16, 84, 12], [16, 48, 210, 16], [16, 74, 150, 10], [16, 110, 100, 84], [128, 110, 106, 20], [128, 140, 106, 10], [128, 160, 80, 10], [16, 214, 218, 50], [16, 280, 218, 30]].forEach(([x, y, w, h]) => { rr(fx + x, fy + y, w, h, 3); ctx.fill(); });
+  const sp = ((T - 21.4) * 0.5) % 1, sy = fy + sp * fh; const g = ctx.createLinearGradient(0, sy - 60, 0, sy); g.addColorStop(0, rgba(C.gold, 0)); g.addColorStop(1, rgba(C.gold, 0.35)); ctx.fillStyle = g; ctx.fillRect(fx, sy - 60, fw, 60); ctx.fillStyle = C.goldB; ctx.fillRect(fx, sy, fw, 3);
+  ctx.restore();
+  const steps = ["Fetching the live page", "Measuring Core Web Vitals", "Checking mobile experience", "Auditing SEO structure", "Mapping conversion gaps", "Benchmarking competitors", "Modelling revenue upside", "Compiling your report"];
+  steps.forEach((s, i) => {
+    const st = 21.9 + i * 0.62, y = WY + 150 + i * 38, appear = prog(T, 21.6 + i * 0.1, 21.9 + i * 0.1);
+    const done = eBack(prog(T, st + 0.5, st + 0.8)), active = T > st && T < st + 0.55;
+    ctx.save(); ctx.globalAlpha *= appear;
+    const cx = X0 + 292, cy = y - 6;
+    if (done > 0) { ctx.fillStyle = C.green; ctx.beginPath(); ctx.arc(cx, cy, 11 * done, 0, 7); ctx.fill(); ctx.strokeStyle = "#07210f"; ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.beginPath(); ctx.moveTo(cx - 5, cy); ctx.lineTo(cx - 1, cy + 4); ctx.lineTo(cx + 6, cy - 4); ctx.stroke(); }
+    else { ctx.strokeStyle = active ? C.goldB : "rgba(250,250,248,.25)"; ctx.lineWidth = 2.5; ctx.beginPath(); if (active) ctx.arc(cx, cy, 10, T * 8, T * 8 + 4.2); else ctx.arc(cx, cy, 10, 0, 7); ctx.stroke(); }
+    label(s, X0 + 316, y, 21, done > 0.5 ? C.ink : C.muted, { weight: 500 });
+    ctx.restore();
+  });
+  const pr = clamp((T - 21.9) / 5.0); rr(X0, WY + 484, 624, 6, 3); ctx.fillStyle = "rgba(250,250,248,.08)"; ctx.fill(); rr(X0, WY + 484, 624 * pr, 6, 3); ctx.fillStyle = C.goldB; ctx.fill();
+}
+function gauge(cx, cy, r, v, col, st) { const p = eOut(prog(T, st, st + 0.9)); ctx.lineWidth = 7; ctx.lineCap = "round"; ctx.strokeStyle = "rgba(250,250,248,.10)"; ctx.beginPath(); ctx.arc(cx, cy, r, 0.75 * Math.PI, 2.25 * Math.PI); ctx.stroke(); ctx.strokeStyle = col; ctx.beginPath(); ctx.arc(cx, cy, r, 0.75 * Math.PI, 0.75 * Math.PI + 1.5 * Math.PI * v * p); ctx.stroke(); }
+function s5() {
+  label("Website Growth Audit", X0, WY + 100, 24, C.ink, { weight: 700, ls: -0.5 });
+  rr(WX + WW - 32 - 158, WY + 80, 158, 28, 4); ctx.strokeStyle = rgba(C.gold, 0.6); ctx.lineWidth = 1.5; ctx.stroke(); mono("SAMPLE LAYOUT", WX + WW - 32 - 79, WY + 99, 14, C.goldB, { align: "center", ls: 3 });
+  const cards = ["Performance", "Search & SEO", "Conversion", "User experience", "Competitors", "Revenue upside"];
+  cards.forEach((t, i) => {
+    const x = X0 + (i % 3) * 212, y = WY + 124 + ((i / 3) | 0) * 156, w = 200, h = 144, st = 27.5 + i * 0.35;
+    const p = eBack(prog(T, st, st + 0.6)); if (p <= 0) return;
+    ctx.save(); ctx.globalAlpha *= clamp(p * 1.6); ctx.translate(0, (1 - p) * 30);
+    rr(x, y, w, h, 8); ctx.fillStyle = "#0e0e10"; ctx.fill(); ctx.strokeStyle = C.line; ctx.lineWidth = 1.5; ctx.stroke();
+    label(t, x + 14, y + 28, 19, C.ink, { weight: 700, ls: -0.3 }); mono(String.fromCharCode(66 + i), x + w - 18, y + 26, 14, C.gold, { align: "right", ls: 2 });
+    const vx = x + 14, vy = y + 46, vw = w - 28, vh = 84, s0 = st + 0.4;
+    if (i === 0) { gauge(vx + 40, vy + 48, 30, 0.78, C.green, s0); gauge(vx + 110, vy + 48, 30, 0.42, C.red, s0 + 0.15); }
+    if (i === 1) [0.8, 0.55, 0.35].forEach((v, k) => { rr(vx, vy + 8 + k * 26, vw, 12, 3); ctx.fillStyle = "rgba(250,250,248,.08)"; ctx.fill(); rr(vx, vy + 8 + k * 26, vw * v * eOut(prog(T, s0 + k * 0.1, s0 + k * 0.1 + 0.8)), 12, 3); ctx.fillStyle = [C.green, C.goldB, C.red][k]; ctx.fill(); });
+    if (i === 2) { ctx.strokeStyle = "rgba(250,250,248,.2)"; ctx.lineWidth = 1.5; ctx.strokeRect(vx, vy + 4, vw, vh - 8); ctx.beginPath(); ctx.moveTo(vx + vw / 2, vy + 4); ctx.lineTo(vx + vw / 2, vy + vh - 4); ctx.moveTo(vx, vy + vh / 2); ctx.lineTo(vx + vw, vy + vh / 2); ctx.stroke(); [[0.75, 0.25], [0.25, 0.3], [0.6, 0.7], [0.85, 0.6]].forEach(([a, b], k) => { const pp = eBack(prog(T, s0 + k * 0.15, s0 + k * 0.15 + 0.5)); ctx.fillStyle = k === 0 ? C.green : C.goldB; ctx.beginPath(); ctx.arc(vx + vw * a, vy + 4 + (vh - 8) * b, 7 * pp, 0, 7); ctx.fill(); }); }
+    if (i === 3) { const cx = vx + vw / 2, cy = vy + 44, vals = [0.9, 0.6, 0.8, 0.5, 0.7, 0.85]; ctx.strokeStyle = "rgba(250,250,248,.15)"; ctx.lineWidth = 1.5; ctx.beginPath(); for (let k = 0; k < 6; k++) { const a = -Math.PI / 2 + k * Math.PI / 3; ctx.lineTo(cx + Math.cos(a) * 38, cy + Math.sin(a) * 38); } ctx.closePath(); ctx.stroke(); ctx.fillStyle = rgba(C.gold, 0.3); ctx.strokeStyle = C.goldB; ctx.lineWidth = 2.5; ctx.beginPath(); const pe = eOut(prog(T, s0, s0 + 0.9)); vals.forEach((v, k) => { const a = -Math.PI / 2 + k * Math.PI / 3; ctx.lineTo(cx + Math.cos(a) * 38 * v * pe, cy + Math.sin(a) * 38 * v * pe); }); ctx.closePath(); ctx.fill(); ctx.stroke(); }
+    if (i === 4) [["You", 0.45, C.red], ["Avg", 0.62, C.muted], ["Top", 0.9, C.green]].forEach(([n, v, c], k) => { mono(n.toUpperCase(), vx, vy + 20 + k * 26, 13, C.muted, { ls: 2 }); rr(vx + 44, vy + 10 + k * 26, (vw - 44) * v * eOut(prog(T, s0 + k * 0.12, s0 + k * 0.12 + 0.8)), 12, 3); ctx.fillStyle = c; ctx.fill(); });
+    if (i === 5) { const pe = eOut(prog(T, s0, s0 + 1)); ctx.strokeStyle = C.goldB; ctx.lineWidth = 4; ctx.lineJoin = "round"; ctx.beginPath(); [[0, 70], [0.25, 60], [0.5, 46], [0.75, 28], [1, 8]].forEach(([a, b], k) => { if (a <= pe) k ? ctx.lineTo(vx + vw * a, vy + b) : ctx.moveTo(vx + vw * a, vy + b); }); ctx.stroke(); mono("MODELLED ESTIMATE", vx, vy + 84, 12, C.muted, { ls: 2 }); }
+    ctx.restore();
+  });
+  const lp = prog(T, 30.4, 31.0); ctx.save(); ctx.globalAlpha *= lp; rr(X0, WY + 450, 624, 74, 8); ctx.fillStyle = rgba(C.gold, 0.08); ctx.fill(); ctx.strokeStyle = rgba(C.gold, 0.45); ctx.lineWidth = 1.5; ctx.stroke();
+  label("If we only fixed three things", X0 + 18, WY + 482, 19, C.goldB, { weight: 700 });
+  [1, 2, 3].forEach((n, k) => { const pp = eBack(prog(T, 30.9 + k * 0.25, 31.4 + k * 0.25)); if (pp > 0) { ctx.globalAlpha = lp * clamp(pp); rr(X0 + 18 + k * 200, WY + 492, 186, 20, 4); ctx.fillStyle = "rgba(250,250,248,.10)"; ctx.fill(); mono(String(n), X0 + 28 + k * 200, WY + 507, 13, C.goldB); rr(X0 + 48 + k * 200, WY + 498, 100 + k * 14, 8, 3); ctx.fillStyle = "rgba(250,250,248,.25)"; ctx.fill(); } });
+  ctx.restore();
+}
+
+function left() {
+  for (let i = 0; i < 5; i++) {
+    const a = stepA(i); if (a <= 0) continue; const [l1, l2, cap] = COPY[i];
+    ctx.save(); ctx.globalAlpha = a; ctx.translate((1 - a) * -24, 0);
+    mono("STEP 0" + (i + 1), 72, 150, 22, C.gold, { ls: 6 });
+    font(60); label(l1, 72, 230, 60, C.ink, { weight: 700, ls: -1.8 }); label(l2, 72, 296, 60, C.goldB, { weight: 700, ls: -1.8 });
+    wrap(cap, 24, 400).forEach((ln, k) => label(ln, 72, 356 + k * 34, 24, C.muted, { weight: 500 }));
+    ctx.restore();
+  }
+}
+function rail() {
+  const al = prog(T, 3.5, 4) * (1 - prog(T, 34, 34.4)); if (al <= 0) return;
+  ctx.save(); ctx.globalAlpha = al; const x0 = 72, w = 400;
+  ctx.fillStyle = "rgba(250,250,248,.10)"; ctx.fillRect(x0, 640, w, 3);
+  const cur = ST.findIndex(([a, b]) => T >= a && T < b), pr = clamp((T - 3.5) / (34 - 3.5));
+  ctx.fillStyle = C.goldB; ctx.fillRect(x0, 640, w * pr, 3);
+  RAIL.forEach((n, i) => { const on = i <= (cur < 0 ? 4 : cur); mono(n, x0 + (i / 4) * (w - 50), 676, 12, on ? C.goldB : C.muted, { ls: 2 }); ctx.fillStyle = on ? C.goldB : "rgba(250,250,248,.25)"; ctx.beginPath(); ctx.arc(x0 + (i / 4) * (w - 50) + 3, 640 + 1.5, 5, 0, 7); ctx.fill(); });
+  ctx.restore();
+}
+function intro() {
+  const al = win(0, 3.7, 0.01, 0.5); if (al <= 0) return;
+  ctx.save(); ctx.globalAlpha = al;
+  mono("FREE TOOL · BY YASHOVA", W / 2, 210, 22, C.gold, { align: "center", ls: 8, alpha: prog(T, 0.2, 0.7) });
+  rev("Free Website", W / 2, 330, 104, C.ink, 0.4, { align: "center" }); rev("Growth Audit.", W / 2, 440, 104, C.goldB, 0.7, { align: "center" });
+  rev("Find where your site leaks revenue. In about a minute.", W / 2, 530, 36, C.muted, 1.5, { align: "center", weight: 500, ls: -0.5 });
+  ctx.restore();
+}
+function outro() {
+  const [a, b] = [34, 40]; const al = prog(T, a + 0.1, a + 0.5) * (1 - prog(T, 39.6, 40)); if (al <= 0) return;
+  ctx.save(); ctx.globalAlpha = al;
+  rev("Want us to fix it?", W / 2, 230, 84, C.ink, 34.3, { align: "center" });
+  const bp = eBack(prog(T, 35.2, 35.9)); if (bp > 0) { const bw = 520, bh = 88, bx = (W - bw) / 2, by = 276; ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(bp, bp); ctx.translate(-W / 2, -(by + bh / 2)); ctx.shadowColor = rgba(C.gold, 0.5); ctx.shadowBlur = 40; rr(bx, by, bw, bh, 8); ctx.fillStyle = C.gold; ctx.fill(); ctx.shadowColor = "transparent"; label("Book a free strategy call", W / 2, by + 56, 36, "#15130a", { align: "center", weight: 700, ls: -0.8 }); ctx.restore(); }
+  label("We only charge once you decide to work with us.", W / 2, 410, 24, C.muted, { align: "center", alpha: prog(T, 36.1, 36.7) });
+  ctx.strokeStyle = "rgba(250,250,248,.15)"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(W / 2 - 80, 470); ctx.lineTo(W / 2 + 80, 470); ctx.stroke();
+  rev("But first, run yours.", W / 2, 560, 70, C.goldB, 37.2, { align: "center" });
+  label("It takes about a minute. Start below.", W / 2, 612, 26, C.ink, { align: "center", alpha: prog(T, 38.0, 38.6) });
+  const pp = 0.5 + 0.5 * Math.sin(T * 5); if (T > 38.4) { ctx.fillStyle = rgba(C.goldB, 0.5 + 0.5 * pp); ctx.fillRect(W / 2 - 40, 650, 80, 4); }
+  ctx.restore();
+}
+
+function render(t) {
+  T = t; FRAME = Math.round(t * 30); ctx.save(); ctx.clearRect(0, 0, W, H);
+  ctx.fillStyle = C.void; ctx.fillRect(0, 0, W, H);
+  glow(300 + Math.sin(T * 0.3) * 100, 200, 560, C.gold, 0.09); glow(1000, 600 + Math.cos(T * 0.25) * 60, 520, C.gold, 0.06);
+  ctx.fillStyle = "rgba(250,250,248,.06)"; const gs = 48, ox = (T * 5) % gs; for (let x = -gs; x < W + gs; x += gs) for (let y = -gs; y < H + gs; y += gs) ctx.fillRect(x + ox, y + ((T * 3) % gs), 2, 2);
+  bokeh(18, 9, 0.5);
+  intro(); left(); rail();
+  const wa = prog(T, 3.3, 4.0) * (1 - prog(T, 34, 34.5));
+  const z = 1 + 0.07 * prog(T, 27, 34) + 0.0 * 0;
+  if (wa > 0) { camera(z, 0, -(z - 1) * 120, 0, () => { windowFrame(wa); ctx.save(); ctx.globalAlpha = wa; inWindow(0, s1); inWindow(1, s2); inWindow(2, s3); inWindow(3, s4); inWindow(4, s5); ctx.restore(); }); }
+  if (wa > 0) { ctx.save(); ctx.globalAlpha = wa; cursor(); ctx.restore(); }
+  outro();
+  for (const t0 of [3.5, 9, 15, 21, 27, 34]) flash(t0, 0.07, 0.3);
+  const fade = Math.max(1 - prog(T, 0, 0.35), prog(T, TOTAL - 0.4, TOTAL)); ctx.fillStyle = rgba(C.void, fade); ctx.fillRect(0, 0, W, H);
+  finish(); ctx.fillStyle = C.gold; ctx.fillRect(0, H - 4, W * clamp(T / TOTAL), 4); ctx.restore();
+}
+render(0);
+</script>

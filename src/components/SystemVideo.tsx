@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
-/** Hero film: 20 seconds, silent, animated. The poster is the first thing
+/** Hero film: 30 seconds, animated, no voiceover (on-screen text carries it; sound is optional music). The poster is the first thing
  *  painted; the video is only fetched after the page is idle, and never for
  *  visitors who prefer reduced motion or have Data Saver on. */
 export default function SystemVideo() {
@@ -98,7 +98,7 @@ export default function SystemVideo() {
         )}
       </div>
       <div className="mt-3 flex items-center justify-between gap-4">
-        <p className="font-mono-num text-[11px] uppercase tracking-[0.14em] text-ink-muted">30 seconds. Sound on for the voiceover.</p>
+        <p className="font-mono-num text-[11px] uppercase tracking-[0.14em] text-ink-muted">30 seconds. Turn the sound on for the music.</p>
         <Link href="/ai-audit" className="link-line font-mono-num text-[11px] uppercase tracking-[0.14em] text-ink">
           Get your free audit
         </Link>

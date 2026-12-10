@@ -1,0 +1,252 @@
+<!doctype html><meta charset="utf-8">
+<style>html,body{margin:0;background:#0b0b0c}canvas{display:block}</style>
+<canvas id="c" width="1080" height="1080"></canvas>
+<script src="lib.js"></script>
+<script>
+const M = 72, TOTAL = 30;
+const SC = { A: [0, 5], B: [5, 10], C: [10, 20], D: [20, 25], E: [25, 30] };
+const TAGS = { A: "01  THE LEAK", B: "02  WHAT IT COSTS", C: "03  THE SYSTEM", D: "04  THE RESULT", E: "05  FREE AUDIT" };
+
+function bg() {
+  ctx.fillStyle = C.void; ctx.fillRect(0, 0, W, H);
+  const gx = 330 + Math.sin(T * 0.3) * 120, gy = 300 + Math.cos(T * 0.23) * 90;
+  glow(gx, gy, 620, C.gold, 0.10); glow(880 + Math.cos(T * 0.2) * 90, 820, 560, C.gold, 0.07);
+  // dot grid
+  ctx.fillStyle = "rgba(250,250,248,.07)";
+  const gs = 54, ox = (T * 6) % gs;
+  for (let x = -gs; x < W + gs; x += gs) for (let y = -gs; y < H + gs; y += gs) ctx.fillRect(x + ox, y + ((T * 3) % gs), 2, 2);
+  bokeh(26, 7, 0.55);
+}
+function hud(k) {
+  const [a, b] = SC[k]; const al = win(a + 0.05, b, 0.4, 0.3);
+  ctx.save(); ctx.globalAlpha = al;
+  mono(TAGS[k], M, 100, 24, C.gold, { ls: 5 });
+  mono("YASHOVA", W - M, 100, 24, C.muted, { align: "right", ls: 6 });
+  ctx.restore();
+}
+
+/* ---------- A ---------- */
+function sceneA() {
+  const [a, b] = SC.A;
+  const l1 = win(0, 3.0, 0.01, 0.4), l2 = win(2.9, b, 0.01, 0.25);
+  ctx.save(); ctx.globalAlpha = l1;
+  rev("Most businesses", M, 330, 112, C.ink, 0.3); rev("don't have a", M, 450, 112, C.ink, 0.6);
+  const w = rev("traffic", M, 570, 112, C.goldB, 0.95); rev(" problem.", M + w, 570, 112, C.ink, 1.1);
+  ctx.restore();
+  ctx.save(); ctx.globalAlpha = l2;
+  rev("They have", M, 420, 150, C.ink, 3.0); rev("a leak.", M, 565, 150, C.red, 3.35);
+  ctx.restore();
+  // pipe
+  const py = 860, g1 = prog(T, 0.2, 1.2) * (1 - prog(T, 4.8, 5));
+  ctx.save(); ctx.globalAlpha = g1;
+  ctx.strokeStyle = "rgba(250,250,248,.28)"; ctx.lineWidth = 3;
+  const holes = [[330, 3.1], [610, 3.4], [850, 3.7]];
+  ctx.beginPath(); ctx.moveTo(0, py - 34); ctx.lineTo(W, py - 34); ctx.stroke();
+  // lower rail with gaps
+  ctx.beginPath(); let cx = 0;
+  for (const [hx, ht] of holes) { const open = eOut(prog(T, ht, ht + 0.35)) * 34; ctx.moveTo(cx, py + 34); ctx.lineTo(hx - open, py + 34); cx = hx + open; }
+  ctx.moveTo(cx, py + 34); ctx.lineTo(W, py + 34); ctx.stroke();
+  for (const [hx, ht] of holes) { const p = prog(T, ht, ht + 0.5); if (p > 0) { ctx.fillStyle = rgba(C.red, 0.9 * p); ctx.beginPath(); ctx.arc(hx, py + 34, 5, 0, 7); ctx.fill(); ring(hx, py + 34, ht, 46, C.red, 0.8); } }
+  // particles
+  const spd = 220, span = W + 120;
+  for (let j = 0; j < 60; j++) {
+    const lane = j % 5, y0 = py - 24 + lane * 12;
+    const pos = T * spd + j * 61 + lane * 23, k = Math.floor(pos / span), x = (pos % span) - 60;
+    let drawn = false;
+    for (let h = 0; h < holes.length; h++) {
+      const [hx, ht] = holes[h]; if (x <= hx) continue;
+      const age = (x - hx) / spd; if (T - age < ht + 0.2) continue;
+      if (hash(j + k * 131, h + 5) < 0.42) {
+        if (age < 1.1) { ctx.globalAlpha = g1 * (1 - age / 1.1) * 0.9; ctx.fillStyle = C.red; ctx.beginPath(); ctx.arc(hx + hash(j, h) * 6, y0 + 0.5 * 900 * age * age * 0.55 + 10 * age, 5, 0, 7); ctx.fill(); }
+        drawn = true; break;
+      }
+    }
+    if (!drawn) { ctx.globalAlpha = g1 * 0.85; ctx.fillStyle = lane % 2 ? C.goldB : C.ink; ctx.beginPath(); ctx.arc(x, y0, 4.5, 0, 7); ctx.fill(); }
+  }
+  ctx.restore();
+}
+
+/* ---------- B ---------- */
+const CARDS = [
+  { t: "A slow page.", s: 5.3, k: "01" }, { t: "A weak message.", s: 6.0, k: "02" },
+  { t: "No tracking.", s: 6.7, k: "03" }, { t: "A late reply.", s: 7.4, k: "04" },
+];
+function cardViz(i, x, y, w, h, st) {
+  const age = T - st;
+  ctx.save(); ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip();
+  if (i === 0) { // loading bar stuck
+    rr(x, y + 18, w, 16, 4); ctx.fillStyle = "rgba(250,250,248,.08)"; ctx.fill();
+    const p = 0.62 * eOut(clamp(age / 0.9)) + 0.02 * Math.sin(T * 6) * (age > 1);
+    rr(x, y + 18, w * p, 16, 4); ctx.fillStyle = C.goldB; ctx.fill();
+    ctx.strokeStyle = C.red; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(x + w - 24, y + 78, 18, T * 6, T * 6 + 4.2); ctx.stroke();
+    mono("LOADING...", x, y + 86, 22, C.muted, { ls: 3 });
+  } else if (i === 1) { // blurred copy
+    ctx.filter = "blur(4px)"; ctx.fillStyle = "rgba(250,250,248,.55)";
+    [0.92, 0.7, 0.84, 0.5].forEach((f, r) => { rr(x, y + 10 + r * 26, w * f * eOut(clamp(age / 0.8)), 11, 3); ctx.fill(); });
+    ctx.filter = "none"; mono("WHAT DO YOU DO?", x, y + 126, 22, C.red, { ls: 3, alpha: 0.5 + 0.5 * Math.sin(T * 4) });
+  } else if (i === 2) { // flat dotted chart
+    ctx.strokeStyle = "rgba(250,250,248,.25)"; ctx.setLineDash([6, 8]); ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(x, y + 64); ctx.lineTo(x + w * eOut(clamp(age / 0.9)), y + 64); ctx.stroke(); ctx.setLineDash([]);
+    mono("?", x + w - 40, y + 50, 46, C.red, { alpha: clamp(age - 0.6) });
+    mono("NO DATA", x, y + 110, 22, C.muted, { ls: 3 });
+  } else { // clock
+    const cx = x + 44, cy = y + 62;
+    ctx.strokeStyle = "rgba(250,250,248,.4)"; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(cx, cy, 36, 0, 7); ctx.stroke();
+    ctx.strokeStyle = C.goldB; ctx.lineWidth = 4; ctx.lineCap = "round";
+    ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.sin(T * 5) * 28, cy - Math.cos(T * 5) * 28); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.sin(T * 0.4) * 18, cy - Math.cos(T * 0.4) * 18); ctx.stroke();
+    mono("LEAD WAITING", x + 110, y + 70, 22, C.red, { ls: 3, alpha: 0.5 + 0.5 * Math.sin(T * 4) });
+  }
+  ctx.restore();
+}
+function sceneB() {
+  const [a, b] = SC.B; const cw = 456, ch = 290, gx = 24;
+  const dim = 1 - eIO(prog(T, 8.0, 8.6));
+  CARDS.forEach((c, i) => {
+    const col = i % 2, row = (i / 2) | 0, x = M + col * (cw + gx), y0 = 210 + row * (ch + gx);
+    const p = eBack(prog(T, c.s, c.s + 0.7)); if (p <= 0) return;
+    const y = y0 + (1 - p) * 70;
+    ctx.save(); ctx.globalAlpha = clamp(p * 2) * dim;
+    ctx.shadowColor = "rgba(0,0,0,.55)"; ctx.shadowBlur = 40; ctx.shadowOffsetY = 18;
+    rr(x, y, cw, ch, 8); ctx.fillStyle = C.s1; ctx.fill(); ctx.shadowColor = "transparent";
+    ctx.strokeStyle = C.line; ctx.lineWidth = 2; ctx.stroke();
+    mono("LEAK " + c.k, x + 28, y + 52, 22, C.red, { ls: 4 });
+    rr(x + cw - 50, y + 32, 14, 14, 7); ctx.fillStyle = C.red; ctx.globalAlpha *= 0.5 + 0.5 * Math.sin(T * 5 + i); ctx.fill(); ctx.globalAlpha = clamp(p * 2) * dim;
+    label(c.t, x + 28, y + 128, 46, C.ink, { weight: 700, ls: -1.4 });
+    cardViz(i, x + 28, y + 160, cw - 56, ch - 180, c.s + 0.3);
+    ctx.restore();
+  });
+  const e = win(8.6, b, 0.1, 0.25); ctx.save(); ctx.globalAlpha = e;
+  rev("Every one of them", W / 2, 500, 96, C.ink, 8.7, { align: "center" });
+  rev("costs you money.", W / 2, 620, 96, C.goldB, 9.0, { align: "center" });
+  ctx.restore();
+  // falling rupee marks
+  if (T > 8.7) for (let j = 0; j < 26; j++) {
+    const st = 8.7 + hash(j, 1) * 1.2, age = T - st; if (age < 0) continue;
+    const x = hash(j, 2) * W, y = 150 + age * (240 + hash(j, 3) * 240);
+    ctx.save(); ctx.globalAlpha = 0.5 * e * (1 - prog(y, 700, 1080)); mono("₹", x, y, 34 + hash(j, 4) * 28, C.red); ctx.restore();
+  }
+}
+
+/* ---------- C ---------- */
+const NODES = [["Strategy", 12.0], ["Funnels", 13.2], ["Landing pages", 14.4], ["AI", 15.6], ["Ads", 16.8]];
+function sceneC() {
+  const [a, b] = SC.C; const cx = 540, cy = 710, R = 238;
+  const pos = NODES.map((n, i) => { const ang = -Math.PI / 2 + (i * 2 * Math.PI) / 5; return [cx + Math.cos(ang) * R, cy + Math.sin(ang) * R, ang]; });
+  const al = win(a, b, 0.05, 0.3);
+  const z = 1 + 0.07 * prog(T, a, b), rot = Math.sin((T - a) * 0.35) * 0.035;
+  camera(z, rot, 0, -10, () => {
+    ctx.save(); ctx.globalAlpha = al;
+    rev("At Yashova, we fix", M, 200, 70, C.ink, 10.3); rev("the whole system.", M, 276, 70, C.goldB, 10.6);
+    // orbit rings
+    ctx.strokeStyle = "rgba(250,250,248,.08)"; ctx.lineWidth = 2; ctx.setLineDash([6, 14]);
+    for (const r of [R, R + 70]) { ctx.beginPath(); ctx.arc(cx, cy, r * eOut(prog(T, 11, 12)), 0, 7); ctx.stroke(); }
+    ctx.setLineDash([]);
+    // edges + pulses
+    NODES.forEach(([n, st], i) => {
+      const p = eOut(prog(T, st, st + 0.8)); if (p <= 0) return;
+      const [x, y] = pos[i];
+      ctx.strokeStyle = rgba(C.gold, 0.55); ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + (x - cx) * p, cy + (y - cy) * p); ctx.stroke();
+      for (let k = 0; k < 3; k++) { const f = ((T * 0.55 + k / 3 + i * 0.17) % 1); if (T < st + 0.9) continue; ctx.fillStyle = C.goldB; ctx.globalAlpha = al * 0.9 * Math.sin(f * Math.PI); ctx.beginPath(); ctx.arc(x + (cx - x) * f, y + (cy - y) * f, 5, 0, 7); ctx.fill(); }
+      ctx.globalAlpha = al;
+    });
+    // closing pentagon
+    const cp = prog(T, 17.8, 18.8);
+    if (cp > 0) { ctx.strokeStyle = rgba(C.goldB, 0.7); ctx.lineWidth = 3; ctx.beginPath(); const total = 5 * cp; for (let i = 0; i <= Math.floor(total); i++) { const [x, y] = pos[i % 5]; if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y); } if (total < 5) { const i0 = Math.floor(total), f = total - i0, [x0, y0] = pos[i0 % 5], [x1, y1] = pos[(i0 + 1) % 5]; ctx.lineTo(x0 + (x1 - x0) * f, y0 + (y1 - y0) * f); } ctx.stroke(); }
+    // center
+    const cpv = eBack(prog(T, 11.6, 12.4)), pulse = 1 + 0.06 * Math.sin(T * 3) + 0.25 * (1 - prog(T, 18.8, 19.8)) * (T > 18.8);
+    glow(cx, cy, 190 * pulse, C.gold, 0.28 * cpv);
+    ctx.fillStyle = C.s2; ctx.strokeStyle = C.gold; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(cx, cy, 70 * cpv * pulse, 0, 7); ctx.fill(); ctx.stroke();
+    label("SYSTEM", cx, cy + 9, 26, C.goldB, { align: "center", weight: 700, ls: 4, alpha: cpv });
+    if (T > 18.8) { ctx.globalAlpha = al * prog(T, 18.8, 19.4); mono("REVENUE", cx, cy + 128, 24, C.goldB, { align: "center", ls: 6 }); ctx.globalAlpha = al; }
+    ring(cx, cy, 11.6, 360, C.gold, 1.4); ring(cx, cy, 18.8, 420, C.goldB, 1.3);
+    // nodes
+    NODES.forEach(([n, st], i) => {
+      const p = eBack(prog(T, st, st + 0.6)); if (p <= 0) return;
+      const [x, y, ang] = pos[i];
+      glow(x, y, 70 * p, C.gold, 0.35);
+      ctx.fillStyle = C.void; ctx.strokeStyle = C.goldB; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(x, y, 20 * p, 0, 7); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = C.goldB; ctx.beginPath(); ctx.arc(x, y, 7 * p, 0, 7); ctx.fill();
+      const lx = x + Math.cos(ang) * 44, ly = y + Math.sin(ang) * 44;
+      const right = Math.cos(ang) > 0.2, left = Math.cos(ang) < -0.2;
+      ctx.globalAlpha = al * clamp(p * 2);
+      label(n, lx + (right ? 4 : left ? -4 : 0), ly + (Math.sin(ang) < -0.5 ? -6 : 14), 46, C.ink, { weight: 700, ls: -1.2, align: right ? "left" : left ? "right" : "center" });
+      if (Math.sin(ang) > -0.5) mono(String(i + 1).padStart(2, "0"), lx + (right ? 4 : left ? -4 : 0), ly + (Math.sin(ang) < -0.5 ? -52 : 50), 20, C.gold, { ls: 4, align: right ? "left" : left ? "right" : "center" });
+      ctx.globalAlpha = al;
+    });
+    ctx.restore();
+  });
+}
+
+/* ---------- D ---------- */
+function sceneD() {
+  const [a, b] = SC.D; const al = win(a, b, 0.05, 0.3);
+  ctx.save(); ctx.globalAlpha = al;
+  // rising bars + trend
+  const n = 16, bw = (W - 2 * M) / n;
+  const hs = Array.from({ length: n }, (_, i) => 60 + i * 15 + hash(i, 5) * 30);
+  let pts = [];
+  for (let i = 0; i < n; i++) {
+    const p = eOut5(prog(T, 20.3 + i * 0.06, 21.4 + i * 0.06)); const h = hs[i] * p, x = M + i * bw;
+    const g = ctx.createLinearGradient(0, H - 60 - h, 0, H - 60); g.addColorStop(0, rgba(C.goldB, 0.55)); g.addColorStop(1, rgba(C.gold, 0.05));
+    ctx.fillStyle = g; rr(x + 6, H - 60 - h, bw - 12, h, 3); ctx.fill(); pts.push([x + bw / 2, H - 60 - h]);
+  }
+  const tp = prog(T, 21.2, 23); ctx.strokeStyle = C.goldB; ctx.lineWidth = 5; ctx.lineJoin = "round"; ctx.beginPath();
+  const upto = tp * (n - 1); for (let i = 0; i <= Math.floor(upto); i++) { const [x, y] = pts[i]; i ? ctx.lineTo(x, y - 24) : ctx.moveTo(x, y - 24); }
+  const i0 = Math.floor(upto); if (i0 < n - 1) { const f = upto - i0; ctx.lineTo(pts[i0][0] + (pts[i0 + 1][0] - pts[i0][0]) * f, pts[i0][1] - 24 + (pts[i0 + 1][1] - pts[i0][1]) * f); } ctx.stroke();
+  rev("No hype.", M, 340, 150, C.ink, 20.3);
+  const w = rev("Just revenue.", M, 500, 150, C.goldB, 21.2);
+  // light sweep on gold line
+  const sw = prog(T, 22, 23.4); if (sw > 0 && sw < 1) { ctx.save(); ctx.globalCompositeOperation = "lighter"; const gx = M + (w + 200) * sw - 100; const g = ctx.createLinearGradient(gx - 90, 0, gx + 90, 0); g.addColorStop(0, "rgba(255,255,255,0)"); g.addColorStop(.5, "rgba(255,255,255,.35)"); g.addColorStop(1, "rgba(255,255,255,0)"); ctx.fillStyle = g; ctx.fillRect(M, 380, W, 150); ctx.restore(); }
+  ctx.restore();
+}
+
+/* ---------- E ---------- */
+function sceneE() {
+  const [a, b] = SC.E; const al = prog(T, a, a + 0.2);
+  ctx.save(); ctx.globalAlpha = al;
+  // radar behind button
+  const rcx = 540, rcy = 640; const ra = prog(T, 26.8, 27.8) * 0.9;
+  ctx.save(); ctx.globalAlpha *= ra; ctx.strokeStyle = "rgba(250,250,248,.10)"; ctx.lineWidth = 2;
+  for (const r of [150, 270, 390]) { ctx.beginPath(); ctx.arc(rcx, rcy, r, 0, 7); ctx.stroke(); }
+  const ang = (T * 1.8) % (Math.PI * 2); const cg = ctx.createConicGradient(ang - 1.0, rcx, rcy);
+  cg.addColorStop(0, rgba(C.gold, 0)); cg.addColorStop(0.16, rgba(C.gold, 0.22)); cg.addColorStop(0.1592, rgba(C.gold, 0.22)); cg.addColorStop(0.1593, rgba(C.gold, 0)); cg.addColorStop(1, rgba(C.gold, 0));
+  ctx.fillStyle = cg; ctx.beginPath(); ctx.arc(rcx, rcy, 390, 0, 7); ctx.fill();
+  for (let i = 0; i < 5; i++) { const ba = hash(i, 21) * 6.28, br = 120 + hash(i, 22) * 260; const bx = rcx + Math.cos(ba) * br, by = rcy + Math.sin(ba) * br; const since = ((ang - ba) % 6.283 + 6.283) % 6.283; const seen = clamp(1 - since / 3.6); ctx.globalAlpha = ra * (0.2 + 0.8 * seen); ctx.fillStyle = C.red; ctx.beginPath(); ctx.arc(bx, by, 8 + 7 * seen, 0, 7); ctx.fill(); }
+  ctx.restore();
+  rev("Where is your", M, 270, 100, C.ink, 25.3); rev("website leaking?", M, 385, 100, C.goldB, 25.6);
+  // CTA
+  const bp = eBack(prog(T, 27.0, 27.8)); const bw = 700, bh = 128, bx = (W - bw) / 2, by = 576;
+  if (bp > 0) {
+    const pu = 1 + 0.025 * Math.sin(T * 4.5) * (T > 27.8);
+    ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(bp * pu, bp * pu); ctx.translate(-W / 2, -(by + bh / 2));
+    for (let k = 0; k < 3; k++) { const f = ((T * 0.7 + k / 3) % 1); if (T > 27.8) { ctx.globalAlpha = al * 0.35 * (1 - f); ctx.strokeStyle = C.goldB; ctx.lineWidth = 3; rr(bx - f * 60, by - f * 60, bw + f * 120, bh + f * 120, 8 + f * 40); ctx.stroke(); } }
+    ctx.globalAlpha = al; ctx.shadowColor = rgba(C.gold, 0.55); ctx.shadowBlur = 50; rr(bx, by, bw, bh, 8); ctx.fillStyle = C.gold; ctx.fill(); ctx.shadowColor = "transparent";
+    label("Get your free audit", W / 2, by + bh / 2 + 17, 52, "#15130a", { align: "center", weight: 700, ls: -1.2 });
+    ctx.restore();
+  }
+  const up = prog(T, 28.1, 28.8); mono("yashova.com/ai-audit", W / 2, 790, 32, C.ink, { align: "center", ls: 2, alpha: up });
+  mono("Free. About a minute. No spam.", W / 2, 840, 22, C.muted, { align: "center", ls: 3, alpha: prog(T, 28.4, 29) });
+  if (wm.complete) { ctx.globalAlpha = al * prog(T, 28.6, 29.4); const ww = 230, hh = ww * wm.naturalHeight / wm.naturalWidth; ctx.drawImage(wm, (W - ww) / 2, 912, ww, hh); }
+  ctx.restore();
+}
+
+function render(t) {
+  T = t; FRAME = Math.round(t * 30);
+  ctx.save(); ctx.clearRect(0, 0, W, H);
+  // camera push per scene (global slow)
+  bg();
+  for (const k of ["A", "B", "C", "D", "E"]) hud(k);
+  const dz = (k) => { const [a, b] = SC[k]; return 1 + 0.035 * prog(T, a, b); };
+  const camScene = (k, fn) => { const [a, b] = SC[k]; if (T < a - 0.01 || T > b + 0.01) return; camera(k === "C" ? 1 : dz(k), 0, 0, 0, fn); };
+  camScene("A", sceneA); camScene("B", sceneB); sceneC(); camScene("D", sceneD); camScene("E", sceneE);
+  // transitions
+  for (const k of ["B", "C", "D", "E"]) { flash(SC[k][0], k === "C" ? 0.22 : 0.12); ring(540, 540, SC[k][0], 700, C.gold, 0.9); }
+  // top-level fade in/out
+  const fade = Math.max(1 - prog(T, 0, 0.35), prog(T, TOTAL - 0.4, TOTAL)); ctx.fillStyle = rgba(C.void, fade); ctx.fillRect(0, 0, W, H);
+  finish();
+  ctx.fillStyle = C.gold; ctx.fillRect(0, H - 5, W * clamp(T / TOTAL), 5);
+  ctx.restore();
+}
+render(0);
+</script>
