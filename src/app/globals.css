@@ -122,6 +122,9 @@ strong, b { font-weight: 600; }
   line-height: 1;
   user-select: none;
 }
+/* Small numerals are real markers, so they get solid gold with proper contrast.
+   The big hero ones stay outlined and decorative. */
+.index-num.solid { color: var(--gold); -webkit-text-stroke: 0; }
 
 .focus-ring:focus-visible {
   outline: 2px solid var(--gold);

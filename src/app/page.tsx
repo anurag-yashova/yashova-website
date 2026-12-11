@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import FitBlock from "@/components/FitBlock";
 import Reveal from "@/components/Reveal";
 import CountUp from "@/components/CountUp";
 import VideoTestimonial from "@/components/VideoTestimonial";
@@ -107,13 +108,13 @@ const testimonials = [
   {
     video: "/videos/life_coach.mp4",
     label: "Bebrainteaser",
-    role: "B2C funnels · WhatsApp marketing",
+    role: "Life coach · B2C funnels and WhatsApp marketing",
     quote: "Cost per lead dropped by nearly 60% and qualified leads tripled in a month. Sales calls got easier because we were finally speaking to the right audience.",
   },
   {
     video: "/videos/student_ngo.mp4",
-    label: "Student NGO",
-    role: "Donor acquisition",
+    label: "Knowledge Prism",
+    role: "Student NGO · donor acquisition",
     quote: "We used to struggle for five or six decent leads a day. Now it is consistently 20–25, and a good share of them actually convert.",
   },
 ];
@@ -203,6 +204,8 @@ export default async function Home() {
           ))}
         </div>
       </section>
+
+      <FitBlock />
 
       {/* ===== What we do ===== */}
       <section id="what-we-do" className="scan-top scroll-mt-20 border-y border-glass-border bg-surface/40">
@@ -300,7 +303,7 @@ export default async function Home() {
                 <Reveal delay={i * 120} className="h-full">
                   <div className="flex items-center gap-3">
                     <p.icon className="text-gold" />
-                    <span className="font-mono-num text-sm text-gold/70">{p.n}</span>
+                    <span className="font-mono-num text-sm text-gold">{p.n}</span>
                   </div>
                   <h3 className="mt-3 text-lg font-semibold text-ink">{p.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-ink-muted">{p.body}</p>

@@ -832,3 +832,11 @@ bots. Never log or commit `META_CAPI_TOKEN`.
 - Scroll reveals now use a CSS scroll-driven animation where the browser supports it (slide only, no fade, so text keeps full contrast and the first screen paints without waiting for JavaScript). Other browsers keep the JS fade in `Reveal.tsx` (delay capped at 120 ms). Do not add opacity to the CSS version: Lighthouse catches half-faded text as a contrast failure.
 - Strategy call page has a "How we work together" card (retainer covers ads, funnels and brand direction; build work quoted separately; price agreed after the call). No numbers are published on purpose.
 - Still needed from Anurag before more sections: real reply time, ideal-client details, reporting rhythm and onboarding steps.
+
+## Dec 11 additions
+- Homepage has a "Who we are for" block (`FitBlock.tsx`): good fit / probably not a fit. Written for high-end clients: working website, past funnels and ad numbers, real offer, serious budget. No minimum budget is published.
+- Reply time promise is "within one working day" (contact form, strategy-call page). Keep it consistent everywhere.
+- Strategy-call page has a "Helpful to have ready" card (website link, past funnels, past ad numbers).
+- Testimonial labels: company plus engagement type only. "Student NGO" is Knowledge Prism (Student NGO, donor acquisition); Bebrainteaser is a life coach.
+- Headline stats in the proof band each link to their source (About page, TheAudioLearning or Helping Hands Foundation case study). The leak funnel is labelled illustrative.
+- Small index numerals use `.index-num.solid` (gold) so they pass contrast; faded `text-gold/70` on small text fails contrast, do not use it.

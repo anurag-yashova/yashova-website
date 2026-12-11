@@ -63,7 +63,7 @@ export default function ContactForm() {
           Thanks {name ? name.split(" ")[0] : ""}, that reached us.
         </h3>
         <p className="mt-3 text-sm leading-relaxed text-ink-muted">
-          We reply within a few working hours. If you would rather not wait, message us
+          We reply within one working day. If you would rather not wait, message us
           on WhatsApp and we will pick it up there.
         </p>
         <a
@@ -187,7 +187,7 @@ export default function ContactForm() {
       )}
 
       <p className="text-xs text-ink-muted">
-        We reply within a few working hours. No newsletter, no reselling your details.
+        We reply within one working day. No newsletter, no reselling your details.
       </p>
     </form>
   );

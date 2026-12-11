@@ -393,7 +393,7 @@ export default async function About() {
               <li key={d.title} className="border-b border-surface-line">
                 <Reveal delay={(i % 2) * 60}>
                   <div className="grid grid-cols-[3.5rem_1fr] gap-4 py-7">
-                    <span className="index-num text-4xl" aria-hidden>
+                    <span className="index-num solid text-4xl" aria-hidden>
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <div>

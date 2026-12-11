@@ -39,6 +39,15 @@ export default async function StrategyCall() {
                   <li><span className="font-mono-num text-gold">02</span> We look at your ads, page and follow-up before we talk, if you share your site.</li>
                   <li><span className="font-mono-num text-gold">03</span> You get a clear read on what is leaking and what to fix first.</li>
                 </ol>
+                <p className="mt-4 text-sm leading-relaxed text-ink-muted">We reply to every message within one working day.</p>
+              </div>
+              <div className="glass rounded-lg p-6">
+                <p className="eyebrow">Helpful to have ready</p>
+                <ul className="mt-4 space-y-3 text-sm leading-relaxed text-ink-muted">
+                  <li>Your website link.</li>
+                  <li>Any funnels you have run before, and how they went.</li>
+                  <li>Past ad numbers: spend, leads or sales, and cost per result. Rough figures are fine.</li>
+                </ul>
               </div>
               <div className="glass rounded-lg p-6">
                 <p className="eyebrow">How we work together</p>

@@ -57,7 +57,7 @@ export default function ServiceGrid() {
           <div className="card-hover h-full rounded-lg border border-surface-line/60 bg-void p-7">
             <div className="flex items-start justify-between">
               <c.icon className="text-gold" />
-              <span className="index-num text-3xl" aria-hidden>
+              <span className="index-num solid text-3xl" aria-hidden>
                 {String(i + 1).padStart(2, "0")}
               </span>
             </div>

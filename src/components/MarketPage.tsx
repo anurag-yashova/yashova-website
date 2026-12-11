@@ -232,7 +232,7 @@ export default async function MarketPage({ m }: { m: Market }) {
               <li key={s.title} className="border-b border-surface-line">
                 <Reveal delay={i * 50}>
                   <div className="grid gap-4 py-8 md:grid-cols-[6rem_1fr_1.2fr] md:items-baseline md:gap-8">
-                    <span className="index-num text-6xl md:text-7xl" aria-hidden>
+                    <span className="index-num solid text-6xl md:text-7xl" aria-hidden>
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <h3 className="text-xl font-semibold leading-snug text-ink md:text-2xl">{s.title}</h3>
