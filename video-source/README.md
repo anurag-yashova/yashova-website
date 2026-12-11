@@ -12,4 +12,4 @@ Both site films are code-drawn (HTML canvas), rendered frame by frame, with the 
 To rebuild: in a scratch folder, `npm i @fontsource/space-grotesk @fontsource/ibm-plex-mono`, copy these files next to `node_modules`, edit the timings in the HTML, render, then mux with the wav and loudnorm to -16 LUFS (see PROJECT_INSTRUCTIONS.md). Keep the web file near 2 MB.
 
 
-Sound effects: `home_sfx.py` and `audit_sfx.py` write SFX-only stems (clicks, scrolls, pops, whooshes, chimes). Final mix: `ffmpeg ... amix=weights='1 2.1'` of the music cut (volume 0.75) and the stem, then loudnorm -16 and alimiter. `site_composite.png` is a capture of the live homepage proof band and case cards; recapture it if those sections change.
+Sound effects: only soft mouse clicks and scrolls, made by `sfx_clean.py` (times match the cursor clicks and page scrolls in the films). Final mix: music cut (volume 0.8) plus the effects stem at weight 1.7, then loudnorm -16 and alimiter. Keep it this minimal: more effects sounded cheap. `site_composite.png` is a capture of the live homepage proof band and case cards; recapture it if those sections change.
