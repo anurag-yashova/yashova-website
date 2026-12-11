@@ -38,6 +38,7 @@ export default function LeakFunnel() {
   return (
     <div ref={ref} className="grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
       <div>
+        <p className="mb-2 text-sm font-medium text-ink">Illustrative example, not one client&apos;s data</p>
         {stages.map((s, i) => (
           <div
             key={s.label}
@@ -79,7 +80,7 @@ export default function LeakFunnel() {
 
       <div className="lg:pt-6">
         <p className="text-lg leading-relaxed text-ink">
-          Out of every 100 people your ad reaches, roughly three become
+          In this example, out of every 100 people an ad reaches, three become
           customers. The other 97 are not lost in the auction, they leak out
           at six specific points after the click.
         </p>

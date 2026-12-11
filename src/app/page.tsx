@@ -146,7 +146,7 @@ export default async function Home() {
           <div className="grid items-center gap-14 md:grid-cols-2">
             <div>
               <h1 className="text-5xl font-bold leading-[1.06] tracking-tighter text-ink md:text-7xl lg:text-8xl">
-                <span className="clip-line"><span>No Hype.</span></span>
+                <span className="clip-line"><span>No Hype.</span></span>{" "}
                 <span className="clip-line"><span>Just <span className="hl">Revenue.</span></span></span>
               </h1>
               <p className="rise-2 mt-5 text-lg font-medium text-ink">
@@ -170,24 +170,6 @@ export default async function Home() {
                   See What We Build
                 </Link>
               </div>
-              <div className="rise-4 mt-10 flex gap-10">
-                <div>
-                  <div className="font-mono-num text-2xl font-semibold text-ink">
-                    <CountUp value="150+" />
-                  </div>
-                  <div className="text-xs text-ink-muted">brands scaled</div>
-                </div>
-                <div>
-                  <div className="font-mono-num text-2xl font-semibold text-ink">
-                    <CountUp value="₹4Cr+" />
-                    {buildNote("₹4Cr+", ccy, rates) && (
-                      <span className="ccy-note text-sm">{buildNote("₹4Cr+", ccy, rates)}</span>
-                    )}
-                  </div>
-                  <div className="text-xs text-ink-muted">ad spend managed profitably</div>
-                </div>
-              </div>
-              <CcyFootnote ccy={ccy} className="max-w-xs" />
             </div>
 
             <div className="rise-3 relative">
@@ -245,7 +227,7 @@ export default async function Home() {
               <h2 className="text-3xl font-semibold tracking-tight text-ink md:text-4xl">
                 Case <span className="hl">studies</span>
               </h2>
-              <p className="mt-3 text-ink-muted">Real campaigns. Real numbers. No manufactured results.</p>
+              <p className="mt-3 text-ink-muted">The numbers behind three accounts we run.</p>
             </div>
             <Link href="/case-studies" className="link-line font-mono-num text-xs uppercase tracking-[0.14em] text-ink">
               View all case studies
@@ -283,6 +265,7 @@ export default async function Home() {
             </Reveal>
           ))}
         </div>
+        <CcyFootnote ccy={ccy} className="mt-6 max-w-md" />
       </section>
 
       {/* ===== Before / after ===== */}
@@ -418,24 +401,24 @@ export default async function Home() {
       <section className="border-t border-glass-border bg-surface/40 py-14">
         <Reveal>
           <h2 className="text-center text-2xl font-semibold text-ink">
-            Trusted by businesses <span className="hl">worldwide</span>
+            Brands we have <span className="hl">worked with</span>
           </h2>
         </Reveal>
         <div className="mt-8 overflow-hidden" aria-label="Client list">
           <div className="marquee-track items-center gap-8 pr-8">
             {[...clients, ...clients].map((c, i) =>
               c.logo ? (
-                <span key={`${c.name}-${i}`} className="client-mark" title={c.name}>
+                <span key={`${c.name}-${i}`} className="client-mark" title={c.name} aria-hidden={i >= clients.length || undefined}>
                   <Image
                     src={c.logo}
-                    alt={c.name}
+                    alt={i >= clients.length ? "" : c.name}
                     width={120}
                     height={120}
                     className="h-full w-full object-contain"
                   />
                 </span>
               ) : (
-                <span key={`${c.name}-${i}`} className="client-word">
+                <span key={`${c.name}-${i}`} className="client-word" aria-hidden={i >= clients.length || undefined}>
                   {c.name}
                 </span>
               )

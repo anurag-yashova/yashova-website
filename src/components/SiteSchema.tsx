@@ -14,7 +14,29 @@ const schema = {
       email: "anurag@yashova.com",
       telephone: "+91-98180-86846",
       priceRange: "₹₹",
-      founder: { "@type": "Person", name: "Anurag Sharma" },
+      founder: {
+        "@type": "Person",
+        "@id": "https://yashova.com/about#founder",
+        name: "Anurag Sharma",
+        jobTitle: "Founder",
+        url: "https://yashova.com/about",
+        sameAs: ["https://www.linkedin.com/in/anuxbiz"],
+      },
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Yashova services",
+        itemListElement: [
+          ["Strategy and Ideation", "Offer, audience and numbers reviewed first, then a plan for what to build, test and scale."],
+          ["Funnels", "The whole path from first click to paying customer, for free sessions, lead magnets or direct sales."],
+          ["Landing Pages", "Fast, clear pages built to convert, with Meta Pixel and Conversion API tracking installed first."],
+          ["AI Integration", "AI placed inside marketing and operations where it saves real time, such as replies and lead handling."],
+          ["WhatsApp Automation", "Confirmations, reminders and follow-ups that go out automatically."],
+          ["Performance Marketing", "Meta, Google and LinkedIn campaigns run as one part of the system."],
+        ].map(([name, description]) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name, description, provider: { "@id": "https://yashova.com/#organization" } },
+        })),
+      },
       address: {
         "@type": "PostalAddress",
         streetAddress: "741, Sector-23",
