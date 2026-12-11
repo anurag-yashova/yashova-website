@@ -11,6 +11,8 @@ export const clients: { name: string; logo?: string }[] = [
   { name: "Merhba Boutique", logo: "/images/clients/merhba-boutique.jpg" },
   { name: "Chote News", logo: "/images/clients/chote-news.png" },
   { name: "Angels for Animals", logo: "/images/clients/angels-for-animals.png" },
+  { name: "Kind Hope Foundation", logo: "/images/clients/kind-hope-foundation.png" },
+  { name: "MVS Foundation Trust", logo: "/images/clients/mvs-foundation-trust.png" },
   { name: "Bebrainteaser" },
   { name: "Digiraag" },
 ];
