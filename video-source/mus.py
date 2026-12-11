@@ -82,3 +82,18 @@ def reverb(x, ir): return np.stack([signal.fftconvolve(x[:, c], ir[:, c])[: len(
 def master(music, total, t_all, gain=0.9):
     music = music * np.clip(t_all / 0.4, 0, 1)[:, None] * np.clip((total + 0.3 - t_all) / 0.6, 0, 1)[:, None]
     music = lp(music, 13000, 1); music = np.tanh(music * gain); music /= (np.max(np.abs(music)) + 1e-6); return music * 0.9
+
+def scroll(dur=0.9):
+    """soft wheel scroll: filtered noise swell with fine notches"""
+    n = int(dur * SR); t = np.arange(n) / n
+    x = rng.standard_normal(n)
+    b, a = signal.butter(2, [700 / (SR / 2), 3800 / (SR / 2)], "band"); y = signal.lfilter(b, a, x)
+    env = np.sin(np.pi * t) ** 1.6
+    notch = 0.55 + 0.45 * np.abs(np.sin(np.pi * np.arange(n) / SR * 14))
+    return y * env * notch * 0.9
+def pop(f=520):
+    n = int(0.16 * SR); t = np.arange(n) / SR
+    return np.sin(2 * np.pi * (f + 260 * np.exp(-t / 0.03)) * t) * np.exp(-t / 0.045) * np.minimum(t / 0.002, 1)
+def thud():
+    n = int(0.35 * SR); t = np.arange(n) / SR
+    return np.sin(2 * np.pi * (70 + 90 * np.exp(-t / 0.05)) * t) * np.exp(-t / 0.12)

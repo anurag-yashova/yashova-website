@@ -73,7 +73,7 @@ export default function SystemVideo() {
       <div className="relative aspect-square w-full overflow-hidden rounded-lg border border-surface-line bg-[#0b0b0c]">
         <Image
           src="/videos/posters/system-hero.webp"
-          alt="Animated film: most businesses do not have a traffic problem, they have a leak. A slow page, a weak message, no tracking and a late reply cost you money. Yashova fixes the whole system: strategy, funnels, landing pages, AI and ads. No hype, just revenue. Get your free audit."
+          alt="Animated film: most businesses do not have a traffic problem, they have a leak. A slow page, a weak message, no tracking and a late reply cost you money. Yashova fixes the whole system: strategy, funnels, landing pages, AI and ads. Numbers you can check, each with a source, such as 5.5X return on ad spend for one client. No hype, just revenue. Get your free audit."
           fill
           priority
           sizes="(min-width: 1024px) 520px, 90vw"
