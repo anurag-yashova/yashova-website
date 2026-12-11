@@ -840,3 +840,4 @@ bots. Never log or commit `META_CAPI_TOKEN`.
 - Testimonial labels: company plus engagement type only. "Student NGO" is Knowledge Prism (Student NGO, donor acquisition); Bebrainteaser is a life coach.
 - Headline stats in the proof band each link to their source (About page, TheAudioLearning or Helping Hands Foundation case study). The leak funnel is labelled illustrative.
 - Small index numerals use `.index-num.solid` (gold) so they pass contrast; faded `text-gold/70` on small text fails contrast, do not use it.
+- Film music (Dec 11): both films now use Anurag's supplied track (BlueTreeAudio "Technology Uplifting Background", about 109 BPM). Home = track 4.60 s for 30 s; audit = track 83.55 s for 40 s. Re-mux only; the picture is unchanged. Anurag should keep the track's licence or download page on file.

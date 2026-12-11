@@ -1,6 +1,6 @@
 # Film sources (not part of the website build)
 
-Both site films are code-drawn (HTML canvas), rendered frame by frame, with music and sound effects synthesised in Python. No AI voice, no stock footage.
+Both site films are code-drawn (HTML canvas), rendered frame by frame, with the music track chosen by Anurag (BlueTreeAudio, "Technology Uplifting Background"). No AI voice, no stock footage. Home film uses 4.6 s to 34.6 s of the track; audit film uses 83.55 s to 123.55 s (quiet breakdown, then the lift lands on the step-3 scene). Both fade in 0.4 s and out 2 s, mixed with ffmpeg and loudnorm, video stream copied.
 
 - `home.html` : homepage film (1080x1080, 30 s) -> `public/videos/system-hero.mp4`
 - `audit.html` : free audit walkthrough (1280x720, 40 s) -> `public/videos/audit-explainer.mp4`
