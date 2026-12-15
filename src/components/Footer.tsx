@@ -42,10 +42,13 @@ export default function Footer() {
           <div>
             <h2 className="text-sm font-semibold text-ink">Get in touch</h2>
             <ul className="mt-4 space-y-3 text-sm text-ink-muted">
-              <li>741, Sector-23, Faridabad</li>
               <li>
-                <Link href="/strategy-call" className="hover:text-ink">Request a strategy call</Link>
+                <a href="tel:+919818086846" className="hover:text-ink">+91 981 808 6846</a>
               </li>
+              <li>
+                <a href="mailto:anurag@yashova.com" className="hover:text-ink">anurag@yashova.com</a>
+              </li>
+              <li>741, Sector-23, Faridabad</li>
             </ul>
           </div>
         </div>

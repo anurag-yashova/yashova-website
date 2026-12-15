@@ -844,7 +844,7 @@ bots. Never log or commit `META_CAPI_TOKEN`.
 - Films v3 (Dec 11): homepage film rebuilt to match the audit film. It now shows a scroll through the real homepage (proof band and case cards, from `video-source/site_composite.png`) with a cursor, highlights and clicks, then "No hype. Just revenue." and a clicked free-audit button. Both films have Anurag's music plus only soft clicks and scrolls (Anurag rejected booms, pops, pings and whooshes as cheap and too many; keep effects minimal). Poster for the home film is the 16.8 s frame.
 
 ## Dec 15 additions: form first, no direct contact
-- The strategy-call form is the only way in. Every CTA goes to `/strategy-call` (no WhatsApp variant, no phone or email on the site except the legal pages and the Faridabad address).
+- The strategy-call form is the only way in. Every CTA goes to `/strategy-call` (no WhatsApp variant, phone and email stay in the footer (and on the legal pages), but no other page offers a direct call, email or WhatsApp route).
 - The form is a qualification form: name, email, WhatsApp number, website, monthly ad budget, what they want to grow, and what they ran before. All are required.
 - Calendly is kept for visitors outside India only, and only after the form is sent (`BookingFrame.tsx`, `src/lib/booking.ts`). India visitors get a thank-you and a "Continue on WhatsApp" link after submitting.
 - No paid consultation. Wording is "Request a strategy call", not "Book".
