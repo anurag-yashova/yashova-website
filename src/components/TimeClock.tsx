@@ -76,7 +76,7 @@ export default function TimeClock({ a, b }: { a: Place; b: Place }) {
         );
       })}
       <p className="bg-surface px-6 py-4 text-sm text-ink-muted sm:col-span-2">
-        {ready ? gapText(a, b, at) : "Live local times"}. Calls are booked in your own time zone.
+        {ready ? gapText(a, b, at) : "Live local times"}. Calls are scheduled in your own time zone.
       </p>
     </div>
   );

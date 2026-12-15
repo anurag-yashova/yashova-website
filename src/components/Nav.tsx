@@ -80,7 +80,7 @@ export default function Nav() {
           <PrimaryCta
             className="rounded-md bg-ink px-5 py-2.5 text-sm font-medium text-void transition-colors hover:bg-gold focus-ring"
           >
-            Book a Strategy Call
+            Request a Strategy Call
           </PrimaryCta>
         </div>
 
@@ -134,7 +134,7 @@ export default function Nav() {
               onClick={() => setOpen(false)}
               className="mt-2 rounded-md bg-ink px-5 py-2.5 text-center text-sm font-medium text-void"
             >
-              Book a Strategy Call
+              Request a Strategy Call
             </PrimaryCta>
           </nav>
         </div>

@@ -11,8 +11,6 @@ const schema = {
       description:
         "Growth and performance marketing agency in Faridabad, Delhi NCR. Strategy, funnels, landing pages, AI integration, WhatsApp automation, Meta Ads, Google Ads and lead generation.",
       slogan: "Not Loud. Unignorable.",
-      email: "anurag@yashova.com",
-      telephone: "+91-98180-86846",
       priceRange: "₹₹",
       founder: {
         "@type": "Person",

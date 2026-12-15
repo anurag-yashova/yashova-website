@@ -5,11 +5,10 @@ import PageHero from "@/components/PageHero";
 import { MarkTalk } from "@/components/icons";
 import Reveal from "@/components/Reveal";
 import ContactForm from "@/components/ContactForm";
-import BookingEmbed from "@/components/BookingEmbed";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Book a Free Strategy Call",
+  title: "Request a Free Strategy Call",
   description:
     "Talk to Yashova about your ads, funnel and lead quality. A real conversation about what is leaking and what to fix first, not a sales pitch.",
   path: "/strategy-call",
@@ -35,14 +34,14 @@ export default async function StrategyCall() {
               <div className="glass rounded-lg p-6">
                 <p className="eyebrow">What happens next</p>
                 <ol className="mt-4 space-y-3 text-sm leading-relaxed text-ink-muted">
-                  <li><span className="font-mono-num text-gold">01</span> You pick a 30-minute slot, or message us.</li>
-                  <li><span className="font-mono-num text-gold">02</span> We look at your ads, page and follow-up before we talk, if you share your site.</li>
-                  <li><span className="font-mono-num text-gold">03</span> You get a clear read on what is leaking and what to fix first.</li>
+                  <li><span className="font-mono-num text-gold">01</span> You fill in the short form with your website and past results.</li>
+                  <li><span className="font-mono-num text-gold">02</span> We look at your ads, page and follow-up before we reply.</li>
+                  <li><span className="font-mono-num text-gold">03</span> If we are a fit, we agree a time for a 30-minute call and give you a clear read on what is leaking and what to fix first.</li>
                 </ol>
                 <p className="mt-4 text-sm leading-relaxed text-ink-muted">We reply to every message within one working day.</p>
               </div>
               <div className="glass rounded-lg p-6">
-                <p className="eyebrow">Helpful to have ready</p>
+                <p className="eyebrow">What the form asks for</p>
                 <ul className="mt-4 space-y-3 text-sm leading-relaxed text-ink-muted">
                   <li>Your website link.</li>
                   <li>Any funnels you have run before, and how they went.</li>
@@ -58,25 +57,13 @@ export default async function StrategyCall() {
                 </ul>
               </div>
               <div className="glass card-hover rounded-lg p-6">
-                <p className="eyebrow">Call Anytime</p>
-                <a href="tel:+919818086846" className="mt-1 block text-xl font-medium text-ink hover:text-gold">
-                  +91 981 808 6846
-                </a>
-              </div>
-              <div className="glass card-hover rounded-lg p-6">
-                <p className="eyebrow">E-Mail Us</p>
-                <a href="mailto:anurag@yashova.com" className="mt-1 block text-xl font-medium text-ink hover:text-gold">
-                  anurag@yashova.com
-                </a>
-              </div>
-              <div className="glass card-hover rounded-lg p-6">
                 <p className="eyebrow">Visit Us. We&apos;re Here</p>
                 <p className="mt-1 text-xl font-medium text-ink">741, Sector-23, Faridabad</p>
               </div>
             </div>
           </Reveal>
           <Reveal delay={120}>
-            <BookingEmbed fallback={<ContactForm />} country={country} />
+            <ContactForm international={Boolean(country) && country !== "IN"} />
           </Reveal>
         </div>
       </section>

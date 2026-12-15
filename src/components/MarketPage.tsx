@@ -145,7 +145,7 @@ export default async function MarketPage({ m }: { m: Market }) {
             <p className="rise-3 mt-6 max-w-xl text-base leading-relaxed text-ink-muted md:text-lg">{m.lead}</p>
             <div className="rise-4 mt-9 flex flex-wrap items-center gap-x-8 gap-y-4">
               <PrimaryCta className="cta-pulse inline-block rounded-md bg-ink px-7 py-3.5 text-sm font-semibold text-void transition-colors hover:bg-gold hover:text-on-gold focus-ring">
-                Book a Free Strategy Call
+                Request a Free Strategy Call
               </PrimaryCta>
               <a
                 href="#proof"
@@ -348,10 +348,10 @@ export default async function MarketPage({ m }: { m: Market }) {
             Selling a course or coaching programme? Let&apos;s look at your funnel together.
           </h2>
           <PrimaryCta className="cta-pulse mt-10 inline-block rounded-md bg-void px-8 py-4 text-sm font-semibold text-ink transition-colors hover:bg-gold hover:text-on-gold focus-ring">
-            Book a Free Strategy Call
+            Request a Free Strategy Call
           </PrimaryCta>
           <p className="mt-5 font-mono-num text-xs uppercase tracking-[0.18em] text-void/60">
-            A free 30-minute call · booked in your own time zone
+            A free 30-minute call · scheduled in your own time zone
           </p>
         </div>
       </section>

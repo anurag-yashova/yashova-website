@@ -450,7 +450,7 @@ export default async function About() {
             Want to know where your marketing money is going? Let&apos;s look at it together.
           </h2>
           <PrimaryCta className="cta-pulse mt-10 inline-block rounded-md bg-void px-8 py-4 text-sm font-semibold text-ink transition-colors hover:bg-gold hover:text-on-gold focus-ring">
-            Book a Strategy Call
+            Request a Strategy Call
           </PrimaryCta>
           <p className="mt-5 font-mono-num text-xs uppercase tracking-[0.18em] text-void/60">
             A free 30-minute call · with the founder

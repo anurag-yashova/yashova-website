@@ -112,7 +112,7 @@ export default async function BlogPost({
           <PrimaryCta
             className="cta-pulse mt-6 inline-block rounded-md bg-ink px-7 py-3 text-sm font-medium text-void transition-colors hover:bg-gold focus-ring"
           >
-            Book a free strategy call
+            Request a free strategy call
           </PrimaryCta>
         </div>
       </article>

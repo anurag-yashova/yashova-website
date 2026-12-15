@@ -395,7 +395,7 @@ export default async function Home() {
           <PrimaryCta
             className="cta-pulse mt-8 inline-block rounded-md bg-ink px-8 py-3.5 text-sm font-medium text-void transition-colors hover:bg-gold focus-ring"
           >
-            Book My Free Strategy Call
+            Request My Free Strategy Call
           </PrimaryCta>
         </Reveal>
       </section>

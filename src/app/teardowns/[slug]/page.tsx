@@ -127,8 +127,6 @@ export default async function TeardownPage({
           Same teardown, your account, in private.
         </h2>
         <PrimaryCta
-          whatsappLabel="Ask for a teardown on WhatsApp"
-          message="Hi, I would like a teardown of my ads or funnel."
           className="cta-pulse mt-6 inline-block rounded-md bg-ink px-7 py-3 text-sm font-medium text-void transition-colors hover:bg-gold focus-ring"
         >
           Book a teardown call

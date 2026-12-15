@@ -212,7 +212,7 @@ export default async function CaseStudyPage({
             <PrimaryCta
               className="cta-pulse rounded-md bg-ink px-7 py-3 text-sm font-medium text-void transition-colors hover:bg-gold focus-ring"
             >
-              Book a strategy call
+              Request a strategy call
             </PrimaryCta>
             <Link
               href="/case-studies"

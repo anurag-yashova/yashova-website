@@ -96,8 +96,6 @@ export default function Teardowns() {
                 Run the free scan
               </Link>
               <PrimaryCta
-          whatsappLabel="Ask for a teardown on WhatsApp"
-          message="Hi, I would like a teardown of my ads or funnel."
                 className="pill px-6 py-3 text-ink transition-colors hover:border-gold hover:text-gold focus-ring"
               >
                 Book a teardown call

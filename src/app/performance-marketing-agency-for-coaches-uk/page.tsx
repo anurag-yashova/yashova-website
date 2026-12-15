@@ -33,7 +33,7 @@ const market: Market = {
   ],
   timeZone: {
     heading: "Working across the time difference",
-    body: "India is 5 hours 30 minutes ahead of UK winter time and 4 hours 30 minutes ahead during British Summer Time. Strategy calls are booked in a 30-minute slot through a calendar that shows times in your own time zone, so your morning is our afternoon.",
+    body: "India is 5 hours 30 minutes ahead of UK winter time and 4 hours 30 minutes ahead during British Summer Time. Strategy calls are scheduled in a 30-minute slot through a calendar that shows times in your own time zone, so your morning is our afternoon.",
   },
   currencyFaq: {
     q: "Will I see prices in pounds?",

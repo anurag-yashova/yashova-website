@@ -706,5 +706,3 @@ html.light .sev-critical { color: #b23c28; }
 }
 
 /* Country-based main button: India sees WhatsApp, everyone else the booking link. */
-html:not([data-ctry="IN"]) .cta-wa { display: none !important; }
-html[data-ctry="IN"] .cta-default { display: none !important; }

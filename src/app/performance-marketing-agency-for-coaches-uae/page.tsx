@@ -33,7 +33,7 @@ const market: Market = {
   ],
   timeZone: {
     heading: "Working across the time difference",
-    body: "The UAE runs on UTC+4 and India on UTC+5:30, so our working day is only 90 minutes ahead of yours. Strategy calls are booked in a 30-minute slot through a calendar that shows times in your own time zone, and weekly updates arrive in time to act on them.",
+    body: "The UAE runs on UTC+4 and India on UTC+5:30, so our working day is only 90 minutes ahead of yours. Strategy calls are scheduled in a 30-minute slot through a calendar that shows times in your own time zone, and weekly updates arrive in time to act on them.",
   },
   currencyFaq: {
     q: "Will I see prices in dirhams?",

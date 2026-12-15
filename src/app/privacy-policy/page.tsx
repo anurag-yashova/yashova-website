@@ -28,7 +28,7 @@ export default function PrivacyPolicy() {
           body: (
             <>
               <p>
-                When you book a strategy call, we ask for your name, email, a message, and optionally a phone number.
+                When you request a strategy call, we ask for your name, email, a message, and optionally a phone number.
                 When you run the free growth audit, we ask for your website address, your goal, your name, your
                 business name and your email.
               </p>

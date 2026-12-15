@@ -79,7 +79,7 @@ export default function ROICalculator() {
         <p className="mt-4 text-xs leading-relaxed text-ink-muted">
           Estimates only, based on the inputs above, not a guarantee of
           results. Real performance depends on targeting, creative, offer,
-          and market. Book a strategy call for a plan built around your
+          and market. Request a strategy call for a plan built around your
           actual numbers.
         </p>
       </div>
